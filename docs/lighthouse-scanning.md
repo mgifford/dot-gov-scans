@@ -9,9 +9,9 @@ daily schedule; each URL is refreshed at most once per month.
 
 <!-- LIGHTHOUSE_STATS_START -->
 
-_Stats as of 2026-11-29 14:13 UTC — last scan: 2026-11-28_
+_Stats as of 2026-11-30 16:53 UTC — last scan: 2026-11-30_
 
-**1,315** scan batches run
+**1,326** scan batches run
 
 **37,070** of **65,681** available pages audited (**56.4%** coverage)
 **36,861** successful audits (**99.4%** of audited)
@@ -36,7 +36,7 @@ _Stats as of 2026-11-29 14:13 UTC — last scan: 2026-11-28_
 | California | 2,495 | 2,495 | 88 | 91 | 85 | 89 | 2026-11-26 |
 | Colorado | 134 | 134 | 89 | 90 | 83 | 87 | 2026-11-26 |
 | Connecticut | 167 | 167 | 91 | 88 | 83 | 82 | 2026-11-12 |
-| DC | 486 | 486 | 88 | 90 | 70 | 84 | 2026-11-09 |
+| DC | 486 | 486 | 88 | 90 | 70 | 84 | 2026-11-30 |
 | Delaware | 17 | 17 | 88 | 89 | 80 | 90 | 2026-11-10 |
 | Federal | 21,412 | 50,035 | 89 | 90 | 85 | 87 | 2026-11-26 |
 | Florida | 140 | 140 | 90 | 88 | 82 | 83 | 2026-11-26 |
@@ -44,7 +44,7 @@ _Stats as of 2026-11-29 14:13 UTC — last scan: 2026-11-28_
 | Hawaii | 8 | 8 | 93 | 89 | 52 | 92 | 2026-11-10 |
 | Idaho | 103 | 103 | 90 | 88 | 85 | 88 | 2026-11-26 |
 | Illinois | 91 | 91 | 92 | 87 | 81 | 87 | 2026-11-10 |
-| Indiana | 598 | 598 | 91 | 89 | 86 | 87 | 2026-11-11 |
+| Indiana | 598 | 598 | 91 | 89 | 86 | 87 | 2026-11-30 |
 | Iowa | 21 | 21 | 94 | 74 | 90 | 88 | 2026-11-12 |
 | Kansas | 194 | 194 | 93 | 92 | 83 | 84 | 2026-11-26 |
 | Kentucky | 738 | 738 | 89 | 89 | 82 | 88 | 2026-11-26 |
@@ -59,29 +59,29 @@ _Stats as of 2026-11-29 14:13 UTC — last scan: 2026-11-28_
 | Montana | 264 | 264 | 93 | 93 | 85 | 86 | 2026-11-27 |
 | Nebraska | 205 | 205 | 92 | 89 | 84 | 88 | 2026-11-27 |
 | Nevada | 358 | 358 | 91 | 91 | 75 | 83 | 2026-11-24 |
-| New Hampshire | 249 | 249 | 93 | 96 | 93 | 93 | 2026-11-26 |
+| New Hampshire | 249 | 249 | 93 | 96 | 93 | 93 | 2026-11-30 |
 | New Jersey | 203 | 203 | 92 | 83 | 82 | 87 | 2026-11-26 |
 | New Mexico | 288 | 288 | 86 | 87 | 87 | 84 | 2026-11-27 |
 | New York | 732 | 732 | 93 | 90 | 88 | 89 | 2026-11-28 |
 | North Carolina | 292 | 292 | 92 | 91 | 89 | 88 | 2026-11-27 |
-| North Dakota | 215 | 215 | 94 | 94 | 87 | 89 | 2026-11-26 |
+| North Dakota | 215 | 215 | 94 | 94 | 87 | 89 | 2026-11-30 |
 | Ohio | 388 | 388 | 92 | 91 | 90 | 85 | 2026-11-28 |
 | Oklahoma | 160 | 160 | 92 | 89 | 84 | 82 | 2026-11-28 |
 | Oregon | 163 | 163 | 92 | 87 | 84 | 83 | 2026-11-28 |
 | Pennsylvania | 354 | 354 | 92 | 85 | 85 | 82 | 2026-11-28 |
-| Puerto Rico | 496 | 496 | 90 | 88 | 86 | 88 | 2026-11-25 |
+| Puerto Rico | 496 | 496 | 91 | 88 | 86 | 87 | 2026-11-30 |
 | Rhode Island | 108 | 108 | 93 | 85 | 85 | 83 | 2026-11-27 |
 | South Carolina | 481 | 481 | 93 | 92 | 91 | 88 | 2026-11-27 |
 | South Dakota | 164 | 164 | 90 | 87 | 80 | 87 | 2026-11-28 |
 | Tennessee | 162 | 162 | 89 | 91 | 80 | 86 | 2026-11-26 |
 | Texas | 562 | 562 | 92 | 90 | 77 | 86 | 2026-11-26 |
-| US Virgin Islands | 64 | 64 | 90 | 87 | 89 | 86 | 2026-11-26 |
-| Utah | 21 | 9 | 92 | 84 | 68 | 74 | 2026-10-30 |
-| Vermont | 15 | 15 | 98 | 79 | 90 | 80 | 2026-10-30 |
-| Virginia | 79 | 79 | 93 | 87 | 82 | 88 | 2026-11-16 |
+| US Virgin Islands | 64 | 64 | 90 | 87 | 89 | 85 | 2026-11-30 |
+| Utah | 21 | 9 | 93 | 84 | 70 | 74 | 2026-11-30 |
+| Vermont | 15 | 15 | 98 | 79 | 91 | 80 | 2026-11-30 |
+| Virginia | 79 | 79 | 93 | 87 | 83 | 88 | 2026-11-30 |
 | Washington | 713 | 713 | 92 | 91 | 88 | 87 | 2026-11-26 |
-| West Virginia | 217 | 217 | 92 | 91 | 78 | 91 | 2026-10-30 |
-| Wisconsin | 573 | 573 | 91 | 91 | 85 | 88 | 2026-11-12 |
+| West Virginia | 217 | 217 | 93 | 91 | 81 | 91 | 2026-11-30 |
+| Wisconsin | 573 | 573 | 91 | 91 | 85 | 88 | 2026-11-30 |
 | Wyoming | 30 | 30 | 92 | 88 | 81 | 86 | 2026-11-26 |
 
 > Hover or focus any non-zero Audited count to preview matching pages. Activate the number to keep the preview open and download a CSV for that country. Scores are averages across all successfully audited URLs, displayed as 0–100 (Lighthouse stores scores as 0.0–1.0 internally).
