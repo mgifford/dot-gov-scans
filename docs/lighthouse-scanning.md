@@ -9,9 +9,9 @@ daily schedule; each URL is refreshed at most once per month.
 
 <!-- LIGHTHOUSE_STATS_START -->
 
-_Stats as of 2026-12-01 23:48 UTC — last scan: 2026-12-01_
+_Stats as of 2026-12-03 04:57 UTC — last scan: 2026-12-02_
 
-**1,333** scan batches run
+**1,336** scan batches run
 
 **37,070** of **65,681** available pages audited (**56.4%** coverage)
 **36,861** successful audits (**99.4%** of audited)
@@ -33,7 +33,7 @@ _Stats as of 2026-12-01 23:48 UTC — last scan: 2026-12-01_
 | American Samoa | 7 | 7 | 99 | 96 | 100 | 91 | 2026-11-07 |
 | Arizona | 337 | 337 | 93 | 93 | 91 | 82 | 2026-11-07 |
 | Arkansas | 29 | 29 | 96 | 94 | 94 | 89 | 2026-11-16 |
-| California | 2,495 | 2,495 | 88 | 91 | 85 | 89 | 2026-11-26 |
+| California | 2,495 | 2,495 | 89 | 91 | 86 | 89 | 2026-12-02 |
 | Colorado | 134 | 134 | 89 | 90 | 83 | 87 | 2026-11-26 |
 | Connecticut | 167 | 167 | 91 | 88 | 83 | 82 | 2026-11-12 |
 | DC | 486 | 486 | 88 | 90 | 70 | 84 | 2026-11-30 |
@@ -42,7 +42,7 @@ _Stats as of 2026-12-01 23:48 UTC — last scan: 2026-12-01_
 | Florida | 140 | 140 | 90 | 88 | 82 | 83 | 2026-11-26 |
 | Georgia | 217 | 217 | 93 | 87 | 87 | 83 | 2026-11-28 |
 | Hawaii | 8 | 8 | 93 | 89 | 52 | 92 | 2026-11-10 |
-| Idaho | 103 | 103 | 90 | 88 | 85 | 88 | 2026-11-26 |
+| Idaho | 103 | 103 | 90 | 88 | 85 | 88 | 2026-12-02 |
 | Illinois | 91 | 91 | 92 | 87 | 81 | 87 | 2026-11-10 |
 | Indiana | 598 | 598 | 91 | 89 | 86 | 87 | 2026-11-30 |
 | Iowa | 21 | 21 | 94 | 74 | 90 | 88 | 2026-11-12 |
@@ -82,7 +82,7 @@ _Stats as of 2026-12-01 23:48 UTC — last scan: 2026-12-01_
 | Washington | 713 | 713 | 92 | 90 | 88 | 87 | 2026-12-01 |
 | West Virginia | 217 | 217 | 93 | 91 | 81 | 91 | 2026-11-30 |
 | Wisconsin | 573 | 573 | 91 | 91 | 85 | 88 | 2026-11-30 |
-| Wyoming | 30 | 30 | 92 | 88 | 81 | 86 | 2026-11-26 |
+| Wyoming | 30 | 30 | 94 | 88 | 82 | 85 | 2026-12-02 |
 
 > Hover or focus any non-zero Audited count to preview matching pages. Activate the number to keep the preview open and download a CSV for that country. Scores are averages across all successfully audited URLs, displayed as 0–100 (Lighthouse stores scores as 0.0–1.0 internally).
 
