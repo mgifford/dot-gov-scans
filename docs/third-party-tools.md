@@ -8,14 +8,14 @@ and other hosted resources loaded by US state and federal government websites.
 
 <!-- THIRD_PARTY_JS_STATS_START -->
 
-_Stats as of 2026-12-03 04:57 UTC — last scan: 2026-12-02_
+_Stats as of 2026-12-04 05:55 UTC — last scan: 2026-12-03_
 
-**1,247** scan batches run
+**1,255** scan batches run
 
 **26,511** of **65,681** available pages scanned (**40.4%** coverage)
-**25,654** of **26,511** scanned pages were reachable (**96.8%**)
+**25,655** of **26,511** scanned pages were reachable (**96.8%**)
 **16,178** reachable pages loaded at least one third-party script (**63.1%** of reachable)
-**22,706** known third-party service loads identified
+**22,669** known third-party service loads identified
 **24** unique known services across **18** categories
 
 ---
@@ -24,17 +24,17 @@ _Stats as of 2026-12-03 04:57 UTC — last scan: 2026-12-02_
 
 | Country | Scanned | Available | Reachable | URLs with 3rd-Party JS | Known Service Loads | Last Scan |
 |---------|---------|-----------|-----------|------------------------|--------------------|----------|
-| Alabama | 48 | 48 | 44 | 21 | 29 | 2026-12-02 |
+| Alabama | 48 | 48 | 44 | 21 | 29 | 2026-12-03 |
 | Alaska | 34 | 34 | 34 | 22 | 11 | 2026-11-28 |
 | American Samoa | 7 | 7 | 7 | 4 | 4 | 2026-11-28 |
-| Arizona | 337 | 337 | 332 | 72 | 79 | 2026-12-02 |
-| Arkansas | 29 | 29 | 26 | 22 | 21 | 2026-12-02 |
-| California | 2,495 | 2,495 | 2,406 | 1,843 | 3,352 | 2026-12-02 |
-| Colorado | 134 | 134 | 130 | 74 | 64 | 2026-12-02 |
-| Connecticut | 167 | 167 | 151 | 76 | 87 | 2026-12-02 |
-| DC | 486 | 486 | 483 | 428 | 534 | 2026-12-02 |
+| Arizona | 337 | 337 | 332 | 72 | 79 | 2026-12-03 |
+| Arkansas | 29 | 29 | 26 | 22 | 21 | 2026-12-03 |
+| California | 2,495 | 2,495 | 2,407 | 1,843 | 3,352 | 2026-12-03 |
+| Colorado | 134 | 134 | 130 | 74 | 64 | 2026-12-03 |
+| Connecticut | 167 | 167 | 151 | 76 | 87 | 2026-12-03 |
+| DC | 486 | 486 | 483 | 428 | 534 | 2026-12-03 |
 | Delaware | 17 | 17 | 17 | 17 | 41 | 2026-11-29 |
-| Federal | 22,757 | 50,035 | 22,024 | 13,599 | 18,484 | 2026-12-02 |
+| Federal | 22,757 | 50,035 | 22,024 | 13,599 | 18,447 | 2026-12-03 |
 
 > Hover or focus any non-zero country-table count to preview matching pages. Activate the number to keep the preview open and download a CSV for that country and metric from [Download machine-readable third-party tools data (JSON)](third-party-tools-data.json).
 
@@ -44,16 +44,16 @@ _Stats as of 2026-12-03 04:57 UTC — last scan: 2026-12-02_
 
 | # | Service | Loads |
 |--:|---------|------:|
-| 1 | Google Analytics (GA4) | **6,480** |
+| 1 | Google Analytics (GA4) | **6,460** |
 | 2 | jsDelivr CDN | **3,230** |
 | 3 | cdnjs (Cloudflare CDN) | **2,603** |
-| 4 | Google Tag Manager | **2,063** |
+| 4 | Google Tag Manager | **2,062** |
 | 5 | jQuery | **1,824** |
 | 6 | Google reCAPTCHA | **1,581** |
-| 7 | Font Awesome | **1,552** |
-| 8 | Google Hosted Libraries | **887** |
+| 7 | Font Awesome | **1,526** |
+| 8 | Google Hosted Libraries | **885** |
 | 9 | unpkg CDN | **878** |
-| 10 | Bootstrap | **462** |
+| 10 | Bootstrap | **474** |
 | 11 | Facebook Pixel | **446** |
 | 12 | Adobe Dynamic Tag Management / Launch | **310** |
 | 13 | Sentry | **132** |
@@ -69,14 +69,14 @@ _Stats as of 2026-12-03 04:57 UTC — last scan: 2026-12-02_
 
 | # | Category | Loads |
 |--:|----------|------:|
-| 1 | CDN | **7,598** |
-| 2 | Analytics | **7,309** |
-| 3 | JavaScript Library | **2,711** |
-| 4 | Tag Manager | **2,373** |
+| 1 | CDN | **7,596** |
+| 2 | Analytics | **7,289** |
+| 3 | JavaScript Library | **2,709** |
+| 4 | Tag Manager | **2,372** |
 | 5 | Security | **1,710** |
 | 6 | CAPTCHA | **1,581** |
-| 7 | Icon Library | **1,552** |
-| 8 | UI Framework | **462** |
+| 7 | Icon Library | **1,526** |
+| 8 | UI Framework | **474** |
 | 9 | Advertising | **446** |
 | 10 | Error Tracking | **132** |
 | 11 | Cookie Consent | **28** |
