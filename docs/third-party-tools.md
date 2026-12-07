@@ -8,14 +8,14 @@ and other hosted resources loaded by US state and federal government websites.
 
 <!-- THIRD_PARTY_JS_STATS_START -->
 
-_Stats as of 2026-12-06 14:22 UTC — last scan: 2026-12-06_
+_Stats as of 2026-12-07 16:57 UTC — last scan: 2026-12-06_
 
-**1,290** scan batches run
+**1,298** scan batches run
 
 **26,511** of **65,681** available pages scanned (**40.4%** coverage)
 **25,655** of **26,511** scanned pages were reachable (**96.8%**)
-**16,179** reachable pages loaded at least one third-party script (**63.1%** of reachable)
-**22,648** known third-party service loads identified
+**16,180** reachable pages loaded at least one third-party script (**63.1%** of reachable)
+**22,653** known third-party service loads identified
 **24** unique known services across **18** categories
 
 ---
@@ -34,7 +34,7 @@ _Stats as of 2026-12-06 14:22 UTC — last scan: 2026-12-06_
 | Connecticut | 167 | 167 | 151 | 76 | 87 | 2026-12-06 |
 | DC | 486 | 486 | 483 | 428 | 533 | 2026-12-06 |
 | Delaware | 17 | 17 | 17 | 17 | 41 | 2026-12-06 |
-| Federal | 22,757 | 50,035 | 22,024 | 13,599 | 18,433 | 2026-12-06 |
+| Federal | 22,757 | 50,035 | 22,024 | 13,600 | 18,438 | 2026-12-06 |
 
 > Hover or focus any non-zero country-table count to preview matching pages. Activate the number to keep the preview open and download a CSV for that country and metric from [Download machine-readable third-party tools data (JSON)](third-party-tools-data.json).
 
@@ -44,17 +44,17 @@ _Stats as of 2026-12-06 14:22 UTC — last scan: 2026-12-06_
 
 | # | Service | Loads |
 |--:|---------|------:|
-| 1 | Google Analytics (GA4) | **6,389** |
-| 2 | jsDelivr CDN | **3,237** |
-| 3 | cdnjs (Cloudflare CDN) | **2,605** |
+| 1 | Google Analytics (GA4) | **6,390** |
+| 2 | jsDelivr CDN | **3,235** |
+| 3 | cdnjs (Cloudflare CDN) | **2,609** |
 | 4 | Google Tag Manager | **2,104** |
 | 5 | jQuery | **1,828** |
-| 6 | Google reCAPTCHA | **1,589** |
-| 7 | Font Awesome | **1,520** |
+| 6 | Google reCAPTCHA | **1,595** |
+| 7 | Font Awesome | **1,522** |
 | 8 | Google Hosted Libraries | **888** |
-| 9 | unpkg CDN | **871** |
+| 9 | unpkg CDN | **868** |
 | 10 | Bootstrap | **469** |
-| 11 | Facebook Pixel | **447** |
+| 11 | Facebook Pixel | **444** |
 | 12 | Adobe Dynamic Tag Management / Launch | **310** |
 | 13 | Sentry | **132** |
 | 14 | Cloudflare Turnstile / Challenge | **130** |
@@ -69,15 +69,15 @@ _Stats as of 2026-12-06 14:22 UTC — last scan: 2026-12-06_
 
 | # | Category | Loads |
 |--:|----------|------:|
-| 1 | CDN | **7,601** |
-| 2 | Analytics | **7,219** |
+| 1 | CDN | **7,600** |
+| 2 | Analytics | **7,217** |
 | 3 | JavaScript Library | **2,716** |
 | 4 | Tag Manager | **2,414** |
-| 5 | Security | **1,719** |
-| 6 | CAPTCHA | **1,589** |
-| 7 | Icon Library | **1,520** |
+| 5 | Security | **1,725** |
+| 6 | CAPTCHA | **1,595** |
+| 7 | Icon Library | **1,522** |
 | 8 | UI Framework | **469** |
-| 9 | Advertising | **447** |
+| 9 | Advertising | **444** |
 | 10 | Error Tracking | **132** |
 | 11 | Cookie Consent | **28** |
 | 12 | CRM | **11** |
