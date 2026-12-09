@@ -9,18 +9,18 @@ daily schedule; each URL is refreshed at most once per month.
 
 <!-- LIGHTHOUSE_STATS_START -->
 
-_Stats as of 2026-12-08 16:40 UTC — last scan: 2026-12-08_
+_Stats as of 2026-12-09 18:55 UTC — last scan: 2026-12-09_
 
-**1,384** scan batches run
+**1,399** scan batches run
 
 **37,070** of **65,681** available pages audited (**56.4%** coverage)
-**36,861** successful audits (**99.4%** of audited)
+**36,862** successful audits (**99.4%** of audited)
 
 **Overall average Lighthouse scores** (0–100 scale):
 
 | Performance | Accessibility | Best Practices | SEO |
 |:-----------:|:-------------:|:--------------:|:---:|
-| 91 | 90 | 85 | 87 |
+| 90 | 90 | 85 | 87 |
 
 ---
 
@@ -33,21 +33,21 @@ _Stats as of 2026-12-08 16:40 UTC — last scan: 2026-12-08_
 | American Samoa | 7 | 7 | 99 | 96 | 100 | 91 | 2026-12-07 |
 | Arizona | 337 | 337 | 94 | 93 | 91 | 78 | 2026-12-07 |
 | Arkansas | 29 | 29 | 97 | 94 | 93 | 89 | 2026-12-08 |
-| California | 2,495 | 2,495 | 89 | 91 | 86 | 89 | 2026-12-07 |
-| Colorado | 134 | 134 | 89 | 90 | 83 | 87 | 2026-12-07 |
-| Connecticut | 167 | 167 | 91 | 88 | 83 | 82 | 2026-11-12 |
-| DC | 486 | 486 | 88 | 90 | 70 | 84 | 2026-11-30 |
+| California | 2,495 | 2,495 | 89 | 91 | 86 | 89 | 2026-12-09 |
+| Colorado | 134 | 134 | 89 | 90 | 83 | 87 | 2026-12-09 |
+| Connecticut | 167 | 167 | 91 | 88 | 84 | 82 | 2026-12-09 |
+| DC | 486 | 486 | 88 | 90 | 71 | 84 | 2026-12-09 |
 | Delaware | 17 | 17 | 88 | 89 | 80 | 90 | 2026-11-10 |
-| Federal | 21,412 | 50,035 | 89 | 90 | 85 | 87 | 2026-12-08 |
-| Florida | 140 | 140 | 90 | 88 | 82 | 83 | 2026-12-07 |
+| Federal | 21,412 | 50,035 | 89 | 90 | 85 | 87 | 2026-12-09 |
+| Florida | 140 | 140 | 90 | 88 | 82 | 83 | 2026-12-09 |
 | Georgia | 217 | 217 | 93 | 87 | 87 | 83 | 2026-11-28 |
 | Hawaii | 8 | 8 | 93 | 89 | 52 | 92 | 2026-11-10 |
-| Idaho | 103 | 103 | 90 | 88 | 85 | 88 | 2026-12-07 |
+| Idaho | 103 | 103 | 90 | 88 | 85 | 88 | 2026-12-09 |
 | Illinois | 91 | 91 | 92 | 87 | 81 | 87 | 2026-11-10 |
-| Indiana | 598 | 598 | 92 | 89 | 86 | 87 | 2026-12-07 |
+| Indiana | 598 | 598 | 92 | 89 | 86 | 87 | 2026-12-09 |
 | Iowa | 21 | 21 | 94 | 74 | 90 | 88 | 2026-11-12 |
-| Kansas | 194 | 194 | 93 | 92 | 83 | 84 | 2026-12-07 |
-| Kentucky | 738 | 738 | 90 | 89 | 83 | 88 | 2026-12-07 |
+| Kansas | 194 | 194 | 93 | 92 | 83 | 84 | 2026-12-09 |
+| Kentucky | 738 | 738 | 90 | 89 | 83 | 88 | 2026-12-09 |
 | Louisiana | 266 | 266 | 92 | 90 | 85 | 87 | 2026-12-01 |
 | Maine | 1 | 1 | 96 | 88 | 92 | 83 | 2026-11-17 |
 | Maryland | 89 | 89 | 95 | 87 | 83 | 85 | 2026-11-17 |
@@ -69,20 +69,20 @@ _Stats as of 2026-12-08 16:40 UTC — last scan: 2026-12-08_
 | Oklahoma | 160 | 160 | 92 | 89 | 84 | 82 | 2026-12-08 |
 | Oregon | 163 | 163 | 92 | 87 | 84 | 83 | 2026-12-08 |
 | Pennsylvania | 354 | 354 | 93 | 85 | 86 | 82 | 2026-12-08 |
-| Puerto Rico | 496 | 496 | 91 | 88 | 86 | 87 | 2026-12-07 |
+| Puerto Rico | 496 | 496 | 91 | 88 | 86 | 88 | 2026-12-08 |
 | Rhode Island | 108 | 108 | 93 | 85 | 85 | 83 | 2026-11-27 |
 | South Carolina | 481 | 481 | 93 | 92 | 91 | 88 | 2026-12-04 |
 | South Dakota | 164 | 164 | 90 | 87 | 80 | 87 | 2026-12-05 |
-| Tennessee | 162 | 162 | 90 | 91 | 81 | 86 | 2026-12-07 |
-| Texas | 562 | 562 | 93 | 90 | 79 | 86 | 2026-12-07 |
+| Tennessee | 162 | 162 | 90 | 91 | 81 | 86 | 2026-12-08 |
+| Texas | 562 | 562 | 93 | 90 | 79 | 86 | 2026-12-08 |
 | US Virgin Islands | 64 | 64 | 90 | 87 | 89 | 85 | 2026-11-30 |
 | Utah | 21 | 9 | 93 | 84 | 70 | 74 | 2026-11-30 |
 | Vermont | 15 | 15 | 98 | 79 | 91 | 80 | 2026-11-30 |
 | Virginia | 79 | 79 | 93 | 87 | 83 | 88 | 2026-11-30 |
-| Washington | 713 | 713 | 92 | 91 | 88 | 87 | 2026-12-07 |
+| Washington | 713 | 713 | 92 | 91 | 88 | 87 | 2026-12-08 |
 | West Virginia | 217 | 217 | 93 | 91 | 81 | 91 | 2026-11-30 |
 | Wisconsin | 573 | 573 | 91 | 91 | 86 | 88 | 2026-12-08 |
-| Wyoming | 30 | 30 | 94 | 88 | 82 | 85 | 2026-12-07 |
+| Wyoming | 30 | 30 | 94 | 88 | 82 | 85 | 2026-12-08 |
 
 > Hover or focus any non-zero Audited count to preview matching pages. Activate the number to keep the preview open and download a CSV for that country. Scores are averages across all successfully audited URLs, displayed as 0–100 (Lighthouse stores scores as 0.0–1.0 internally).
 
