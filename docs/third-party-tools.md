@@ -8,7 +8,7 @@ and other hosted resources loaded by US state and federal government websites.
 
 <!-- THIRD_PARTY_JS_STATS_START -->
 
-_Stats as of 2026-12-16 01:07 UTC — last scan: 2026-12-15_
+_Stats as of 2026-12-16 15:57 UTC — last scan: 2026-12-15_
 
 **1,382** scan batches run
 
