@@ -9,12 +9,12 @@ daily schedule; each URL is refreshed at most once per month.
 
 <!-- LIGHTHOUSE_STATS_START -->
 
-_Stats as of 2026-12-18 11:16 UTC — last scan: 2026-12-18_
+_Stats as of 2026-12-19 10:44 UTC — last scan: 2026-12-19_
 
-**1,524** scan batches run
+**1,536** scan batches run
 
-**37,362** of **65,681** available pages audited (**56.9%** coverage)
-**37,147** successful audits (**99.4%** of audited)
+**37,925** of **65,681** available pages audited (**57.7%** coverage)
+**37,705** successful audits (**99.4%** of audited)
 
 **Overall average Lighthouse scores** (0–100 scale):
 
@@ -33,21 +33,21 @@ _Stats as of 2026-12-18 11:16 UTC — last scan: 2026-12-18_
 | American Samoa | 7 | 7 | 99 | 96 | 100 | 91 | 2026-12-07 |
 | Arizona | 337 | 337 | 94 | 93 | 91 | 78 | 2026-12-07 |
 | Arkansas | 29 | 29 | 97 | 94 | 93 | 89 | 2026-12-18 |
-| California | 2,495 | 2,495 | 88 | 91 | 86 | 89 | 2026-12-17 |
-| Colorado | 134 | 134 | 88 | 90 | 84 | 86 | 2026-12-17 |
+| California | 2,495 | 2,495 | 88 | 91 | 86 | 89 | 2026-12-18 |
+| Colorado | 134 | 134 | 88 | 90 | 84 | 86 | 2026-12-18 |
 | Connecticut | 167 | 167 | 91 | 88 | 84 | 82 | 2026-12-12 |
 | DC | 486 | 486 | 88 | 90 | 71 | 84 | 2026-12-09 |
 | Delaware | 17 | 17 | 87 | 89 | 80 | 90 | 2026-12-10 |
-| Federal | 21,704 | 50,035 | 89 | 90 | 85 | 87 | 2026-12-18 |
-| Florida | 140 | 140 | 89 | 88 | 82 | 83 | 2026-12-17 |
-| Georgia | 217 | 217 | 92 | 87 | 87 | 83 | 2026-12-17 |
+| Federal | 22,267 | 50,035 | 89 | 90 | 85 | 87 | 2026-12-19 |
+| Florida | 140 | 140 | 89 | 88 | 82 | 83 | 2026-12-18 |
+| Georgia | 217 | 217 | 92 | 87 | 87 | 83 | 2026-12-18 |
 | Hawaii | 8 | 8 | 92 | 89 | 54 | 92 | 2026-12-10 |
-| Idaho | 103 | 103 | 90 | 88 | 85 | 88 | 2026-12-17 |
+| Idaho | 103 | 103 | 90 | 88 | 85 | 88 | 2026-12-18 |
 | Illinois | 91 | 91 | 92 | 87 | 81 | 86 | 2026-12-12 |
 | Indiana | 598 | 598 | 92 | 89 | 86 | 87 | 2026-12-12 |
 | Iowa | 21 | 21 | 95 | 76 | 91 | 87 | 2026-12-12 |
-| Kansas | 194 | 194 | 93 | 92 | 84 | 84 | 2026-12-17 |
-| Kentucky | 738 | 738 | 90 | 89 | 84 | 88 | 2026-12-17 |
+| Kansas | 194 | 194 | 93 | 92 | 84 | 84 | 2026-12-18 |
+| Kentucky | 738 | 738 | 90 | 89 | 84 | 88 | 2026-12-18 |
 | Louisiana | 266 | 266 | 93 | 90 | 86 | 87 | 2026-12-18 |
 | Maine | 1 | 1 | 97 | 88 | 92 | 83 | 2026-12-18 |
 | Maryland | 89 | 89 | 96 | 87 | 84 | 84 | 2026-12-18 |
@@ -79,10 +79,10 @@ _Stats as of 2026-12-18 11:16 UTC — last scan: 2026-12-18_
 | Utah | 21 | 9 | 93 | 84 | 70 | 74 | 2026-11-30 |
 | Vermont | 15 | 15 | 98 | 79 | 91 | 80 | 2026-11-30 |
 | Virginia | 79 | 79 | 93 | 87 | 83 | 88 | 2026-12-18 |
-| Washington | 713 | 713 | 92 | 91 | 88 | 87 | 2026-12-17 |
+| Washington | 713 | 713 | 92 | 91 | 88 | 87 | 2026-12-18 |
 | West Virginia | 217 | 217 | 93 | 91 | 81 | 91 | 2026-11-30 |
 | Wisconsin | 573 | 573 | 91 | 91 | 86 | 88 | 2026-12-13 |
-| Wyoming | 30 | 30 | 94 | 88 | 82 | 85 | 2026-12-17 |
+| Wyoming | 30 | 30 | 94 | 88 | 82 | 85 | 2026-12-18 |
 
 > Hover or focus any non-zero Audited count to preview matching pages. Activate the number to keep the preview open and download a CSV for that country. Scores are averages across all successfully audited URLs, displayed as 0–100 (Lighthouse stores scores as 0.0–1.0 internally).
 
