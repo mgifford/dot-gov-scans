@@ -9,14 +9,14 @@ ADA Title II.
 
 <!-- ACCESSIBILITY_STATS_START -->
 
-_Stats as of 2026-12-20 10:47 UTC — last scan: 2026-12-20_
+_Stats as of 2026-12-21 12:56 UTC — last scan: 2026-12-21_
 
-**1,644** scan batches run
+**11** scan batches run
 
-**65,693** of **65,681** available pages scanned (**100.0%** coverage)
-**63,675** of **65,693** scanned pages were reachable (**96.9%**)
-**28,251** of **63,675** reachable pages have an accessibility statement (**44.4%**)
-**24,779** pages have the statement link in the footer (**87.7%** of pages with a statement)
+**7,325** of **65,681** available pages scanned (**11.2%** coverage)
+**6,931** of **7,325** scanned pages were reachable (**94.6%**)
+**2,952** of **6,931** reachable pages have an accessibility statement (**42.6%**)
+**2,765** pages have the statement link in the footer (**93.7%** of pages with a statement)
 
 📥 Machine-readable results are available as the [accessibility-data.json artifact (machine-readable JSON)](https://github.com/mgifford/dot-gov-scans/actions/workflows/generate-scan-progress.yml).
 
@@ -30,62 +30,18 @@ Each country entry in the JSON file includes page-level evidence for pages with 
 
 | Country | Scanned | Available | Reachable | Has Statement | In Footer | Statement % | Scan Period |
 |---------|---------|-----------|-----------|--------------|-----------|------------|-------------|
-| Alabama | 48 | 48 | 44 | 0 | 0 | 0.0% | Jul 2026 – Dec 2026 |
-| Alaska | 34 | 34 | 34 | 12 | 11 | 35.3% | Jul 2026 – Dec 2026 |
-| American Samoa | 7 | 7 | 7 | 2 | 0 | 28.6% | Jul 2026 – Dec 2026 |
-| Arizona | 337 | 337 | 332 | 40 | 28 | 12.0% | Jul 2026 – Dec 2026 |
-| Arkansas | 29 | 29 | 26 | 3 | 3 | 11.5% | Jul 2026 – Dec 2026 |
-| California | 2,495 | 2,495 | 2,408 | 1,383 | 1,317 | 57.4% | Jul 2026 – Dec 2026 |
-| Colorado | 134 | 134 | 130 | 70 | 62 | 53.8% | Jul 2026 – Dec 2026 |
-| Connecticut | 167 | 167 | 150 | 29 | 29 | 19.3% | Jul 2026 – Dec 2026 |
-| DC | 486 | 486 | 483 | 311 | 304 | 64.4% | Jul 2026 – Dec 2026 |
-| Delaware | 17 | 17 | 17 | 13 | 13 | 76.5% | Jul 2026 – Dec 2026 |
-| Federal | 50,035 | 50,035 | 48,548 | 21,773 | 18,990 | 44.8% | Jul 2026 – Dec 2026 |
-| Florida | 140 | 140 | 135 | 38 | 38 | 28.1% | Jul 2026 – Dec 2026 |
-| Georgia | 217 | 217 | 208 | 39 | 35 | 18.8% | Jul 2026 – Dec 2026 |
-| Hawaii | 8 | 8 | 8 | 3 | 3 | 37.5% | Jul 2026 – Dec 2026 |
-| Idaho | 103 | 103 | 103 | 46 | 37 | 44.7% | Jul 2026 – Dec 2026 |
-| Illinois | 91 | 91 | 88 | 30 | 24 | 34.1% | Jul 2026 – Dec 2026 |
-| Indiana | 598 | 598 | 588 | 238 | 201 | 40.5% | Jul 2026 – Dec 2026 |
-| Iowa | 21 | 21 | 21 | 8 | 6 | 38.1% | Jul 2026 – Dec 2026 |
-| Kansas | 194 | 194 | 190 | 70 | 64 | 36.8% | Jul 2026 – Dec 2026 |
-| Kentucky | 738 | 738 | 724 | 479 | 470 | 66.2% | Jul 2026 – Dec 2026 |
-| Louisiana | 266 | 266 | 261 | 63 | 52 | 24.1% | Jul 2026 – Dec 2026 |
-| Maine | 1 | 1 | 1 | 0 | 0 | 0.0% | Jul 2026 – Dec 2026 |
-| Maryland | 89 | 89 | 84 | 37 | 28 | 44.0% | Jul 2026 – Dec 2026 |
-| Massachusetts | 153 | 153 | 146 | 73 | 57 | 50.0% | Jul 2026 – Dec 2026 |
-| Michigan | 122 | 122 | 114 | 29 | 25 | 25.4% | Jul 2026 – Dec 2026 |
-| Minnesota | 785 | 785 | 750 | 274 | 221 | 36.5% | Jul 2026 – Dec 2026 |
-| Mississippi | 486 | 486 | 484 | 73 | 63 | 15.1% | Jul 2026 – Dec 2026 |
-| Missouri | 336 | 336 | 325 | 222 | 212 | 68.3% | Jul 2026 – Dec 2026 |
-| Montana | 264 | 264 | 249 | 92 | 72 | 36.9% | Jul 2026 – Dec 2026 |
-| Nebraska | 205 | 205 | 201 | 40 | 37 | 19.9% | Jul 2026 – Dec 2026 |
-| Nevada | 358 | 358 | 353 | 223 | 218 | 63.2% | Jul 2026 – Dec 2026 |
-| New Hampshire | 249 | 249 | 243 | 170 | 158 | 70.0% | Jul 2026 – Dec 2026 |
-| New Jersey | 203 | 203 | 201 | 38 | 38 | 18.9% | Jul 2026 – Dec 2026 |
-| New Mexico | 288 | 288 | 271 | 106 | 91 | 39.1% | Jul 2026 – Dec 2026 |
-| New York | 732 | 732 | 670 | 383 | 357 | 57.2% | Jul 2026 – Dec 2026 |
-| North Carolina | 292 | 292 | 287 | 168 | 154 | 58.5% | Jul 2026 – Dec 2026 |
-| North Dakota | 215 | 215 | 208 | 141 | 140 | 67.8% | Jul 2026 – Dec 2026 |
-| Ohio | 388 | 388 | 367 | 118 | 40 | 32.2% | Jul 2026 – Dec 2026 |
-| Oklahoma | 160 | 160 | 149 | 45 | 42 | 30.2% | Jul 2026 – Dec 2026 |
-| Oregon | 163 | 163 | 154 | 26 | 17 | 16.9% | Jul 2026 – Dec 2026 |
-| Pennsylvania | 354 | 354 | 336 | 76 | 68 | 22.6% | Jul 2026 – Dec 2026 |
-| Puerto Rico | 496 | 496 | 478 | 134 | 22 | 28.0% | Jul 2026 – Dec 2026 |
-| Rhode Island | 108 | 108 | 108 | 24 | 24 | 22.2% | Jul 2026 – Dec 2026 |
-| South Carolina | 481 | 481 | 474 | 96 | 82 | 20.3% | Jul 2026 – Dec 2026 |
-| South Dakota | 164 | 164 | 164 | 73 | 73 | 44.5% | Jul 2026 – Dec 2026 |
-| Tennessee | 162 | 162 | 156 | 38 | 38 | 24.4% | Jul 2026 – Dec 2026 |
-| Texas | 562 | 562 | 527 | 275 | 245 | 52.2% | Jul 2026 – Dec 2026 |
-| US Virgin Islands | 64 | 64 | 61 | 3 | 2 | 4.9% | Jul 2026 – Dec 2026 |
-| Utah | 21 | 9 | 21 | 14 | 14 | 66.7% | Jul 2026 – Dec 2026 |
-| Vermont | 15 | 15 | 15 | 5 | 5 | 33.3% | Jul 2026 – Dec 2026 |
-| Virginia | 79 | 79 | 71 | 30 | 28 | 42.3% | Jul 2026 – Dec 2026 |
-| Washington | 713 | 713 | 698 | 269 | 239 | 38.5% | Jul 2026 – Dec 2026 |
-| West Virginia | 217 | 217 | 215 | 124 | 119 | 57.7% | Jul 2026 – Dec 2026 |
-| Wisconsin | 573 | 573 | 562 | 182 | 163 | 32.4% | Jul 2026 – Dec 2026 |
-| Wyoming | 30 | 30 | 27 | 0 | 0 | 0.0% | Jul 2026 – Dec 2026 |
-| **Total** | **65,693** | **65,681** | **63,675** | **28,251** | **24,779** | **44.4%** | — |
+| Alabama | 48 | 48 | 35 | 0 | 0 | 0.0% | Dec 2026 |
+| Alaska | 34 | 34 | 34 | 12 | 11 | 35.3% | Dec 2026 |
+| American Samoa | 7 | 7 | 7 | 2 | 0 | 28.6% | Dec 2026 |
+| Arizona | 337 | 337 | 327 | 37 | 25 | 11.3% | Dec 2026 |
+| Arkansas | 29 | 29 | 24 | 3 | 3 | 12.5% | Dec 2026 |
+| California | 2,495 | 2,495 | 2,365 | 1,303 | 1,241 | 55.1% | Dec 2026 |
+| Colorado | 134 | 134 | 129 | 63 | 56 | 48.8% | Dec 2026 |
+| Connecticut | 167 | 167 | 150 | 24 | 22 | 16.0% | Dec 2026 |
+| DC | 486 | 486 | 480 | 305 | 298 | 63.5% | Dec 2026 |
+| Delaware | 17 | 17 | 17 | 13 | 13 | 76.5% | Dec 2026 |
+| Federal | 3,571 | 50,035 | 3,363 | 1,190 | 1,096 | 35.4% | Dec 2026 |
+| **Total** | **7,325** | **65,681** | **6,931** | **2,952** | **2,765** | **42.6%** | — |
 
 > **Statement %** is the percentage of *reachable* pages that contain at least one link to an accessibility statement.
 
