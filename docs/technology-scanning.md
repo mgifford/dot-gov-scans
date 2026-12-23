@@ -8,11 +8,11 @@ used by US state and federal government websites.
 
 <!-- TECH_STATS_START -->
 
-_Stats as of 2026-12-22 12:39 UTC — last scan: 2026-12-22_
+_Stats as of 2026-12-23 12:15 UTC — last scan: 2026-12-23_
 
-**31** scan batches run
+**57** scan batches run
 
-**10,159** of **65,681** available pages scanned (**15.5%** coverage)
+**23,547** of **65,681** available pages scanned (**35.9%** coverage)
 **0** pages with technology detections (**0.0%** of scanned)
 **0** unique technologies identified
 
@@ -32,7 +32,7 @@ _Stats as of 2026-12-22 12:39 UTC — last scan: 2026-12-22_
 | Connecticut | 167 | 0 | 167 | 2026-12-21 |
 | DC | 486 | 0 | 486 | 2026-12-21 |
 | Delaware | 17 | 0 | 17 | 2026-12-21 |
-| Federal | 1,230 | 0 | 50,035 | 2026-12-21 |
+| Federal | 7,889 | 0 | 50,035 | 2026-12-23 |
 | Florida | 140 | 0 | 140 | 2026-12-22 |
 | Georgia | 217 | 0 | 217 | 2026-12-22 |
 | Hawaii | 8 | 0 | 8 | 2026-12-22 |
@@ -53,6 +53,30 @@ _Stats as of 2026-12-22 12:39 UTC — last scan: 2026-12-22_
 | Montana | 264 | 0 | 264 | 2026-12-22 |
 | Nebraska | 205 | 0 | 205 | 2026-12-22 |
 | Nevada | 358 | 0 | 358 | 2026-12-22 |
+| New Hampshire | 249 | 0 | 249 | 2026-12-22 |
+| New Jersey | 203 | 0 | 203 | 2026-12-22 |
+| New Mexico | 288 | 0 | 288 | 2026-12-22 |
+| New York | 732 | 0 | 732 | 2026-12-22 |
+| North Carolina | 292 | 0 | 292 | 2026-12-22 |
+| North Dakota | 215 | 0 | 215 | 2026-12-22 |
+| Ohio | 388 | 0 | 388 | 2026-12-22 |
+| Oklahoma | 160 | 0 | 160 | 2026-12-22 |
+| Oregon | 163 | 0 | 163 | 2026-12-22 |
+| Pennsylvania | 354 | 0 | 354 | 2026-12-22 |
+| Puerto Rico | 496 | 0 | 496 | 2026-12-22 |
+| Rhode Island | 108 | 0 | 108 | 2026-12-22 |
+| South Carolina | 481 | 0 | 481 | 2026-12-22 |
+| South Dakota | 164 | 0 | 164 | 2026-12-22 |
+| Tennessee | 162 | 0 | 162 | 2026-12-22 |
+| Texas | 562 | 0 | 562 | 2026-12-22 |
+| US Virgin Islands | 64 | 0 | 64 | 2026-12-22 |
+| Utah | 21 | 0 | 9 | 2026-12-22 |
+| Vermont | 15 | 0 | 15 | 2026-12-22 |
+| Virginia | 79 | 0 | 79 | 2026-12-22 |
+| Washington | 713 | 0 | 713 | 2026-12-22 |
+| West Virginia | 217 | 0 | 217 | 2026-12-22 |
+| Wisconsin | 573 | 0 | 573 | 2026-12-22 |
+| Wyoming | 30 | 0 | 30 | 2026-12-22 |
 
 > Hover or focus any non-zero country-table count to preview matching pages. Activate the number to keep the preview open and download a CSV for that country and metric from [Download machine-readable technology data (JSON)](technology-data.json).
 

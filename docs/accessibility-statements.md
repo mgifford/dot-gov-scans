@@ -9,14 +9,14 @@ ADA Title II.
 
 <!-- ACCESSIBILITY_STATS_START -->
 
-_Stats as of 2026-12-22 12:39 UTC — last scan: 2026-12-22_
+_Stats as of 2026-12-23 12:15 UTC — last scan: 2026-12-22_
 
-**26** scan batches run
+**37** scan batches run
 
-**10,702** of **65,681** available pages scanned (**16.3%** coverage)
-**10,135** of **10,702** scanned pages were reachable (**94.7%**)
-**4,191** of **10,135** reachable pages have an accessibility statement (**41.4%**)
-**3,873** pages have the statement link in the footer (**92.4%** of pages with a statement)
+**14,330** of **65,681** available pages scanned (**21.8%** coverage)
+**13,540** of **14,330** scanned pages were reachable (**94.5%**)
+**5,690** of **13,540** reachable pages have an accessibility statement (**42.0%**)
+**5,297** pages have the statement link in the footer (**93.1%** of pages with a statement)
 
 📥 Machine-readable results are available as the [accessibility-data.json artifact (machine-readable JSON)](https://github.com/mgifford/dot-gov-scans/actions/workflows/generate-scan-progress.yml).
 
@@ -56,7 +56,18 @@ Each country entry in the JSON file includes page-level evidence for pages with 
 | Massachusetts | 153 | 153 | 141 | 70 | 57 | 49.6% | Dec 2026 |
 | Michigan | 122 | 122 | 107 | 27 | 25 | 25.2% | Dec 2026 |
 | Minnesota | 636 | 785 | 592 | 163 | 141 | 27.5% | Dec 2026 |
-| **Total** | **10,702** | **65,681** | **10,135** | **4,191** | **3,873** | **41.4%** | — |
+| Mississippi | 486 | 486 | 472 | 54 | 45 | 11.4% | Dec 2026 |
+| Missouri | 336 | 336 | 324 | 211 | 201 | 65.1% | Dec 2026 |
+| Montana | 264 | 264 | 241 | 89 | 69 | 36.9% | Dec 2026 |
+| Nebraska | 205 | 205 | 199 | 37 | 34 | 18.6% | Dec 2026 |
+| Nevada | 358 | 358 | 348 | 214 | 210 | 61.5% | Dec 2026 |
+| New Hampshire | 249 | 249 | 239 | 165 | 153 | 69.0% | Dec 2026 |
+| New Jersey | 203 | 203 | 195 | 32 | 32 | 16.4% | Dec 2026 |
+| New Mexico | 288 | 288 | 254 | 55 | 49 | 21.7% | Dec 2026 |
+| New York | 732 | 732 | 646 | 353 | 345 | 54.6% | Dec 2026 |
+| North Carolina | 292 | 292 | 280 | 153 | 151 | 54.6% | Dec 2026 |
+| North Dakota | 215 | 215 | 207 | 136 | 135 | 65.7% | Dec 2026 |
+| **Total** | **14,330** | **65,681** | **13,540** | **5,690** | **5,297** | **42.0%** | — |
 
 > **Statement %** is the percentage of *reachable* pages that contain at least one link to an accessibility statement.
 
