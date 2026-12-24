@@ -9,18 +9,18 @@ daily schedule; each URL is refreshed at most once per month.
 
 <!-- LIGHTHOUSE_STATS_START -->
 
-_Stats as of 2026-12-23 12:15 UTC — last scan: 2026-12-23_
+_Stats as of 2026-12-24 12:23 UTC — last scan: 2026-12-23_
 
-**23** scan batches run
+**27** scan batches run
 
-**4,765** of **65,681** available pages audited (**7.3%** coverage)
-**4,688** successful audits (**98.4%** of audited)
+**6,164** of **65,681** available pages audited (**9.4%** coverage)
+**6,078** successful audits (**98.6%** of audited)
 
 **Overall average Lighthouse scores** (0–100 scale):
 
 | Performance | Accessibility | Best Practices | SEO |
 |:-----------:|:-------------:|:--------------:|:---:|
-| 94 | 90 | 88 | 85 |
+| 94 | 90 | 87 | 85 |
 
 ---
 
@@ -51,6 +51,10 @@ _Stats as of 2026-12-23 12:15 UTC — last scan: 2026-12-23_
 | Louisiana | 266 | 266 | 96 | 91 | 88 | 87 | 2026-12-23 |
 | Maine | 1 | 1 | 100 | 88 | 92 | 83 | 2026-12-23 |
 | Maryland | 89 | 89 | 97 | 87 | 84 | 82 | 2026-12-23 |
+| Massachusetts | 153 | 153 | 92 | 88 | 82 | 82 | 2026-12-23 |
+| Michigan | 122 | 122 | 97 | 91 | 88 | 83 | 2026-12-23 |
+| Minnesota | 785 | 785 | 97 | 90 | 89 | 86 | 2026-12-23 |
+| Mississippi | 339 | 486 | 97 | 86 | 81 | 80 | 2026-12-23 |
 
 > Hover or focus any non-zero Audited count to preview matching pages. Activate the number to keep the preview open and download a CSV for that country. Scores are averages across all successfully audited URLs, displayed as 0–100 (Lighthouse stores scores as 0.0–1.0 internally).
 

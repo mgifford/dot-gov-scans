@@ -9,14 +9,14 @@ ADA Title II.
 
 <!-- ACCESSIBILITY_STATS_START -->
 
-_Stats as of 2026-12-23 12:15 UTC — last scan: 2026-12-22_
+_Stats as of 2026-12-24 12:24 UTC — last scan: 2026-12-24_
 
-**37** scan batches run
+**59** scan batches run
 
-**14,330** of **65,681** available pages scanned (**21.8%** coverage)
-**13,540** of **14,330** scanned pages were reachable (**94.5%**)
-**5,690** of **13,540** reachable pages have an accessibility statement (**42.0%**)
-**5,297** pages have the statement link in the footer (**93.1%** of pages with a statement)
+**24,416** of **65,681** available pages scanned (**37.2%** coverage)
+**23,044** of **24,416** scanned pages were reachable (**94.4%**)
+**9,132** of **23,044** reachable pages have an accessibility statement (**39.6%**)
+**8,252** pages have the statement link in the footer (**90.4%** of pages with a statement)
 
 📥 Machine-readable results are available as the [accessibility-data.json artifact (machine-readable JSON)](https://github.com/mgifford/dot-gov-scans/actions/workflows/generate-scan-progress.yml).
 
@@ -40,7 +40,7 @@ Each country entry in the JSON file includes page-level evidence for pages with 
 | Connecticut | 167 | 167 | 150 | 24 | 22 | 16.0% | Dec 2026 |
 | DC | 486 | 486 | 480 | 305 | 298 | 63.5% | Dec 2026 |
 | Delaware | 17 | 17 | 17 | 13 | 13 | 76.5% | Dec 2026 |
-| Federal | 3,571 | 50,035 | 3,363 | 1,190 | 1,096 | 35.4% | Dec 2026 |
+| Federal | 8,758 | 50,035 | 8,265 | 3,048 | 2,806 | 36.9% | Dec 2026 |
 | Florida | 140 | 140 | 125 | 36 | 36 | 28.8% | Dec 2026 |
 | Georgia | 217 | 217 | 199 | 39 | 35 | 19.6% | Dec 2026 |
 | Hawaii | 8 | 8 | 8 | 3 | 3 | 37.5% | Dec 2026 |
@@ -55,7 +55,7 @@ Each country entry in the JSON file includes page-level evidence for pages with 
 | Maryland | 89 | 89 | 83 | 34 | 25 | 41.0% | Dec 2026 |
 | Massachusetts | 153 | 153 | 141 | 70 | 57 | 49.6% | Dec 2026 |
 | Michigan | 122 | 122 | 107 | 27 | 25 | 25.2% | Dec 2026 |
-| Minnesota | 636 | 785 | 592 | 163 | 141 | 27.5% | Dec 2026 |
+| Minnesota | 785 | 785 | 734 | 255 | 204 | 34.7% | Dec 2026 |
 | Mississippi | 486 | 486 | 472 | 54 | 45 | 11.4% | Dec 2026 |
 | Missouri | 336 | 336 | 324 | 211 | 201 | 65.1% | Dec 2026 |
 | Montana | 264 | 264 | 241 | 89 | 69 | 36.9% | Dec 2026 |
@@ -67,7 +67,25 @@ Each country entry in the JSON file includes page-level evidence for pages with 
 | New York | 732 | 732 | 646 | 353 | 345 | 54.6% | Dec 2026 |
 | North Carolina | 292 | 292 | 280 | 153 | 151 | 54.6% | Dec 2026 |
 | North Dakota | 215 | 215 | 207 | 136 | 135 | 65.7% | Dec 2026 |
-| **Total** | **14,330** | **65,681** | **13,540** | **5,690** | **5,297** | **42.0%** | — |
+| Ohio | 388 | 388 | 359 | 118 | 40 | 32.9% | Dec 2026 |
+| Oklahoma | 160 | 160 | 148 | 44 | 41 | 29.7% | Dec 2026 |
+| Oregon | 163 | 163 | 148 | 25 | 17 | 16.9% | Dec 2026 |
+| Pennsylvania | 354 | 354 | 331 | 76 | 68 | 23.0% | Dec 2026 |
+| Puerto Rico | 496 | 496 | 465 | 134 | 22 | 28.8% | Dec 2026 |
+| Rhode Island | 108 | 108 | 104 | 24 | 24 | 23.1% | Dec 2026 |
+| South Carolina | 481 | 481 | 470 | 96 | 82 | 20.4% | Dec 2026 |
+| South Dakota | 164 | 164 | 164 | 70 | 70 | 42.7% | Dec 2026 |
+| Tennessee | 162 | 162 | 151 | 33 | 33 | 21.9% | Dec 2026 |
+| Texas | 562 | 562 | 511 | 251 | 222 | 49.1% | Dec 2026 |
+| US Virgin Islands | 64 | 64 | 60 | 3 | 2 | 5.0% | Dec 2026 |
+| Utah | 21 | 9 | 21 | 14 | 14 | 66.7% | Dec 2026 |
+| Vermont | 15 | 15 | 15 | 4 | 4 | 26.7% | Dec 2026 |
+| Virginia | 79 | 79 | 68 | 29 | 27 | 42.6% | Dec 2026 |
+| Washington | 713 | 713 | 686 | 268 | 238 | 39.1% | Dec 2026 |
+| West Virginia | 217 | 217 | 204 | 126 | 122 | 61.8% | Dec 2026 |
+| Wisconsin | 573 | 573 | 531 | 177 | 156 | 33.3% | Dec 2026 |
+| Wyoming | 30 | 30 | 24 | 0 | 0 | 0.0% | Dec 2026 |
+| **Total** | **24,416** | **65,681** | **23,044** | **9,132** | **8,252** | **39.6%** | — |
 
 > **Statement %** is the percentage of *reachable* pages that contain at least one link to an accessibility statement.
 

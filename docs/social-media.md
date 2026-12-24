@@ -8,45 +8,45 @@ layout: page
 <div id="sm-tier-pie-container" style="float:right;margin:0 0 1rem 1.5rem;width:260px;max-width:45%;">
 <svg role="img" aria-labelledby="pie-title pie-desc" viewBox="0 0 240 314" width="240" height="314" xmlns="http://www.w3.org/2000/svg">
 <title id="pie-title">Social media tier distribution</title>
-<desc id="pie-desc">Pie chart: social media tier distribution across 18,468 scanned pages. Legacy only: 5,165 (28.0%), Modern only: 110 (0.6%), Mixed: 1,199 (6.5%), No Social: 10,638 (57.6%)</desc>
-<path d="M 120,110 L 120.000,20.000 A 90,90 0 0,1 205.269,138.797 Z" fill="#1a8cd8" stroke="#fff" stroke-width="1"><title>Twitter/X only: 5,165 (30.2%)</title></path>
-<path d="M 120,110 L 205.269,138.797 A 90,90 0 0,1 204.036,142.216 Z" fill="#0085ff" stroke="#fff" stroke-width="1"><title>Modern only: 110 (0.6%)</title></path>
-<path d="M 120,110 L 204.036,142.216 A 90,90 0 0,1 182.294,174.958 Z" fill="#7856ff" stroke="#fff" stroke-width="1"><title>Mixed: 1,199 (7.0%)</title></path>
-<path d="M 120,110 L 182.294,174.958 A 90,90 0 1,1 120.000,20.000 Z" fill="#cccccc" stroke="#fff" stroke-width="1"><title>No Social: 10,638 (62.2%)</title></path>
+<desc id="pie-desc">Pie chart: social media tier distribution across 25,855 scanned pages. Legacy only: 7,367 (28.5%), Modern only: 156 (0.6%), Mixed: 1,728 (6.7%), No Social: 14,893 (57.6%)</desc>
+<path d="M 120,110 L 120.000,20.000 A 90,90 0 0,1 204.655,140.554 Z" fill="#1a8cd8" stroke="#fff" stroke-width="1"><title>Twitter/X only: 7,367 (30.5%)</title></path>
+<path d="M 120,110 L 204.655,140.554 A 90,90 0 0,1 203.345,143.965 Z" fill="#0085ff" stroke="#fff" stroke-width="1"><title>Modern only: 156 (0.6%)</title></path>
+<path d="M 120,110 L 203.345,143.965 A 90,90 0 0,1 180.295,176.817 Z" fill="#7856ff" stroke="#fff" stroke-width="1"><title>Mixed: 1,728 (7.2%)</title></path>
+<path d="M 120,110 L 180.295,176.817 A 90,90 0 1,1 120.000,20.000 Z" fill="#cccccc" stroke="#fff" stroke-width="1"><title>No Social: 14,893 (61.7%)</title></path>
 <rect x="20" y="216" width="14" height="14" fill="#1a8cd8"/>
-<text x="40" y="227" font-size="11" font-family="sans-serif" fill="#333">Twitter/X only (30.2%)</text>
+<text x="40" y="227" font-size="11" font-family="sans-serif" fill="#333">Twitter/X only (30.5%)</text>
 <rect x="20" y="238" width="14" height="14" fill="#0085ff"/>
 <text x="40" y="249" font-size="11" font-family="sans-serif" fill="#333">Modern only (0.6%)</text>
 <rect x="20" y="260" width="14" height="14" fill="#7856ff"/>
-<text x="40" y="271" font-size="11" font-family="sans-serif" fill="#333">Mixed (7.0%)</text>
+<text x="40" y="271" font-size="11" font-family="sans-serif" fill="#333">Mixed (7.2%)</text>
 <rect x="20" y="282" width="14" height="14" fill="#cccccc"/>
-<text x="40" y="293" font-size="11" font-family="sans-serif" fill="#333">No Social (62.2%)</text>
+<text x="40" y="293" font-size="11" font-family="sans-serif" fill="#333">No Social (61.7%)</text>
 </svg>
 <p style="text-align:center;font-size:0.75em;margin:0.3rem 0 0;color:#555;font-style:italic;">Social media tier distribution</p>
 </div>
 
-_Stats as of 2026-12-23 12:15 UTC — last scan: 2026-12-23_
+_Stats as of 2026-12-24 12:23 UTC — last scan: 2026-12-24_
 
-**56** scan batches run
+**61** scan batches run
 
-**18,468** of **65,681** available pages scanned (**28.1%** coverage)
-**17,112** of **18,468** scanned pages were reachable (**92.7%**)
+**25,855** of **65,681** available pages scanned (**39.4%** coverage)
+**24,144** of **25,855** scanned pages were reachable (**93.4%**)
 
 **Legacy social media** (older, centralised platforms):
 
 | Platform | Pages with link | % of scanned | % of reachable |
 |----------|----------------|:------------:|:--------------:|
-| 🐦 Twitter | **3,408** | 18.5% | 19.9% |
-| ✖ X | **1,169** | 6.3% | 6.8% |
-| 👍 Facebook | **5,811** | 31.5% | 34.0% |
-| 💼 LinkedIn | **2,451** | 13.3% | 14.3% |
+| 🐦 Twitter | **4,743** | 18.3% | 19.6% |
+| ✖ X | **1,823** | 7.1% | 7.6% |
+| 👍 Facebook | **8,266** | 32.0% | 34.2% |
+| 💼 LinkedIn | **3,509** | 13.6% | 14.5% |
 
 **Modern / open social media** (decentralised or open platforms):
 
 | Platform | Pages with link | % of scanned | % of reachable |
 |----------|----------------|:------------:|:--------------:|
-| 🦋 Bluesky | **266** | 1.4% | 1.6% |
-| 🐘 Mastodon / Fediverse | **1,146** | 6.2% | 6.7% |
+| 🦋 Bluesky | **416** | 1.6% | 1.7% |
+| 🐘 Mastodon / Fediverse | **1,650** | 6.4% | 6.8% |
 
 <div style="clear:both;"></div>
 
@@ -70,35 +70,35 @@ Countries ranked by **Digital Sovereignty Score** — the percentage of reachabl
 | 8 | Kansas | 80.5% | 149 | 0 | 19.5% | 🥈 Strong |
 | 9 | Iowa | 80.0% | 16 | 0 | 20.0% | 🥈 Strong |
 | 10 | Michigan | 80.0% | 88 | 0 | 20.0% | 🥈 Strong |
-| 11 | Mississippi | 77.6% | 177 | 0 | 22.4% | 🥉 Growing |
+| 11 | Pennsylvania | 76.9% | 249 | 1 | 23.1% | 🥉 Growing |
 | 12 | Texas | 76.5% | 386 | 4 | 23.5% | 🥉 Growing |
 | 13 | Nevada | 75.6% | 262 | 1 | 24.4% | 🥉 Growing |
 | 14 | Georgia | 74.4% | 148 | 0 | 25.6% | 🥉 Growing |
 | 15 | Colorado | 73.6% | 92 | 3 | 26.4% | 🥉 Growing |
 | 16 | Florida | 71.7% | 91 | 0 | 28.3% | 🥉 Growing |
 | 17 | American Samoa | 71.4% | 5 | 0 | 28.6% | 🥉 Growing |
-| 18 | Pennsylvania | 71.4% | 75 | 0 | 28.6% | 🥉 Growing |
-| 19 | Oklahoma | 70.4% | 100 | 0 | 29.6% | 🥉 Growing |
-| 20 | Montana | 69.4% | 25 | 0 | 30.6% | 🥉 Growing |
-| 21 | South Dakota | 68.9% | 112 | 1 | 31.1% | 🥉 Growing |
-| 22 | Nebraska | 68.7% | 134 | 0 | 31.3% | 🥉 Growing |
-| 23 | Rhode Island | 68.4% | 67 | 0 | 31.6% | 🥉 Growing |
-| 24 | Wisconsin | 67.0% | 366 | 3 | 33.0% | 🥉 Growing |
-| 25 | Louisiana | 66.8% | 173 | 0 | 33.2% | 🥉 Growing |
-| 26 | Idaho | 66.7% | 64 | 4 | 33.3% | 🥉 Growing |
-| 27 | Massachusetts | 66.7% | 94 | 0 | 33.3% | 🥉 Growing |
-| 28 | Utah | 66.7% | 14 | 0 | 33.3% | 🥉 Growing |
+| 18 | Oklahoma | 70.4% | 100 | 0 | 29.6% | 🥉 Growing |
+| 19 | Montana | 69.4% | 25 | 0 | 30.6% | 🥉 Growing |
+| 20 | South Dakota | 68.9% | 112 | 1 | 31.1% | 🥉 Growing |
+| 21 | Nebraska | 68.7% | 134 | 0 | 31.3% | 🥉 Growing |
+| 22 | Rhode Island | 68.4% | 67 | 0 | 31.6% | 🥉 Growing |
+| 23 | Wisconsin | 67.0% | 366 | 3 | 33.0% | 🥉 Growing |
+| 24 | Louisiana | 66.8% | 173 | 0 | 33.2% | 🥉 Growing |
+| 25 | Idaho | 66.7% | 64 | 4 | 33.3% | 🥉 Growing |
+| 26 | Massachusetts | 66.7% | 94 | 0 | 33.3% | 🥉 Growing |
+| 27 | Utah | 66.7% | 14 | 0 | 33.3% | 🥉 Growing |
+| 28 | Mississippi | 66.5% | 310 | 6 | 33.5% | 🥉 Growing |
 | 29 | Ohio | 66.3% | 221 | 1 | 33.7% | 🥉 Growing |
 | 30 | Minnesota | 65.0% | 472 | 5 | 35.0% | 🥉 Growing |
-| 31 | Federal | 64.9% | 2,017 | 21 | 35.1% | 🥉 Growing |
-| 32 | Kentucky | 64.3% | 451 | 6 | 35.7% | 🥉 Growing |
-| 33 | Maryland | 63.9% | 52 | 1 | 36.1% | 🥉 Growing |
-| 34 | Hawaii | 62.5% | 5 | 0 | 37.5% | 🥉 Growing |
+| 31 | Kentucky | 64.3% | 451 | 6 | 35.7% | 🥉 Growing |
+| 32 | Maryland | 63.9% | 52 | 1 | 36.1% | 🥉 Growing |
+| 33 | Hawaii | 62.5% | 5 | 0 | 37.5% | 🥉 Growing |
+| 34 | Federal | 62.1% | 5,941 | 60 | 37.9% | 🥉 Growing |
 | 35 | Missouri | 58.6% | 190 | 0 | 41.4% | 🥉 Growing |
 | 36 | Alabama | 58.3% | 21 | 0 | 41.7% | 🥉 Growing |
-| 37 | New Hampshire | 57.2% | 105 | 6 | 42.8% | 🥉 Growing |
-| 38 | California | 57.1% | 1,350 | 5 | 42.9% | 🥉 Growing |
-| 39 | New Mexico | 56.6% | 133 | 0 | 43.4% | 🥉 Growing |
+| 37 | California | 57.1% | 1,350 | 5 | 42.9% | 🥉 Growing |
+| 38 | New Mexico | 56.6% | 133 | 0 | 43.4% | 🥉 Growing |
+| 39 | New Hampshire | 56.5% | 129 | 6 | 43.5% | 🥉 Growing |
 | 40 | Washington | 56.2% | 368 | 3 | 43.8% | 🥉 Growing |
 | 41 | Alaska | 55.9% | 19 | 0 | 44.1% | 🥉 Growing |
 | 42 | Indiana | 54.6% | 306 | 13 | 45.4% | 🥉 Growing |
@@ -134,7 +134,7 @@ Countries ranked by **Digital Sovereignty Score** — the percentage of reachabl
 | Connecticut | 167 | 167 | 151 | 94.0% | 142 | 5 | 5 | 0 | 9 | 3 | 0 | 4 | 0 | 4 | Dec 2026 |
 | DC | 486 | 486 | 479 | 49.9% | 239 | 204 | 222 | 24 | 200 | 58 | 0 | 36 | 25 | 14 | Dec 2026 |
 | Delaware | 17 | 17 | 17 | 11.8% | 2 | 15 | 9 | 0 | 9 | 6 | 0 | 0 | 0 | 0 | Dec 2026 |
-| Federal | 3,348 | 50,035 | 3,142 | 64.9% | 2,017 | 862 | 544 | 280 | 993 | 423 | 21 | 242 | 54 | 236 | Dec 2026 |
+| Federal | 10,197 | 50,035 | 9,662 | 62.1% | 5,941 | 2,918 | 1,785 | 903 | 3,292 | 1,417 | 60 | 743 | 197 | 709 | Dec 2026 |
 | Florida | 140 | 140 | 127 | 71.7% | 91 | 20 | 11 | 11 | 28 | 22 | 0 | 16 | 0 | 16 | Dec 2026 |
 | Georgia | 217 | 217 | 199 | 74.4% | 148 | 47 | 37 | 7 | 44 | 28 | 0 | 4 | 0 | 4 | Dec 2026 |
 | Hawaii | 8 | 8 | 8 | 62.5% | 5 | 3 | 3 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | Dec 2026 |
@@ -150,12 +150,12 @@ Countries ranked by **Digital Sovereignty Score** — the percentage of reachabl
 | Massachusetts | 153 | 153 | 141 | 66.7% | 94 | 43 | 23 | 3 | 41 | 6 | 0 | 4 | 0 | 4 | Dec 2026 |
 | Michigan | 122 | 122 | 110 | 80.0% | 88 | 17 | 9 | 0 | 22 | 6 | 0 | 5 | 0 | 5 | Dec 2026 |
 | Minnesota | 785 | 785 | 734 | 65.0% | 472 | 225 | 133 | 33 | 237 | 83 | 5 | 32 | 4 | 33 | Dec 2026 |
-| Mississippi | 229 | 486 | 228 | 77.6% | 177 | 51 | 16 | 14 | 51 | 5 | 0 | 0 | 0 | 0 | Dec 2026 |
+| Mississippi | 486 | 486 | 475 | 66.5% | 310 | 144 | 75 | 34 | 155 | 48 | 6 | 15 | 0 | 21 | Dec 2026 |
 | Missouri | 336 | 336 | 324 | 58.6% | 190 | 122 | 79 | 46 | 117 | 56 | 0 | 12 | 0 | 12 | Dec 2026 |
 | Montana | 264 | 264 | 36 | 69.4% | 25 | 11 | 0 | 0 | 11 | 0 | 0 | 0 | 0 | 0 | Dec 2026 |
 | Nebraska | 205 | 205 | 195 | 68.7% | 134 | 55 | 33 | 3 | 59 | 15 | 0 | 6 | 0 | 6 | Dec 2026 |
 | Nevada | 358 | 358 | 348 | 75.6% | 262 | 68 | 39 | 23 | 66 | 44 | 1 | 17 | 0 | 18 | Dec 2026 |
-| New Hampshire | 201 | 249 | 194 | 57.2% | 105 | 65 | 19 | 48 | 71 | 22 | 6 | 18 | 0 | 24 | Dec 2026 |
+| New Hampshire | 249 | 249 | 239 | 56.5% | 129 | 80 | 25 | 54 | 89 | 34 | 6 | 24 | 0 | 30 | Dec 2026 |
 | New Jersey | 203 | 203 | 188 | 90.4% | 170 | 18 | 8 | 7 | 18 | 4 | 0 | 0 | 0 | 0 | Dec 2026 |
 | New Mexico | 288 | 288 | 235 | 56.6% | 133 | 77 | 49 | 13 | 96 | 57 | 0 | 25 | 7 | 22 | Dec 2026 |
 | New York | 732 | 732 | 649 | 51.0% | 328 | 245 | 210 | 77 | 302 | 147 | 3 | 73 | 28 | 51 | Dec 2026 |
@@ -164,7 +164,7 @@ Countries ranked by **Digital Sovereignty Score** — the percentage of reachabl
 | Ohio | 388 | 388 | 335 | 66.3% | 221 | 110 | 87 | 0 | 109 | 66 | 1 | 3 | 0 | 4 | Dec 2026 |
 | Oklahoma | 160 | 160 | 142 | 70.4% | 100 | 25 | 20 | 12 | 40 | 15 | 0 | 17 | 0 | 17 | Dec 2026 |
 | Oregon | 163 | 163 | 146 | 86.3% | 124 | 16 | 8 | 9 | 20 | 8 | 2 | 4 | 3 | 6 | Dec 2026 |
-| Pennsylvania | 121 | 354 | 105 | 71.4% | 75 | 26 | 16 | 13 | 30 | 13 | 0 | 4 | 4 | 4 | Dec 2026 |
+| Pennsylvania | 354 | 354 | 325 | 76.9% | 249 | 64 | 45 | 18 | 64 | 22 | 1 | 11 | 11 | 8 | Dec 2026 |
 | Puerto Rico | 496 | 496 | 461 | 46.0% | 200 | 205 | 114 | 80 | 243 | 97 | 12 | 44 | 0 | 56 | Dec 2026 |
 | Rhode Island | 108 | 108 | 98 | 68.4% | 67 | 30 | 21 | 1 | 31 | 16 | 0 | 1 | 1 | 0 | Dec 2026 |
 | South Carolina | 481 | 481 | 469 | 47.8% | 218 | 184 | 119 | 44 | 228 | 115 | 6 | 61 | 0 | 67 | Dec 2026 |
@@ -179,7 +179,7 @@ Countries ranked by **Digital Sovereignty Score** — the percentage of reachabl
 | West Virginia | 217 | 217 | 215 | 54.4% | 117 | 94 | 23 | 31 | 93 | 44 | 0 | 4 | 0 | 4 | Dec 2026 |
 | Wisconsin | 573 | 573 | 551 | 67.0% | 366 | 163 | 78 | 7 | 173 | 62 | 3 | 19 | 3 | 22 | Dec 2026 |
 | Wyoming | 30 | 30 | 24 | 41.7% | 10 | 14 | 5 | 0 | 14 | 6 | 0 | 0 | 0 | 0 | Dec 2026 |
-| **Total** | **18,468** | **65,681** | **17,112** | **62.8%** | **10,638** | **5,165** | **3,408** | **1,169** | **5,811** | **2,451** | **110** | **1,199** | **266** | **1,146** | — |
+| **Total** | **25,855** | **65,681** | **24,144** | **62.3%** | **14,893** | **7,367** | **4,743** | **1,823** | **8,266** | **3,509** | **156** | **1,728** | **416** | **1,650** | — |
 
 > Hover or focus any non-zero country-table count to preview matching pages. Activate the number to keep the preview open. Full machine-readable data is available as the [social-media-data.json artifact (machine-readable JSON)](https://github.com/mgifford/dot-gov-scans/actions/workflows/generate-scan-progress.yml).
 

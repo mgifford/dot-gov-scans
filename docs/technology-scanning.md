@@ -8,11 +8,11 @@ used by US state and federal government websites.
 
 <!-- TECH_STATS_START -->
 
-_Stats as of 2026-12-23 12:15 UTC — last scan: 2026-12-23_
+_Stats as of 2026-12-24 12:23 UTC — last scan: 2026-12-24_
 
-**57** scan batches run
+**60** scan batches run
 
-**23,547** of **65,681** available pages scanned (**35.9%** coverage)
+**37,731** of **65,681** available pages scanned (**57.4%** coverage)
 **0** pages with technology detections (**0.0%** of scanned)
 **0** unique technologies identified
 
@@ -32,7 +32,7 @@ _Stats as of 2026-12-23 12:15 UTC — last scan: 2026-12-23_
 | Connecticut | 167 | 0 | 167 | 2026-12-21 |
 | DC | 486 | 0 | 486 | 2026-12-21 |
 | Delaware | 17 | 0 | 17 | 2026-12-21 |
-| Federal | 7,889 | 0 | 50,035 | 2026-12-23 |
+| Federal | 22,073 | 0 | 50,035 | 2026-12-24 |
 | Florida | 140 | 0 | 140 | 2026-12-22 |
 | Georgia | 217 | 0 | 217 | 2026-12-22 |
 | Hawaii | 8 | 0 | 8 | 2026-12-22 |

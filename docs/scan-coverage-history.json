@@ -4870,5 +4870,33 @@
       "scanned": 17112,
       "pct": 26.05
     }
+  },
+  {
+    "date": "2026-12-24",
+    "total_available": 65681,
+    "social_media": {
+      "scanned": 25855,
+      "pct": 39.36
+    },
+    "technology": {
+      "scanned": 37731,
+      "pct": 57.45
+    },
+    "lighthouse": {
+      "scanned": 6078,
+      "pct": 9.25
+    },
+    "accessibility": {
+      "scanned": 24416,
+      "pct": 37.17
+    },
+    "third_party_js": {
+      "scanned": 8414,
+      "pct": 12.81
+    },
+    "combined_reachability": {
+      "scanned": 24144,
+      "pct": 36.76
+    }
   }
 ]
