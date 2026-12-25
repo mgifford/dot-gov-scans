@@ -9,18 +9,18 @@ daily schedule; each URL is refreshed at most once per month.
 
 <!-- LIGHTHOUSE_STATS_START -->
 
-_Stats as of 2026-12-24 12:23 UTC — last scan: 2026-12-23_
+_Stats as of 2026-12-25 12:09 UTC — last scan: 2026-12-25_
 
-**27** scan batches run
+**35** scan batches run
 
-**6,164** of **65,681** available pages audited (**9.4%** coverage)
-**6,078** successful audits (**98.6%** of audited)
+**8,346** of **65,681** available pages audited (**12.7%** coverage)
+**8,228** successful audits (**98.6%** of audited)
 
 **Overall average Lighthouse scores** (0–100 scale):
 
 | Performance | Accessibility | Best Practices | SEO |
 |:-----------:|:-------------:|:--------------:|:---:|
-| 94 | 90 | 87 | 85 |
+| 94 | 90 | 88 | 85 |
 
 ---
 
@@ -55,6 +55,14 @@ _Stats as of 2026-12-24 12:23 UTC — last scan: 2026-12-23_
 | Michigan | 122 | 122 | 97 | 91 | 88 | 83 | 2026-12-23 |
 | Minnesota | 785 | 785 | 97 | 90 | 89 | 86 | 2026-12-23 |
 | Mississippi | 339 | 486 | 97 | 86 | 81 | 80 | 2026-12-23 |
+| Missouri | 336 | 336 | 95 | 93 | 89 | 89 | 2026-12-24 |
+| Montana | 264 | 264 | 96 | 93 | 85 | 87 | 2026-12-24 |
+| Nebraska | 205 | 205 | 93 | 92 | 84 | 89 | 2026-12-24 |
+| Nevada | 358 | 358 | 97 | 91 | 92 | 82 | 2026-12-24 |
+| New Hampshire | 249 | 249 | 92 | 96 | 95 | 93 | 2026-12-25 |
+| New Jersey | 203 | 203 | 87 | 83 | 86 | 86 | 2026-12-25 |
+| New Mexico | 288 | 288 | 87 | 87 | 88 | 85 | 2026-12-25 |
+| New York | 279 | 732 | 89 | 91 | 92 | 90 | 2026-12-25 |
 
 > Hover or focus any non-zero Audited count to preview matching pages. Activate the number to keep the preview open and download a CSV for that country. Scores are averages across all successfully audited URLs, displayed as 0–100 (Lighthouse stores scores as 0.0–1.0 internally).
 

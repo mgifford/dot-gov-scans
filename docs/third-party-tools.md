@@ -8,14 +8,14 @@ and other hosted resources loaded by US state and federal government websites.
 
 <!-- THIRD_PARTY_JS_STATS_START -->
 
-_Stats as of 2026-12-24 12:23 UTC — last scan: 2026-12-24_
+_Stats as of 2026-12-25 12:10 UTC — last scan: 2026-12-24_
 
-**27** scan batches run
+**35** scan batches run
 
-**8,414** of **65,681** available pages scanned (**12.8%** coverage)
-**8,016** of **8,414** scanned pages were reachable (**95.3%**)
-**4,907** reachable pages loaded at least one third-party script (**61.2%** of reachable)
-**7,885** known third-party service loads identified
+**10,470** of **65,681** available pages scanned (**15.9%** coverage)
+**10,000** of **10,470** scanned pages were reachable (**95.5%**)
+**6,139** reachable pages loaded at least one third-party script (**61.4%** of reachable)
+**9,735** known third-party service loads identified
 **20** unique known services across **14** categories
 
 ---
@@ -29,12 +29,12 @@ _Stats as of 2026-12-24 12:23 UTC — last scan: 2026-12-24_
 | American Samoa | 7 | 7 | 7 | 4 | 4 | 2026-12-21 |
 | Arizona | 337 | 337 | 330 | 62 | 88 | 2026-12-24 |
 | Arkansas | 29 | 29 | 24 | 20 | 25 | 2026-12-24 |
-| California | 2,495 | 2,495 | 2,383 | 1,716 | 3,327 | 2026-12-24 |
+| California | 2,495 | 2,495 | 2,386 | 1,719 | 3,334 | 2026-12-24 |
 | Colorado | 134 | 134 | 129 | 66 | 63 | 2026-12-24 |
 | Connecticut | 167 | 167 | 157 | 67 | 83 | 2026-12-24 |
 | DC | 486 | 486 | 480 | 416 | 530 | 2026-12-24 |
 | Delaware | 17 | 17 | 17 | 17 | 41 | 2026-12-23 |
-| Federal | 4,660 | 50,035 | 4,416 | 2,500 | 3,688 | 2026-12-24 |
+| Federal | 6,716 | 50,035 | 6,397 | 3,729 | 5,531 | 2026-12-24 |
 
 > Hover or focus any non-zero country-table count to preview matching pages. Activate the number to keep the preview open and download a CSV for that country and metric from [Download machine-readable third-party tools data (JSON)](third-party-tools-data.json).
 
@@ -44,45 +44,45 @@ _Stats as of 2026-12-24 12:23 UTC — last scan: 2026-12-24_
 
 | # | Service | Loads |
 |--:|---------|------:|
-| 1 | Google Analytics (GA4) | **2,408** |
-| 2 | Google Tag Manager | **999** |
-| 3 | jsDelivr CDN | **932** |
-| 4 | cdnjs (Cloudflare CDN) | **763** |
-| 5 | jQuery | **701** |
-| 6 | Google reCAPTCHA | **566** |
-| 7 | Font Awesome | **492** |
-| 8 | Google Hosted Libraries | **317** |
-| 9 | unpkg CDN | **316** |
-| 10 | Facebook Pixel | **98** |
-| 11 | Bootstrap | **94** |
-| 12 | Adobe Dynamic Tag Management / Launch | **72** |
-| 13 | Cloudflare Turnstile / Challenge | **44** |
-| 14 | Sentry | **35** |
+| 1 | Google Analytics (GA4) | **2,864** |
+| 2 | jsDelivr CDN | **1,242** |
+| 3 | Google Tag Manager | **1,150** |
+| 4 | cdnjs (Cloudflare CDN) | **1,056** |
+| 5 | jQuery | **819** |
+| 6 | Google reCAPTCHA | **690** |
+| 7 | Font Awesome | **644** |
+| 8 | Google Hosted Libraries | **395** |
+| 9 | unpkg CDN | **371** |
+| 10 | Facebook Pixel | **129** |
+| 11 | Bootstrap | **127** |
+| 12 | Adobe Dynamic Tag Management / Launch | **84** |
+| 13 | Sentry | **58** |
+| 14 | Cloudflare Turnstile / Challenge | **52** |
 | 15 | Google Analytics (Universal) | **20** |
 | 16 | Cloudflare Web Analytics | **10** |
-| 17 | Stripe | **5** |
-| 18 | Usercentrics | **5** |
-| 19 | HubSpot | **4** |
-| 20 | OneTrust | **4** |
+| 17 | HubSpot | **7** |
+| 18 | Stripe | **7** |
+| 19 | Usercentrics | **5** |
+| 20 | OneTrust | **5** |
 
 ### Top Service Categories
 
 | # | Category | Loads |
 |--:|----------|------:|
-| 1 | Analytics | **2,608** |
-| 2 | CDN | **2,328** |
-| 3 | Tag Manager | **1,071** |
-| 4 | JavaScript Library | **1,018** |
-| 5 | Security | **610** |
-| 6 | CAPTCHA | **566** |
-| 7 | Icon Library | **492** |
-| 8 | Advertising | **98** |
-| 9 | UI Framework | **94** |
-| 10 | Error Tracking | **35** |
-| 11 | Cookie Consent | **9** |
-| 12 | Payments | **5** |
-| 13 | CRM | **4** |
-| 14 | Marketing | **4** |
+| 1 | Analytics | **3,107** |
+| 2 | CDN | **3,064** |
+| 3 | Tag Manager | **1,234** |
+| 4 | JavaScript Library | **1,214** |
+| 5 | Security | **742** |
+| 6 | CAPTCHA | **690** |
+| 7 | Icon Library | **644** |
+| 8 | Advertising | **129** |
+| 9 | UI Framework | **127** |
+| 10 | Error Tracking | **58** |
+| 11 | Cookie Consent | **10** |
+| 12 | CRM | **7** |
+| 13 | Marketing | **7** |
+| 14 | Payments | **7** |
 
 📥 Machine-readable results: [Download machine-readable third-party tools data (JSON)](third-party-tools-data.json)
 
