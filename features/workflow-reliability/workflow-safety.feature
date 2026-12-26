@@ -15,7 +15,7 @@ Feature: Workflow reliability behavior
   @site
   Scenario: Gate generated site accessibility checks in CI
     Given the documentation site is generated for CI
-    When the site accessibility workflow runs on schedule or manual trigger
+    When the site accessibility workflow runs on a pull request, a push or a manual trigger
     Then Playwright-powered axe checks run against generated pages
     And CI fails when accessibility violations are detected
 

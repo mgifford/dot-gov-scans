@@ -33,7 +33,7 @@ pins and licensing signals to support legal and security review.
 | Component | Version | Purpose | License |
 | --- | --- | --- | --- |
 | @axe-core/playwright | ^4.10.2 | Accessibility test integration | MPL-2.0 |
-| playwright | ^1.54.2 | Browser automation for accessibility checks | Apache-2.0 |
+| playwright | ^1.66.1 | Browser automation for accessibility checks | Apache-2.0 |
 
 ## Toolchain and Platform Components
 
