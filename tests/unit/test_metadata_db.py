@@ -127,3 +127,67 @@ def test_repair_never_overwrites_a_file(tmp_path: Path) -> None:
     database = _database(tmp_path / "metadata.db", rows=1)
     with pytest.raises(FileExistsError):
         metadata_db.repair(database, database)
+
+
+def _add_result(path: Path, url: str, scan_id: str, scanned_at: str) -> None:
+    conn = sqlite3.connect(path)
+    conn.execute(
+        f"INSERT INTO {TABLE} (url, country_code, scan_id, scanned_at) "
+        "VALUES (?, 'TEST', ?, ?)",
+        (url, scan_id, scanned_at),
+    )
+    conn.commit()
+    conn.close()
+
+
+def test_merge_only_fills_gaps(tmp_path: Path) -> None:
+    """Current results stay as they are; missing URLs get their newest old result."""
+    older = _database(tmp_path / "older.db", rows=0)
+    current = _database(tmp_path / "current.db", rows=0)
+    _add_result(older, "https://example.org/both", "old", "2026-11-01")
+    _add_result(older, "https://example.org/gap", "newer", "2026-11-02")
+    _add_result(older, "https://example.org/gap", "older", "2026-10-01")
+    _add_result(current, "https://example.org/both", "now", "2026-12-22")
+    original = older.read_bytes()
+
+    assert metadata_db.merge(older, current)[TABLE] == {"added": 1, "urls": 2}
+    assert metadata_db.merge(older, current)[TABLE] == {"added": 0, "urls": 2}
+
+    conn = sqlite3.connect(current)
+    rows = set(conn.execute(f"SELECT url, scan_id, scanned_at FROM {TABLE}"))
+    conn.close()
+    assert rows == {
+        ("https://example.org/both", "now", "2026-12-22"),
+        ("https://example.org/gap", "newer", "2026-11-02"),
+    }
+    assert older.read_bytes() == original
+
+
+def test_merge_leaves_out_url_validation(tmp_path: Path) -> None:
+    """An old failure must not count towards removing a URL."""
+    older = _database(tmp_path / "older.db", rows=0)
+    current = _database(tmp_path / "current.db", rows=0)
+    conn = sqlite3.connect(older)
+    conn.execute(
+        "INSERT INTO url_validation_results "
+        "(url, country_code, scan_id, is_valid, failure_count) "
+        "VALUES ('https://example.org/', 'TEST', 'old', 0, 1)"
+    )
+    conn.commit()
+    conn.close()
+
+    metadata_db.merge(older, current)
+
+    conn = sqlite3.connect(current)
+    count = conn.execute("SELECT count(*) FROM url_validation_results").fetchone()[0]
+    conn.close()
+    assert count == 0
+
+
+def test_merge_rejects_a_damaged_database(tmp_path: Path) -> None:
+    """Nothing is written when either file is damaged."""
+    older = _database(tmp_path / "older.db")
+    _damage(older)
+    current = _database(tmp_path / "current.db", rows=1)
+    with pytest.raises(ValueError):
+        metadata_db.merge(older, current)

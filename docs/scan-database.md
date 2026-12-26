@@ -50,13 +50,24 @@ If a workflow reports that the database is damaged or missing:
 
 1. In **Actions**, open the failed run. The step "Find the newest scan database"
    shows the ID of the run that saved the database.
-2. Run the **Restore Metadata** workflow with that run ID. To go back further,
+2. Run the **Restore Metadata** workflow with that run ID and the mode
+   **replace**. To go back further,
    use the ID of any earlier run that has a `validation-metadata` artifact.
 3. Read the run summary. If the database was damaged, it lists how many rows
    were recovered from each table.
 
 Restoring an earlier copy replaces the current one, so results saved since then
 are no longer used. They stay available in their own artifacts for 90 days.
+
+### Recovering older results
+
+If the current database is healthy but lacks older results, run **Restore
+Metadata** with the mode **merge**. It adds the newest older result for each URL
+that has no current one. Current results never change. These are left out:
+
+- repeat scans of the same URL, to keep the database small
+- URL validation results, because an old failure followed by one new failure
+  would remove a URL too early
 
 To check or repair a downloaded copy yourself:
 
@@ -66,4 +77,8 @@ python3 scripts/metadata_db.py check metadata.db
 
 ```bash
 python3 scripts/metadata_db.py repair metadata.db repaired.db
+```
+
+```bash
+python3 scripts/metadata_db.py merge older.db metadata.db
 ```
