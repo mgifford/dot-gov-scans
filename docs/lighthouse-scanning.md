@@ -9,7 +9,7 @@ daily schedule; each URL is refreshed at most once per month.
 
 <!-- LIGHTHOUSE_STATS_START -->
 
-_Stats as of 2026-12-25 12:09 UTC — last scan: 2026-12-25_
+_Stats as of 2026-12-26 11:39 UTC — last scan: 2026-12-25_
 
 **35** scan batches run
 
