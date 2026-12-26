@@ -28,6 +28,7 @@ Executable BDD specs live under `features/` and are organized by behavior pillar
 | FTR-REP-002 | Reporting | Operator can generate scan progress outputs consistently | `features/reporting/report-generation.feature` | `src/cli/generate_scan_progress.py`, `tests/unit/test_generate_scan_progress.py` |
 | FTR-WF-001 | Workflow reliability | Batch validation workflows can be resumed/cancelled safely | `features/workflow-reliability/workflow-safety.feature` | `.github/workflows/validate-urls-batch.yml`, `tests/unit/test_monitor_workflows_workflow.py` |
 | FTR-WF-002 | Workflow reliability | Generated site accessibility checks run as predictable CI gate | `features/workflow-reliability/workflow-safety.feature` | `scripts/run-axe-site-check.mjs`, `.github/workflows/axe-site-accessibility.yml`, `package.json` |
+| FTR-WF-003 | Workflow reliability | Scan history is never replaced by an empty or damaged database | `features/workflow-reliability/workflow-safety.feature` | `scripts/metadata_db.py`, `.github/actions/`, `tests/unit/test_metadata_db.py`, `tests/unit/test_metadata_workflows.py` |
 
 ## Test-Layer Split
 

@@ -126,3 +126,8 @@ When AI tools are used, contributors should keep this section updated with:
 - Model/tool name
 - Scope of use (code, tests, docs, refactoring)
 - Whether AI is used only at build-time or also at runtime
+
+Recorded use:
+
+- Claude (Anthropic): scan database safety checks and scan schedule changes, covering
+  workflows, code, tests and documentation. Build-time only.

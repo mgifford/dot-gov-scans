@@ -1078,26 +1078,26 @@ def _write_priority_guide(f) -> None:
         "Scans are ordered from **highest** to **lowest** priority:\n\n"
     )
     f.write(
-        "1. **Social Media Scan** — runs every 2 hours; downloads and "
+        "1. **Social Media Scan** — runs once a day; downloads and "
         "parses full pages, confirming reachability *and* detecting social "
         "links in one pass.\n"
     )
     f.write(
-        "2. **Accessibility Statement Scan** — runs every 4 hours; checks "
+        "2. **Accessibility Statement Scan** — runs once a day; checks "
         "whether each page links to an accessibility statement as required "
         "by ADA Title II compliance for USA government websites.\n"
     )
     f.write(
-        "3. **Technology Scan** — runs every 4 hours; detects CMS, framework, "
+        "3. **Technology Scan** — runs once a day; detects CMS, framework, "
         "and analytics platforms.\n"
     )
     f.write(
-        "4. **Lighthouse Scan** — runs 3× per day (03:00, 11:00, 19:00 UTC); "
+        "4. **Lighthouse Scan** — runs once a day; "
         "measures performance, "
         "accessibility (WCAG), best practices, and SEO for each URL.\n"
     )
     f.write(
-        "5. **URL Validation** — runs every 6 hours in the background; "
+        "5. **URL Validation** — runs once a day in the background; "
         "a lightweight redirect/404 check that is **automatically skipped** "
         "for URLs already confirmed reachable by a higher-priority scan "
         "within the last 30 days.\n"
@@ -1110,7 +1110,7 @@ def _write_priority_guide(f) -> None:
     )
     f.write("### Why are Social Media and URL Validation counts different?\n\n")
     f.write(
-        "The Social Media scanner runs more frequently than URL Validation "
+        "The Social Media scanner checks more URLs per run than URL Validation "
         "and therefore covers more URLs over time.  Because the Social Media "
         "scanner already confirms whether each URL is reachable, the URL "
         "Validation job automatically *skips* any page already confirmed "

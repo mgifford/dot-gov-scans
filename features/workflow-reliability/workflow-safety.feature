@@ -18,3 +18,10 @@ Feature: Workflow reliability behavior
     When the site accessibility workflow runs on schedule or manual trigger
     Then Playwright-powered axe checks run against generated pages
     And CI fails when accessibility violations are detected
+
+  # FTR-WF-003
+  Scenario: Protect the scan history
+    Given the scan database is missing or damaged
+    When a scan workflow starts
+    Then the workflow stops before scanning
+    And the last saved copy of the database is kept
