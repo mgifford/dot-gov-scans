@@ -7,6 +7,11 @@ const siteDir = process.env.A11Y_SITE_DIR || "_site";
 const siteBaseUrl = process.env.A11Y_BASE_URL || "http://127.0.0.1:4000";
 const rootDir = path.resolve(siteDir);
 
+// Rows in a generated table all have the same structure, so testing the first
+// ones is enough.  domains.html has about 30,000 rows, which axe cannot finish
+// within the job's time limit.
+const MAX_TABLE_ROWS = 100;
+
 async function collectHtmlFiles(dir) {
   const entries = await readdir(dir, { withFileTypes: true });
   const htmlFiles = await Promise.all(
@@ -58,6 +63,19 @@ function formatViolation(violation) {
   ].join("\n");
 }
 
+/** Remove the rows after MAX_TABLE_ROWS and return how many were removed. */
+async function shortenTables(page) {
+  return page.evaluate((maxRows) => {
+    let removed = 0;
+    for (const body of document.querySelectorAll("tbody")) {
+      const extra = Array.from(body.rows).slice(maxRows);
+      extra.forEach((row) => row.remove());
+      removed += extra.length;
+    }
+    return removed;
+  }, MAX_TABLE_ROWS);
+}
+
 async function run() {
   const htmlFiles = await collectHtmlFiles(rootDir);
   if (!htmlFiles.length) {
@@ -69,11 +87,27 @@ async function run() {
   const page = await context.newPage();
   const failures = [];
 
+  // Without its CSS and scripts, a page would be tested in a state that visitors
+  // never see.
+  const missingFiles = new Set();
+  page.on("response", (response) => {
+    if (response.status() >= 400 && new URL(response.url()).origin === new URL(siteBaseUrl).origin) {
+      missingFiles.add(response.url());
+    }
+  });
+
   try {
     for (const filePath of htmlFiles) {
       const url = toPageUrl(filePath);
       process.stdout.write(`Checking ${url}\n`);
       await page.goto(url, { waitUntil: "networkidle" });
+
+      const removedRows = await shortenTables(page);
+      if (removedRows) {
+        process.stdout.write(
+          `  Tested the first ${MAX_TABLE_ROWS} rows of each table; left out ${removedRows} rows.\n`,
+        );
+      }
 
       const results = await new AxeBuilder({ page })
         // US ADA Title II requires WCAG 2.1 AA — WCAG 2.2 rules are intentionally excluded.
@@ -90,6 +124,12 @@ async function run() {
   } finally {
     await context.close();
     await browser.close();
+  }
+
+  if (missingFiles.size) {
+    throw new Error(
+      `The site did not load completely. Missing:\n${[...missingFiles].join("\n")}`,
+    );
   }
 
   if (!failures.length) {
