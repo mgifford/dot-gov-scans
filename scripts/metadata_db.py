@@ -11,6 +11,7 @@ Usage::
         | python3 scripts/metadata_db.py latest --branch main
     python3 scripts/metadata_db.py check data/metadata.db
     python3 scripts/metadata_db.py repair damaged.db data/metadata.db
+    python3 scripts/metadata_db.py merge older.db data/metadata.db
 """
 
 from __future__ import annotations
@@ -28,6 +29,18 @@ CHUNK = 20_000
 # When the size of a damaged table is unknown, ``repair`` stops after this many
 # chunks in a row without a readable row.
 MAX_EMPTY_CHUNKS = 3
+
+# Tables that ``merge`` fills in from an older copy.  ``url_validation_results``
+# is left out on purpose: a URL is removed after two failures in a row, so an old
+# failure followed by one new failure would remove it too early.
+MERGE_TABLES = (
+    "url_accessibility_results",
+    "url_lighthouse_results",
+    "url_overlay_results",
+    "url_social_media_results",
+    "url_tech_results",
+    "url_third_party_js_results",
+)
 
 
 def latest_run_id(payload: dict[str, Any], branch: str) -> int | None:
@@ -203,6 +216,67 @@ def repair(source_path: Path, target_path: Path) -> dict[str, dict[str, int | No
     return report
 
 
+def merge(older_path: Path, current_path: Path) -> dict[str, dict[str, int]]:
+    """Add the newest older result for each URL that has no current result.
+
+    Results already in the current database are never changed, and the older file
+    is not modified.  Repeat scans of the same URL are not copied, which keeps the
+    database small.
+
+    Returns:
+        ``{table: {"added": rows added, "urls": URLs that now have a result}}``
+    """
+    for path in (older_path, current_path):
+        if problems := find_problems(path):
+            raise ValueError(f"{path}: {problems[0]}")
+    older = sqlite3.connect(f"{older_path.resolve().as_uri()}?mode=ro", uri=True)
+    current = sqlite3.connect(current_path)
+    try:
+        report = {}
+        with current:
+            for table in MERGE_TABLES:
+                report[table] = _merge_table(older, current, table)
+    finally:
+        older.close()
+        current.close()
+    return report
+
+
+def _merge_table(
+    older: sqlite3.Connection, current: sqlite3.Connection, table: str
+) -> dict[str, int]:
+    """Merge one table; see ``merge``."""
+    info = f'PRAGMA table_info("{table}")'
+    older_columns = {row[1] for row in older.execute(info)}
+    columns = [row[1] for row in current.execute(info) if row[1] in older_columns]
+    if not columns:
+        return {"added": 0, "urls": 0}
+
+    keys = f'SELECT url, country_code FROM "{table}"'
+    present = set(current.execute(keys))
+    newest: dict[tuple[str, str], tuple[str, int]] = {}
+    for rowid, url, country_code, scanned_at in older.execute(
+        f'SELECT rowid, url, country_code, scanned_at FROM "{table}" NOT INDEXED'
+    ):
+        key = (url, country_code)
+        found = (scanned_at or "", rowid)
+        if key not in present and found > newest.get(key, ("", 0)):
+            newest[key] = found
+
+    names = ", ".join(f'"{column}"' for column in columns)
+    marks = ", ".join("?" for _ in columns)
+    before = current.total_changes
+    for _, rowid in sorted(newest.values(), key=lambda found: found[1]):
+        row = older.execute(
+            f'SELECT {names} FROM "{table}" WHERE rowid = ?', (rowid,)
+        ).fetchone()
+        current.execute(f'INSERT INTO "{table}" ({names}) VALUES ({marks})', row)
+    return {
+        "added": current.total_changes - before,
+        "urls": len(present) + len(newest),
+    }
+
+
 def main(argv: list[str] | None = None) -> int:
     """Run the requested command and return the process exit code."""
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
@@ -214,6 +288,9 @@ def main(argv: list[str] | None = None) -> int:
     fix = commands.add_parser("repair", help="rebuild a damaged database")
     fix.add_argument("source", type=Path)
     fix.add_argument("target", type=Path)
+    add = commands.add_parser("merge", help="fill gaps from an older database")
+    add.add_argument("older", type=Path)
+    add.add_argument("current", type=Path)
     args = parser.parse_args(argv)
 
     if args.command == "latest":
@@ -227,6 +304,14 @@ def main(argv: list[str] | None = None) -> int:
         for problem in problems:
             print(f"Database problem: {problem}", file=sys.stderr)
         return 1 if problems else 0
+
+    if args.command == "merge":
+        for table, result in merge(args.older, args.current).items():
+            print(
+                f"{table}: added {result['added']:,} older results, "
+                f"{result['urls']:,} URLs now have a result"
+            )
+        return 0
 
     for table, result in repair(args.source, args.target).items():
         expected = result["expected"]

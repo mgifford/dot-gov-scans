@@ -54,7 +54,11 @@ def test_restore_failures_stop_the_run(path: Path) -> None:
             assert step["id"] == "metadata"
             assert "continue-on-error" not in step
         if step.get("uses") == SAVE:
-            assert step["if"] == "always() && steps.metadata.outcome == 'success'"
+            # Without a condition, any earlier failure prevents the save.
+            assert step.get("if") in {
+                None,
+                "always() && steps.metadata.outcome == 'success'",
+            }
     for job in workflow["jobs"].values():
         assert job["permissions"]["actions"] in {"read", "write"}
 
