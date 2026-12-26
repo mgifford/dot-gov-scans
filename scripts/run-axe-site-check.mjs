@@ -100,7 +100,10 @@ async function run() {
     for (const filePath of htmlFiles) {
       const url = toPageUrl(filePath);
       process.stdout.write(`Checking ${url}\n`);
-      await page.goto(url, { waitUntil: "networkidle" });
+      // Very long pages can reach "networkidle" before they are fully parsed, so
+      // wait for the whole page first.
+      await page.goto(url, { waitUntil: "load" });
+      await page.waitForLoadState("networkidle");
 
       const removedRows = await shortenTables(page);
       if (removedRows) {
