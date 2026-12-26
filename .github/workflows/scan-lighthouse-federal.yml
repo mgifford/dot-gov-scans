@@ -1,19 +1,11 @@
 name: Scan Lighthouse (Federal)
 
 on:
-  # Run 6× per day at a 1-hour offset from the general Lighthouse workflow
-  # (01:00, 05:00, 09:00, 13:00, 17:00, 21:00 UTC) to prevent simultaneous
-  # validation-metadata artifact writes.  The general workflow runs at
-  # 00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC.
-  #
-  # The federal seed has ~50,035 URLs (76 % of all URLs).  Dedicating a
-  # separate workflow to it — running in parallel with the general workflow
-  # via a different concurrency group — effectively doubles overall Lighthouse
-  # throughput and cuts the time to complete a first full pass from ~31 days
-  # to ~5 days when combined with the increased frequency and concurrency in
-  # scan-lighthouse.yml.
+  # Once a day.  The federal seed has about 50,000 URLs, so each run scans one
+  # of 36 batches (about 1,390 URLs) and a full pass takes 36 days.
+  # All schedules are listed in docs/scan-database.md.
   schedule:
-    - cron: '0 1,5,9,13,17,21 * * *'
+    - cron: '20 15 * * *'
 
   # Allow manual trigger
   workflow_dispatch:
@@ -34,9 +26,9 @@ on:
         default: '30'
         type: string
       federal_url_batch_count:
-        description: 'Number of deterministic federal URL batches (default: 144)'
+        description: 'Number of deterministic federal URL batches (default: 36)'
         required: false
-        default: '144'
+        default: '36'
         type: string
       federal_url_batch_index:
         description: 'Zero-based federal URL batch index override (empty = auto-rotate)'
@@ -44,11 +36,10 @@ on:
         default: ''
         type: string
 
-# Separate concurrency group from the general Lighthouse workflow so both can
-# run simultaneously.  cancel-in-progress: false ensures a long federal scan
-# is never cancelled by a newer scheduled trigger.
+# Only one workflow at a time may use the shared scan database, because each
+# run replaces the whole file when it saves.  See docs/scan-database.md.
 concurrency:
-  group: lighthouse-scan-federal
+  group: metadata-db
   cancel-in-progress: false
 
 jobs:
@@ -82,36 +73,18 @@ jobs:
         run: |
           npm install -g lighthouse
 
-      - name: Find latest metadata artifact run ID
-        id: find-metadata
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          RUN_ID=$(gh api --paginate "/repos/${{ github.repository }}/actions/artifacts?per_page=100&name=validation-metadata" \
-            --jq '.artifacts[] | select(.expired == false) | "\(.created_at) \(.workflow_run.id)"' \
-            2>/dev/null | sort -rk1 | head -1 | awk '{print $2}' || echo "")
-          echo "run_id=${RUN_ID}" >> $GITHUB_OUTPUT
-          if [ -n "$RUN_ID" ]; then
-            echo "Found validation-metadata artifact from run $RUN_ID"
-          else
-            echo "No validation-metadata artifact found — will start with fresh database"
-          fi
-
-      - name: Download previous metadata DB (if exists)
-        if: steps.find-metadata.outputs.run_id != ''
-        continue-on-error: true
-        uses: actions/download-artifact@v8
+      - name: Restore scan database
+        id: metadata
+        uses: ./.github/actions/restore-metadata
         with:
-          name: validation-metadata
-          path: data/
-          run-id: ${{ steps.find-metadata.outputs.run_id }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Run Lighthouse scan (Federal seed)
         env:
-          FEDERAL_URL_BATCH_COUNT: ${{ github.event.inputs.federal_url_batch_count || '144' }}
+          FEDERAL_URL_BATCH_COUNT: ${{ github.event.inputs.federal_url_batch_count || '36' }}
           FEDERAL_URL_BATCH_INDEX: ${{ github.event.inputs.federal_url_batch_index || '' }}
         run: |
+          set -o pipefail
           if ! [[ "$FEDERAL_URL_BATCH_COUNT" =~ ^[0-9]+$ ]] || [ "$FEDERAL_URL_BATCH_COUNT" -lt 1 ]; then
             echo "federal_url_batch_count must be a positive integer" >&2
             exit 1
@@ -131,16 +104,8 @@ jobs:
 
           batch_count = int(sys.argv[1])
           now = datetime.now(timezone.utc)
-          # Scheduled federal runs execute in 6 UTC slots/day: 01,05,09,13,17,21
-          # (matching this workflow's cron schedule).
-          # Map each slot to a deterministic per-day increment [0..5].
-          # Manual runs may not match a scheduled slot; those default to slot 0.
-          slots = {1: 0, 5: 1, 9: 2, 13: 3, 17: 4, 21: 5}
-          slot_index = slots.get(now.hour, 0)
-          # Monotonic cycle counter: increments once per schedule slot (6/day), then
-          # rotates through all URL batches via modulo.
-          cycle_number = (now.toordinal() * 6) + slot_index
-          print(cycle_number % batch_count)
+          # One batch per day, moving through all the batches in turn.
+          print(now.toordinal() % batch_count)
           PY
           )"
             echo "Auto-selected federal URL batch index: $URL_BATCH_INDEX"
@@ -167,22 +132,14 @@ jobs:
         with:
           name: lighthouse-federal-scan-${{ github.run_number }}
           path: |
-            data/metadata.db
             lighthouse-federal-scan-output.txt
             data/toon-seeds/federal_lighthouse.toon
           retention-days: 90
           if-no-files-found: warn
 
-      - name: Update shared validation metadata
-        if: always()
-        uses: actions/upload-artifact@v7
-        with:
-          name: validation-metadata
-          path: |
-            data/metadata.db
-          retention-days: 90
-          overwrite: true
-          if-no-files-found: warn
+      - name: Save scan database
+        if: always() && steps.metadata.outcome == 'success'
+        uses: ./.github/actions/save-metadata
 
       - name: Display scan summary
         if: always()

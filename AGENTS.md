@@ -83,6 +83,7 @@ When updating code or UX:
 ### Storage
 
 - Validation metadata lives in `data/metadata.db` (not committed)
+- Every workflow that uses `data/metadata.db` must use the `restore-metadata` and `save-metadata` actions and the `metadata-db` concurrency group; see `docs/scan-database.md`
 - Batch state is tracked in `validation_batch_state`
 - Schema is defined in `src/storage/schema.py`
 

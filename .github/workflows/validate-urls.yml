@@ -18,11 +18,10 @@ on:
         default: '30'
         type: string
 
-# Validation is a low-priority background task. Keep validation workflows
-# serialized with each other so they do not race on the shared metadata
-# artifact, but do not let them block the richer scan workflows.
+# Only one workflow at a time may use the shared scan database, because each
+# run replaces the whole file when it saves.  See docs/scan-database.md.
 concurrency:
-  group: validation-background
+  group: metadata-db
   cancel-in-progress: false
 
 jobs:
@@ -31,6 +30,7 @@ jobs:
     timeout-minutes: 120
     permissions:
       contents: read
+      actions: read
     
     steps:
       - name: Checkout repository
@@ -46,16 +46,16 @@ jobs:
         run: |
           pip install -r requirements.txt
 
-      - name: Download previous metadata DB (if exists)
-        continue-on-error: true
-        uses: actions/download-artifact@v8
+      - name: Restore scan database
+        id: metadata
+        uses: ./.github/actions/restore-metadata
         with:
-          name: validation-metadata
-          path: data/
-      
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+
       - name: Run URL validation (specific seed)
         if: ${{ github.event.inputs.country != '' }}
         run: |
+          set -o pipefail
           python3 -m src.cli.validate_urls \
             --country "${{ github.event.inputs.country }}" \
             --rate-limit "${{ github.event.inputs.rate_limit }}" \
@@ -65,6 +65,7 @@ jobs:
       - name: Run URL validation (all seeds)
         if: ${{ github.event.inputs.country == '' }}
         run: |
+          set -o pipefail
           # --max-runtime 110 leaves a 10-minute safety buffer before the
           # 120-minute GitHub Actions job timeout so results can be saved.
           python3 -m src.cli.validate_urls \
@@ -88,21 +89,13 @@ jobs:
           path: |
             validation-report.md
             validation-output.txt
-            data/metadata.db
           retention-days: 90
           if-no-files-found: warn
 
-      - name: Update shared validation metadata
-        if: always()
-        uses: actions/upload-artifact@v7
-        with:
-          name: validation-metadata
-          path: |
-            data/metadata.db
-          retention-days: 90
-          overwrite: true
-          if-no-files-found: warn
-      
+      - name: Save scan database
+        if: always() && steps.metadata.outcome == 'success'
+        uses: ./.github/actions/save-metadata
+
       - name: Display report summary
         if: always()
         run: |

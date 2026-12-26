@@ -1,18 +1,11 @@
 name: Scan Lighthouse
 
 on:
-  # Run 6× per day (every 4 hours) to build up progressive coverage faster.
-  # With --concurrency 5 and --only-categories=performance,accessibility,
-  # best-practices,seo each URL takes ~20-30 s, giving ~850-1,100 URLs per
-  # 85-minute run → ~6,000 URLs/day across this workflow + the dedicated
-  # federal workflow (scan-lighthouse-federal.yml).  With
-  # --skip-recently-scanned-days 30 each URL is refreshed at most once per
-  # month, so the focus stays on uncovered URLs.
-  # Runs at 00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC (even hours).
-  # The dedicated federal workflow (scan-lighthouse-federal.yml) runs at a
-  # 1-hour offset (01:00, 05:00, …) to avoid simultaneous artifact writes.
+  # Once a day, in its own time slot so that it does not overlap other scans.
+  # URLs scanned in the last 30 days are skipped, so each run continues where
+  # the last one stopped.  All schedules are listed in docs/scan-database.md.
   schedule:
-    - cron: '0 0,4,8,12,16,20 * * *'
+    - cron: '20 12 * * *'
 
   # Allow manual trigger for a single seed (jurisdiction) or all seeds
   workflow_dispatch:
@@ -37,10 +30,10 @@ on:
         default: '30'
         type: string
 
-# Lighthouse has its own concurrency group so frequent metadata-scan workflows
-# (social media every 2 h, tech every 4 h) can never cancel a Lighthouse run.
+# Only one workflow at a time may use the shared scan database, because each
+# run replaces the whole file when it saves.  See docs/scan-database.md.
 concurrency:
-  group: lighthouse-scan
+  group: metadata-db
   cancel-in-progress: false
 
 jobs:
@@ -74,34 +67,16 @@ jobs:
         run: |
           npm install -g lighthouse
 
-      - name: Find latest metadata artifact run ID
-        id: find-metadata
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          RUN_ID=$(gh api --paginate "/repos/${{ github.repository }}/actions/artifacts?per_page=100&name=validation-metadata" \
-            --jq '.artifacts[] | select(.expired == false) | "\(.created_at) \(.workflow_run.id)"' \
-            2>/dev/null | sort -rk1 | head -1 | awk '{print $2}' || echo "")
-          echo "run_id=${RUN_ID}" >> $GITHUB_OUTPUT
-          if [ -n "$RUN_ID" ]; then
-            echo "Found validation-metadata artifact from run $RUN_ID"
-          else
-            echo "No validation-metadata artifact found — will start with fresh database"
-          fi
-
-      - name: Download previous metadata DB (if exists)
-        if: steps.find-metadata.outputs.run_id != ''
-        continue-on-error: true
-        uses: actions/download-artifact@v8
+      - name: Restore scan database
+        id: metadata
+        uses: ./.github/actions/restore-metadata
         with:
-          name: validation-metadata
-          path: data/
-          run-id: ${{ steps.find-metadata.outputs.run_id }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Run Lighthouse scan (specific seed)
         if: ${{ github.event.inputs.country != '' }}
         run: |
+          set -o pipefail
           python3 -m src.cli.scan_lighthouse \
             --country "${{ github.event.inputs.country }}" \
             --rate-limit "${{ github.event.inputs.rate_limit || '0.5' }}" \
@@ -114,6 +89,7 @@ jobs:
       - name: Run Lighthouse scan (all seeds)
         if: ${{ github.event.inputs.country == '' || github.event_name == 'schedule' }}
         run: |
+          set -o pipefail
           python3 -m src.cli.scan_lighthouse \
             --all \
             --max-runtime 85 \
@@ -130,22 +106,14 @@ jobs:
         with:
           name: lighthouse-scan-${{ github.run_number }}
           path: |
-            data/metadata.db
             lighthouse-scan-output.txt
             data/toon-seeds/**_lighthouse.toon
           retention-days: 90
           if-no-files-found: warn
 
-      - name: Update shared validation metadata
-        if: always()
-        uses: actions/upload-artifact@v7
-        with:
-          name: validation-metadata
-          path: |
-            data/metadata.db
-          retention-days: 90
-          overwrite: true
-          if-no-files-found: warn
+      - name: Save scan database
+        if: always() && steps.metadata.outcome == 'success'
+        uses: ./.github/actions/save-metadata
 
       - name: Display scan summary
         if: always()

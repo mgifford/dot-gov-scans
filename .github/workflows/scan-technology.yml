@@ -1,13 +1,12 @@
 name: Scan Technology Stack
 
 on:
-  # Run every 4 hours — with --skip-recently-scanned-days 7 each run focuses
-  # only on URLs not yet scanned in the past week, so the full ~82k URL corpus
-  # is covered progressively without hammering government servers twice.
-  # 6 runs/day × 13,200 URLs/run (110 min @ 2 req/s) covers all 82k URLs in
-  # roughly 1 day; every URL is refreshed at least once per week.
+  # Once a day, in its own time slot so that it does not overlap other scans.
+  # URLs scanned in the last 30 days are skipped, so each run continues where
+  # the last one stopped and each URL is refreshed about monthly.
+  # All schedules are listed in docs/scan-database.md.
   schedule:
-    - cron: '0 */4 * * *'
+    - cron: '20 6 * * *'
 
   # Allow manual trigger for a single seed (jurisdiction) or all seeds
   workflow_dispatch:
@@ -22,16 +21,15 @@ on:
         default: '2.0'
         type: string
       skip_recently_scanned_days:
-        description: 'Skip URLs scanned within this many days (0 = re-scan all, 7 = weekly refresh)'
+        description: 'Skip URLs scanned within this many days (0 = re-scan all, 30 = monthly refresh)'
         required: false
-        default: '7'
+        default: '30'
         type: string
 
-# Share concurrency group with the other metadata-producing scan workflows so
-# only one of them runs at a time, protecting the shared validation-metadata
-# artifact without letting low-priority URL validation block richer scans.
+# Only one workflow at a time may use the shared scan database, because each
+# run replaces the whole file when it saves.  See docs/scan-database.md.
 concurrency:
-  group: metadata-scans
+  group: metadata-db
   cancel-in-progress: false
 
 jobs:
@@ -56,36 +54,17 @@ jobs:
         run: |
           pip install -r requirements.txt
 
-      - name: Find latest metadata artifact run ID
-        id: find-metadata
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          RUN_ID=$(gh api --paginate "/repos/${{ github.repository }}/actions/artifacts?per_page=100&name=validation-metadata" \
-            --jq '.artifacts[] | select(.expired == false) | "\(.created_at) \(.workflow_run.id)"' \
-            2>/dev/null | sort -rk1 | head -1 | awk '{print $2}' || echo "")
-          echo "run_id=${RUN_ID}" >> $GITHUB_OUTPUT
-          if [ -n "$RUN_ID" ]; then
-            echo "Found validation-metadata artifact from run $RUN_ID"
-          else
-            echo "No validation-metadata artifact found — will start with fresh database"
-          fi
-
-      - name: Download previous metadata DB (if exists)
-        if: steps.find-metadata.outputs.run_id != ''
-        continue-on-error: true
-        uses: actions/download-artifact@v8
+      - name: Restore scan database
+        id: metadata
+        uses: ./.github/actions/restore-metadata
         with:
-          name: validation-metadata
-          path: data/
-          run-id: ${{ steps.find-metadata.outputs.run_id }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Run technology scan (specific seed)
         if: ${{ github.event.inputs.country != '' }}
         run: |
           set -o pipefail
-          SKIP_DAYS="${{ github.event.inputs.skip_recently_scanned_days || '7' }}"
+          SKIP_DAYS="${{ github.event.inputs.skip_recently_scanned_days || '30' }}"
           python3 -m src.cli.scan_technology \
             --country "${{ github.event.inputs.country }}" \
             --rate-limit "${{ github.event.inputs.rate_limit }}" \
@@ -96,7 +75,7 @@ jobs:
         if: ${{ github.event.inputs.country == '' || github.event_name == 'schedule' }}
         run: |
           set -o pipefail
-          SKIP_DAYS="${{ github.event.inputs.skip_recently_scanned_days || '7' }}"
+          SKIP_DAYS="${{ github.event.inputs.skip_recently_scanned_days || '30' }}"
           python3 -m src.cli.scan_technology \
             --all \
             --max-runtime 110 \
@@ -110,22 +89,14 @@ jobs:
         with:
           name: tech-scan-${{ github.run_number }}
           path: |
-            data/metadata.db
             tech-scan-output.txt
             data/toon-seeds/**_tech.toon
           retention-days: 90
           if-no-files-found: warn
 
-      - name: Update shared validation metadata
-        if: always()
-        uses: actions/upload-artifact@v7
-        with:
-          name: validation-metadata
-          path: |
-            data/metadata.db
-          retention-days: 90
-          overwrite: true
-          if-no-files-found: warn
+      - name: Save scan database
+        if: always() && steps.metadata.outcome == 'success'
+        uses: ./.github/actions/save-metadata
 
       - name: Display scan summary
         if: always()
@@ -139,5 +110,5 @@ jobs:
           fi
           echo "" >> $GITHUB_STEP_SUMMARY
           echo "- Rate Limit: ${{ github.event.inputs.rate_limit || '2.0' }} req/sec" >> $GITHUB_STEP_SUMMARY
-          echo "- Skip Recently Scanned: ${{ github.event.inputs.skip_recently_scanned_days || '7' }} days" >> $GITHUB_STEP_SUMMARY
+          echo "- Skip Recently Scanned: ${{ github.event.inputs.skip_recently_scanned_days || '30' }} days" >> $GITHUB_STEP_SUMMARY
           echo "- Workflow Run: [\#${{ github.run_number }}](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }})" >> $GITHUB_STEP_SUMMARY
