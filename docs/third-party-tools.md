@@ -8,15 +8,15 @@ and other hosted resources loaded by US state and federal government websites.
 
 <!-- THIRD_PARTY_JS_STATS_START -->
 
-_Stats as of 2026-12-26 11:39 UTC — last scan: 2026-12-24_
+_Stats as of 2026-12-27 01:42 UTC — last scan: 2026-12-26_
 
-**35** scan batches run
+**60** scan batches run
 
-**10,470** of **65,681** available pages scanned (**15.9%** coverage)
-**10,000** of **10,470** scanned pages were reachable (**95.5%**)
-**6,139** reachable pages loaded at least one third-party script (**61.4%** of reachable)
-**9,735** known third-party service loads identified
-**20** unique known services across **14** categories
+**26,511** of **65,681** available pages scanned (**40.4%** coverage)
+**25,313** of **26,511** scanned pages were reachable (**95.5%**)
+**15,191** reachable pages loaded at least one third-party script (**60.0%** of reachable)
+**22,397** known third-party service loads identified
+**24** unique known services across **18** categories
 
 ---
 
@@ -34,7 +34,7 @@ _Stats as of 2026-12-26 11:39 UTC — last scan: 2026-12-24_
 | Connecticut | 167 | 167 | 157 | 67 | 83 | 2026-12-24 |
 | DC | 486 | 486 | 480 | 416 | 530 | 2026-12-24 |
 | Delaware | 17 | 17 | 17 | 17 | 41 | 2026-12-23 |
-| Federal | 6,716 | 50,035 | 6,397 | 3,729 | 5,531 | 2026-12-24 |
+| Federal | 22,757 | 50,035 | 21,710 | 12,781 | 18,193 | 2026-12-26 |
 
 > Hover or focus any non-zero country-table count to preview matching pages. Activate the number to keep the preview open and download a CSV for that country and metric from [Download machine-readable third-party tools data (JSON)](third-party-tools-data.json).
 
@@ -44,45 +44,46 @@ _Stats as of 2026-12-26 11:39 UTC — last scan: 2026-12-24_
 
 | # | Service | Loads |
 |--:|---------|------:|
-| 1 | Google Analytics (GA4) | **2,864** |
-| 2 | jsDelivr CDN | **1,242** |
-| 3 | Google Tag Manager | **1,150** |
-| 4 | cdnjs (Cloudflare CDN) | **1,056** |
-| 5 | jQuery | **819** |
-| 6 | Google reCAPTCHA | **690** |
-| 7 | Font Awesome | **644** |
-| 8 | Google Hosted Libraries | **395** |
-| 9 | unpkg CDN | **371** |
-| 10 | Facebook Pixel | **129** |
-| 11 | Bootstrap | **127** |
-| 12 | Adobe Dynamic Tag Management / Launch | **84** |
-| 13 | Sentry | **58** |
-| 14 | Cloudflare Turnstile / Challenge | **52** |
-| 15 | Google Analytics (Universal) | **20** |
-| 16 | Cloudflare Web Analytics | **10** |
-| 17 | HubSpot | **7** |
-| 18 | Stripe | **7** |
-| 19 | Usercentrics | **5** |
-| 20 | OneTrust | **5** |
+| 1 | Google Analytics (GA4) | **6,367** |
+| 2 | jsDelivr CDN | **3,184** |
+| 3 | cdnjs (Cloudflare CDN) | **2,546** |
+| 4 | Google Tag Manager | **2,123** |
+| 5 | jQuery | **1,770** |
+| 6 | Google reCAPTCHA | **1,560** |
+| 7 | Font Awesome | **1,536** |
+| 8 | Google Hosted Libraries | **880** |
+| 9 | unpkg CDN | **850** |
+| 10 | Facebook Pixel | **446** |
+| 11 | Bootstrap | **437** |
+| 12 | Adobe Dynamic Tag Management / Launch | **313** |
+| 13 | Sentry | **132** |
+| 14 | Cloudflare Turnstile / Challenge | **127** |
+| 15 | Google Analytics (Universal) | **52** |
+| 16 | OneTrust | **23** |
+| 17 | Cloudflare Web Analytics | **14** |
+| 18 | HubSpot | **11** |
+| 19 | Zendesk | **8** |
+| 20 | Stripe | **7** |
 
 ### Top Service Categories
 
 | # | Category | Loads |
 |--:|----------|------:|
-| 1 | Analytics | **3,107** |
-| 2 | CDN | **3,064** |
-| 3 | Tag Manager | **1,234** |
-| 4 | JavaScript Library | **1,214** |
-| 5 | Security | **742** |
-| 6 | CAPTCHA | **690** |
-| 7 | Icon Library | **644** |
-| 8 | Advertising | **129** |
-| 9 | UI Framework | **127** |
-| 10 | Error Tracking | **58** |
-| 11 | Cookie Consent | **10** |
-| 12 | CRM | **7** |
-| 13 | Marketing | **7** |
-| 14 | Payments | **7** |
+| 1 | CDN | **7,460** |
+| 2 | Analytics | **7,196** |
+| 3 | JavaScript Library | **2,650** |
+| 4 | Tag Manager | **2,436** |
+| 5 | Security | **1,687** |
+| 6 | CAPTCHA | **1,560** |
+| 7 | Icon Library | **1,536** |
+| 8 | Advertising | **446** |
+| 9 | UI Framework | **437** |
+| 10 | Error Tracking | **132** |
+| 11 | Cookie Consent | **28** |
+| 12 | CRM | **11** |
+| 13 | Marketing | **11** |
+| 14 | Customer Support | **8** |
+| 15 | Chat | **8** |
 
 📥 Machine-readable results: [Download machine-readable third-party tools data (JSON)](third-party-tools-data.json)
 

@@ -8,45 +8,45 @@ layout: page
 <div id="sm-tier-pie-container" style="float:right;margin:0 0 1rem 1.5rem;width:260px;max-width:45%;">
 <svg role="img" aria-labelledby="pie-title pie-desc" viewBox="0 0 240 314" width="240" height="314" xmlns="http://www.w3.org/2000/svg">
 <title id="pie-title">Social media tier distribution</title>
-<desc id="pie-desc">Pie chart: social media tier distribution across 50,687 scanned pages. Legacy only: 14,911 (29.4%), Modern only: 273 (0.5%), Mixed: 3,531 (7.0%), No Social: 28,646 (56.5%)</desc>
-<path d="M 120,110 L 120.000,20.000 A 90,90 0 0,1 202.634,145.659 Z" fill="#1a8cd8" stroke="#fff" stroke-width="1"><title>Twitter/X only: 14,911 (31.5%)</title></path>
-<path d="M 120,110 L 202.634,145.659 A 90,90 0 0,1 201.289,148.628 Z" fill="#0085ff" stroke="#fff" stroke-width="1"><title>Modern only: 273 (0.6%)</title></path>
-<path d="M 120,110 L 201.289,148.628 A 90,90 0 0,1 175.092,181.168 Z" fill="#7856ff" stroke="#fff" stroke-width="1"><title>Mixed: 3,531 (7.5%)</title></path>
-<path d="M 120,110 L 175.092,181.168 A 90,90 0 1,1 120.000,20.000 Z" fill="#cccccc" stroke="#fff" stroke-width="1"><title>No Social: 28,646 (60.5%)</title></path>
+<desc id="pie-desc">Pie chart: social media tier distribution across 65,693 scanned pages. Legacy only: 21,518 (32.8%), Modern only: 461 (0.7%), Mixed: 5,224 (8.0%), No Social: 34,750 (52.9%)</desc>
+<path d="M 120,110 L 120.000,20.000 A 90,90 0 0,1 193.689,161.671 Z" fill="#1a8cd8" stroke="#fff" stroke-width="1"><title>Twitter/X only: 21,518 (34.7%)</title></path>
+<path d="M 120,110 L 193.689,161.671 A 90,90 0 0,1 191.194,165.058 Z" fill="#0085ff" stroke="#fff" stroke-width="1"><title>Modern only: 461 (0.7%)</title></path>
+<path d="M 120,110 L 191.194,165.058 A 90,90 0 0,1 153.609,193.489 Z" fill="#7856ff" stroke="#fff" stroke-width="1"><title>Mixed: 5,224 (8.4%)</title></path>
+<path d="M 120,110 L 153.609,193.489 A 90,90 0 1,1 120.000,20.000 Z" fill="#cccccc" stroke="#fff" stroke-width="1"><title>No Social: 34,750 (56.1%)</title></path>
 <rect x="20" y="216" width="14" height="14" fill="#1a8cd8"/>
-<text x="40" y="227" font-size="11" font-family="sans-serif" fill="#333">Twitter/X only (31.5%)</text>
+<text x="40" y="227" font-size="11" font-family="sans-serif" fill="#333">Twitter/X only (34.7%)</text>
 <rect x="20" y="238" width="14" height="14" fill="#0085ff"/>
-<text x="40" y="249" font-size="11" font-family="sans-serif" fill="#333">Modern only (0.6%)</text>
+<text x="40" y="249" font-size="11" font-family="sans-serif" fill="#333">Modern only (0.7%)</text>
 <rect x="20" y="260" width="14" height="14" fill="#7856ff"/>
-<text x="40" y="271" font-size="11" font-family="sans-serif" fill="#333">Mixed (7.5%)</text>
+<text x="40" y="271" font-size="11" font-family="sans-serif" fill="#333">Mixed (8.4%)</text>
 <rect x="20" y="282" width="14" height="14" fill="#cccccc"/>
-<text x="40" y="293" font-size="11" font-family="sans-serif" fill="#333">No Social (60.5%)</text>
+<text x="40" y="293" font-size="11" font-family="sans-serif" fill="#333">No Social (56.1%)</text>
 </svg>
 <p style="text-align:center;font-size:0.75em;margin:0.3rem 0 0;color:#555;font-style:italic;">Social media tier distribution</p>
 </div>
 
-_Stats as of 2026-12-26 11:39 UTC — last scan: 2026-12-26_
+_Stats as of 2026-12-27 01:42 UTC — last scan: 2026-12-26_
 
-**68** scan batches run
+**75** scan batches run
 
-**50,687** of **65,681** available pages scanned (**77.2%** coverage)
-**47,361** of **50,687** scanned pages were reachable (**93.4%**)
+**65,693** of **65,681** available pages scanned (**100.0%** coverage)
+**61,953** of **65,693** scanned pages were reachable (**94.3%**)
 
 **Legacy social media** (older, centralised platforms):
 
 | Platform | Pages with link | % of scanned | % of reachable |
 |----------|----------------|:------------:|:--------------:|
-| 🐦 Twitter | **9,384** | 18.5% | 19.8% |
-| ✖ X | **4,004** | 7.9% | 8.5% |
-| 👍 Facebook | **16,912** | 33.4% | 35.7% |
-| 💼 LinkedIn | **6,756** | 13.3% | 14.3% |
+| 🐦 Twitter | **13,399** | 20.4% | 21.6% |
+| ✖ X | **5,579** | 8.5% | 9.0% |
+| 👍 Facebook | **24,616** | 37.5% | 39.7% |
+| 💼 LinkedIn | **9,486** | 14.4% | 15.3% |
 
 **Modern / open social media** (decentralised or open platforms):
 
 | Platform | Pages with link | % of scanned | % of reachable |
 |----------|----------------|:------------:|:--------------:|
-| 🦋 Bluesky | **830** | 1.6% | 1.8% |
-| 🐘 Mastodon / Fediverse | **3,371** | 6.7% | 7.1% |
+| 🦋 Bluesky | **1,008** | 1.5% | 1.6% |
+| 🐘 Mastodon / Fediverse | **5,160** | 7.9% | 8.3% |
 
 <div style="clear:both;"></div>
 
@@ -93,14 +93,14 @@ Countries ranked by **Digital Sovereignty Score** — the percentage of reachabl
 | 31 | Kentucky | 64.3% | 451 | 6 | 35.7% | 🥉 Growing |
 | 32 | Maryland | 63.9% | 52 | 1 | 36.1% | 🥉 Growing |
 | 33 | Hawaii | 62.5% | 5 | 0 | 37.5% | 🥉 Growing |
-| 34 | Federal | 60.4% | 19,694 | 177 | 39.6% | 🥉 Growing |
-| 35 | Missouri | 58.6% | 190 | 0 | 41.4% | 🥉 Growing |
-| 36 | Alabama | 58.3% | 21 | 0 | 41.7% | 🥉 Growing |
-| 37 | California | 57.1% | 1,350 | 5 | 42.9% | 🥉 Growing |
-| 38 | New Mexico | 56.6% | 133 | 0 | 43.4% | 🥉 Growing |
-| 39 | New Hampshire | 56.5% | 129 | 6 | 43.5% | 🥉 Growing |
-| 40 | Washington | 56.2% | 368 | 3 | 43.8% | 🥉 Growing |
-| 41 | Alaska | 55.9% | 19 | 0 | 44.1% | 🥉 Growing |
+| 34 | Missouri | 58.6% | 190 | 0 | 41.4% | 🥉 Growing |
+| 35 | Alabama | 58.3% | 21 | 0 | 41.7% | 🥉 Growing |
+| 36 | California | 57.1% | 1,350 | 5 | 42.9% | 🥉 Growing |
+| 37 | New Mexico | 56.6% | 133 | 0 | 43.4% | 🥉 Growing |
+| 38 | New Hampshire | 56.5% | 129 | 6 | 43.5% | 🥉 Growing |
+| 39 | Washington | 56.2% | 368 | 3 | 43.8% | 🥉 Growing |
+| 40 | Alaska | 55.9% | 19 | 0 | 44.1% | 🥉 Growing |
+| 41 | Federal | 55.1% | 25,798 | 365 | 44.9% | 🥉 Growing |
 | 42 | Indiana | 54.6% | 306 | 13 | 45.4% | 🥉 Growing |
 | 43 | West Virginia | 54.4% | 117 | 0 | 45.6% | 🥉 Growing |
 | 44 | Virginia | 53.1% | 34 | 0 | 46.9% | 🥉 Growing |
@@ -134,7 +134,7 @@ Countries ranked by **Digital Sovereignty Score** — the percentage of reachabl
 | Connecticut | 167 | 167 | 151 | 94.0% | 142 | 5 | 5 | 0 | 9 | 3 | 0 | 4 | 0 | 4 | Dec 2026 |
 | DC | 486 | 486 | 479 | 49.9% | 239 | 204 | 222 | 24 | 200 | 58 | 0 | 36 | 25 | 14 | Dec 2026 |
 | Delaware | 17 | 17 | 17 | 11.8% | 2 | 15 | 9 | 0 | 9 | 6 | 0 | 0 | 0 | 0 | Dec 2026 |
-| Federal | 35,029 | 50,035 | 32,879 | 60.4% | 19,694 | 10,462 | 6,426 | 3,084 | 11,938 | 4,664 | 177 | 2,546 | 611 | 2,430 | Dec 2026 |
+| Federal | 50,035 | 50,035 | 47,471 | 55.1% | 25,798 | 17,069 | 10,441 | 4,659 | 19,642 | 7,394 | 365 | 4,239 | 789 | 4,219 | Nov 2026 – Dec 2026 |
 | Florida | 140 | 140 | 127 | 71.7% | 91 | 20 | 11 | 11 | 28 | 22 | 0 | 16 | 0 | 16 | Dec 2026 |
 | Georgia | 217 | 217 | 199 | 74.4% | 148 | 47 | 37 | 7 | 44 | 28 | 0 | 4 | 0 | 4 | Dec 2026 |
 | Hawaii | 8 | 8 | 8 | 62.5% | 5 | 3 | 3 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | Dec 2026 |
@@ -179,7 +179,7 @@ Countries ranked by **Digital Sovereignty Score** — the percentage of reachabl
 | West Virginia | 217 | 217 | 215 | 54.4% | 117 | 94 | 23 | 31 | 93 | 44 | 0 | 4 | 0 | 4 | Dec 2026 |
 | Wisconsin | 573 | 573 | 551 | 67.0% | 366 | 163 | 78 | 7 | 173 | 62 | 3 | 19 | 3 | 22 | Dec 2026 |
 | Wyoming | 30 | 30 | 24 | 41.7% | 10 | 14 | 5 | 0 | 14 | 6 | 0 | 0 | 0 | 0 | Dec 2026 |
-| **Total** | **50,687** | **65,681** | **47,361** | **61.1%** | **28,646** | **14,911** | **9,384** | **4,004** | **16,912** | **6,756** | **273** | **3,531** | **830** | **3,371** | — |
+| **Total** | **65,693** | **65,681** | **61,953** | **56.8%** | **34,750** | **21,518** | **13,399** | **5,579** | **24,616** | **9,486** | **461** | **5,224** | **1,008** | **5,160** | — |
 
 > Hover or focus any non-zero country-table count to preview matching pages. Activate the number to keep the preview open. Full machine-readable data is available as the [social-media-data.json artifact (machine-readable JSON)](https://github.com/mgifford/dot-gov-scans/actions/workflows/generate-scan-progress.yml).
 
