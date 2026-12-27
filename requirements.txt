@@ -1,5 +1,4 @@
 # Core dependencies
-fastapi==0.115.6
 httpx==0.28.1
 pydantic==2.10.5
 pydantic-settings==2.7.1

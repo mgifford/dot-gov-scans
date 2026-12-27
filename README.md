@@ -132,3 +132,4 @@ Recorded use:
 - Claude (Anthropic): scan database safety checks and scan schedule changes, covering
   workflows, code, tests and documentation. Build-time only.
 - Claude (Anthropic): repair of the site accessibility check. Build-time only.
+- Claude (Anthropic): removal of the unused FastAPI dependency. Build-time only.
