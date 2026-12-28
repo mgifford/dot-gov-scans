@@ -23,6 +23,9 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Dict, List, Optional, Sequence
 
+# How long a timed-out Lighthouse process gets to close Chrome before it is killed.
+STOP_GRACE_SECONDS = 10
+
 
 @dataclass(slots=True)
 class LighthouseScanResult:
@@ -166,6 +169,30 @@ class LighthouseScanner:
         cmd.extend(self.extra_args)
         return cmd
 
+    def _run_command(self, cmd: List[str]) -> "subprocess.CompletedProcess[str]":
+        """Run a command, and ask it to stop if it exceeds *timeout_seconds*.
+
+        Lighthouse starts Chrome in its own process group and closes it when it
+        receives SIGTERM.  ``subprocess.run`` sends SIGKILL instead, which leaves
+        Chrome running, so every audit that timed out used up more memory.
+
+        Raises:
+            subprocess.TimeoutExpired: When the process exceeds *timeout_seconds*.
+        """
+        with subprocess.Popen(
+            cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True
+        ) as process:
+            try:
+                stdout, stderr = process.communicate(timeout=self.timeout_seconds)
+            except subprocess.TimeoutExpired:
+                process.terminate()
+                try:
+                    process.communicate(timeout=STOP_GRACE_SECONDS)
+                except subprocess.TimeoutExpired:
+                    process.kill()
+                raise
+        return subprocess.CompletedProcess(cmd, process.returncode, stdout, stderr)
+
     def _run_lighthouse(self, url: str) -> str:
         """Run Lighthouse synchronously and return the JSON report as a string.
 
@@ -185,13 +212,7 @@ class LighthouseScanner:
 
         try:
             cmd = self._build_command(url, tmp_path)
-            result = subprocess.run(
-                cmd,
-                capture_output=True,
-                text=True,
-                timeout=self.timeout_seconds,
-                check=False,
-            )
+            result = self._run_command(cmd)
             output_file = Path(tmp_path)
             if result.returncode != 0 and (
                 not output_file.exists() or output_file.stat().st_size == 0
