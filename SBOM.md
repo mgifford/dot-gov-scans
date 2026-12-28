@@ -14,7 +14,6 @@ pins and licensing signals to support legal and security review.
 | Component | Version | Purpose | License |
 | --- | --- | --- | --- |
 | setuptools | >=68.0,<81.0 | Packaging/runtime compatibility | MIT |
-| fastapi | 0.115.6 | API framework | MIT |
 | httpx | 0.28.1 | Async HTTP client | BSD-3-Clause |
 | pydantic | 2.10.5 | Data models and validation | MIT |
 | pydantic-settings | 2.7.1 | Settings management | MIT |
