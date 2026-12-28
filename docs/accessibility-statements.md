@@ -9,14 +9,14 @@ ADA Title II.
 
 <!-- ACCESSIBILITY_STATS_START -->
 
-_Stats as of 2026-12-27 01:42 UTC — last scan: 2026-12-26_
+_Stats as of 2026-12-28 02:14 UTC — last scan: 2026-12-27_
 
-**76** scan batches run
+**77** scan batches run
 
 **65,693** of **65,681** available pages scanned (**100.0%** coverage)
-**62,251** of **65,693** scanned pages were reachable (**94.8%**)
-**26,089** of **62,251** reachable pages have an accessibility statement (**41.9%**)
-**22,866** pages have the statement link in the footer (**87.6%** of pages with a statement)
+**62,277** of **65,693** scanned pages were reachable (**94.8%**)
+**26,146** of **62,277** reachable pages have an accessibility statement (**42.0%**)
+**22,909** pages have the statement link in the footer (**87.6%** of pages with a statement)
 
 📥 Machine-readable results are available as the [accessibility-data.json artifact (machine-readable JSON)](https://github.com/mgifford/dot-gov-scans/actions/workflows/generate-scan-progress.yml).
 
@@ -40,7 +40,7 @@ Each country entry in the JSON file includes page-level evidence for pages with 
 | Connecticut | 167 | 167 | 150 | 24 | 22 | 16.0% | Dec 2026 |
 | DC | 486 | 486 | 480 | 305 | 298 | 63.5% | Dec 2026 |
 | Delaware | 17 | 17 | 17 | 13 | 13 | 76.5% | Dec 2026 |
-| Federal | 50,035 | 50,035 | 47,472 | 20,005 | 17,420 | 42.1% | Nov 2026 – Dec 2026 |
+| Federal | 50,035 | 50,035 | 47,498 | 20,062 | 17,463 | 42.2% | Nov 2026 – Dec 2026 |
 | Florida | 140 | 140 | 125 | 36 | 36 | 28.8% | Dec 2026 |
 | Georgia | 217 | 217 | 199 | 39 | 35 | 19.6% | Dec 2026 |
 | Hawaii | 8 | 8 | 8 | 3 | 3 | 37.5% | Dec 2026 |
@@ -85,7 +85,7 @@ Each country entry in the JSON file includes page-level evidence for pages with 
 | West Virginia | 217 | 217 | 204 | 126 | 122 | 61.8% | Dec 2026 |
 | Wisconsin | 573 | 573 | 531 | 177 | 156 | 33.3% | Dec 2026 |
 | Wyoming | 30 | 30 | 24 | 0 | 0 | 0.0% | Dec 2026 |
-| **Total** | **65,693** | **65,681** | **62,251** | **26,089** | **22,866** | **41.9%** | — |
+| **Total** | **65,693** | **65,681** | **62,277** | **26,146** | **22,909** | **42.0%** | — |
 
 > **Statement %** is the percentage of *reachable* pages that contain at least one link to an accessibility statement.
 
