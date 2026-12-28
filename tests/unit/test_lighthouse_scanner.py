@@ -5,6 +5,7 @@ from __future__ import annotations
 import asyncio
 import json
 import subprocess
+import sys
 import time as time_mod
 from unittest.mock import MagicMock, patch
 
@@ -319,3 +320,62 @@ def test_build_command_custom_chrome_flags():
     scanner = LighthouseScanner(chrome_flags="--headless --disable-gpu")
     cmd = scanner._build_command("https://example.gov/", "/tmp/out.json")
     assert any("--headless --disable-gpu" in arg for arg in cmd)
+
+
+# ---------------------------------------------------------------------------
+# LighthouseScanner._run_command
+# ---------------------------------------------------------------------------
+
+def test_run_command_lets_a_timed_out_process_clean_up(tmp_path):
+    """A timeout must send SIGTERM, so that Lighthouse can close Chrome."""
+    marker = tmp_path / "cleaned-up"
+    script = (
+        "import pathlib, signal, sys, time\n"
+        "def stop(*_):\n"
+        f"    pathlib.Path({str(marker)!r}).touch()\n"
+        "    sys.exit(143)\n"
+        "signal.signal(signal.SIGTERM, stop)\n"
+        "time.sleep(60)\n"
+    )
+    scanner = LighthouseScanner(timeout_seconds=2)
+
+    with pytest.raises(subprocess.TimeoutExpired):
+        scanner._run_command([sys.executable, "-c", script])
+
+    assert marker.exists()
+
+
+def test_run_command_kills_a_process_that_ignores_the_request():
+    """A process that ignores SIGTERM must not block the scan."""
+    script = (
+        "import signal, time\n"
+        "signal.signal(signal.SIGTERM, signal.SIG_IGN)\n"
+        "time.sleep(60)\n"
+    )
+    scanner = LighthouseScanner(timeout_seconds=2)
+    started = time_mod.monotonic()
+
+    with patch("src.services.lighthouse_scanner.STOP_GRACE_SECONDS", 1):
+        with pytest.raises(subprocess.TimeoutExpired):
+            scanner._run_command([sys.executable, "-c", script])
+
+    assert time_mod.monotonic() - started < 30
+
+
+@pytest.mark.asyncio
+async def test_scan_urls_batch_stops_queued_urls_during_the_run():
+    """URLs still queued when the time budget runs out must not be scanned."""
+    scanner = LighthouseScanner()
+    urls = [f"https://site{i}.example/" for i in range(50)]
+
+    async def _mock_scan_url(url: str) -> LighthouseScanResult:
+        await asyncio.sleep(0.2)
+        return LighthouseScanResult(url=url, scanned_at="2026-01-01T00:00:00+00:00")
+
+    # The scanner keeps a 60 s safety buffer, so this leaves about 1 s to scan.
+    with patch.object(scanner, "scan_url", side_effect=_mock_scan_url):
+        results = await scanner.scan_urls_batch(
+            urls, rate_limit_per_second=0, max_runtime_seconds=61, concurrency=1
+        )
+
+    assert 0 < len(results) < 20

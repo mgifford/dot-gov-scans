@@ -9,12 +9,12 @@ daily schedule; each URL is refreshed at most once per month.
 
 <!-- LIGHTHOUSE_STATS_START -->
 
-_Stats as of 2026-12-27 01:42 UTC — last scan: 2026-12-26_
+_Stats as of 2026-12-28 02:14 UTC — last scan: 2026-12-27_
 
-**164** scan batches run
+**165** scan batches run
 
-**38,228** of **65,681** available pages audited (**58.2%** coverage)
-**37,832** successful audits (**99.0%** of audited)
+**39,372** of **65,681** available pages audited (**59.9%** coverage)
+**38,971** successful audits (**99.0%** of audited)
 
 **Overall average Lighthouse scores** (0–100 scale):
 
@@ -38,7 +38,7 @@ _Stats as of 2026-12-27 01:42 UTC — last scan: 2026-12-26_
 | Connecticut | 167 | 167 | 94 | 89 | 88 | 84 | 2026-12-21 |
 | DC | 486 | 486 | 91 | 89 | 74 | 83 | 2026-12-21 |
 | Delaware | 17 | 17 | 98 | 91 | 68 | 81 | 2026-12-21 |
-| Federal | 22,570 | 50,035 | 90 | 90 | 85 | 87 | 2026-12-26 |
+| Federal | 23,714 | 50,035 | 90 | 90 | 85 | 87 | 2026-12-27 |
 | Florida | 140 | 140 | 89 | 90 | 86 | 82 | 2026-12-22 |
 | Georgia | 217 | 217 | 90 | 88 | 90 | 81 | 2026-12-22 |
 | Hawaii | 8 | 8 | 87 | 88 | 65 | 94 | 2026-12-22 |
