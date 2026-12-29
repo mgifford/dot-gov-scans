@@ -2,6 +2,9 @@
 
 from __future__ import annotations
 
+import os
+import subprocess
+import sys
 from unittest.mock import AsyncMock, Mock, patch
 
 import httpx
@@ -21,14 +24,6 @@ async def test_detect_url_success():
     mock_response.text = "<html><head><meta name='generator' content='WordPress 6.0'></head></html>"
     mock_response.headers = {"content-type": "text/html", "x-powered-by": "PHP/8.1"}
 
-    webtech_report = {
-        "tech": [
-            {"name": "WordPress", "version": "6.0"},
-            {"name": "PHP", "version": "8.1"},
-        ],
-        "headers": [],
-    }
-
     expected_techs = {
         "WordPress": {"versions": ["6.0"], "categories": []},
         "PHP": {"versions": ["8.1"], "categories": []},
@@ -38,11 +33,7 @@ async def test_detect_url_success():
         mock_get = AsyncMock(return_value=mock_response)
         mock_client.return_value.__aenter__.return_value.get = mock_get
 
-        with patch.object(detector, "_get_webtech") as mock_get_wt:
-            mock_wt = Mock()
-            mock_wt.perform.return_value = webtech_report
-            mock_get_wt.return_value = mock_wt
-
+        with patch.object(detector, "_analyze", return_value=expected_techs):
             result = await detector.detect_url("https://example.gov/")
 
     assert result.url == "https://example.gov/"
@@ -66,11 +57,7 @@ async def test_detect_url_no_technologies_detected():
         mock_get = AsyncMock(return_value=mock_response)
         mock_client.return_value.__aenter__.return_value.get = mock_get
 
-        with patch.object(detector, "_get_webtech") as mock_get_wt:
-            mock_wt = Mock()
-            mock_wt.perform.return_value = {"tech": [], "headers": []}
-            mock_get_wt.return_value = mock_wt
-
+        with patch.object(detector, "_analyze", return_value={}):
             result = await detector.detect_url("https://minimal.gov/")
 
     assert result.technologies == {}
@@ -135,10 +122,6 @@ async def test_detect_urls_batch_no_delay():
         "https://gov2.example/",
     ]
 
-    webtech_report = {
-        "tech": [{"name": "Nginx", "version": "1.24"}],
-        "headers": [],
-    }
     expected_techs = {"Nginx": {"versions": ["1.24"], "categories": []}}
 
     mock_response = Mock()
@@ -155,11 +138,7 @@ async def test_detect_urls_batch_no_delay():
         mock_get = AsyncMock(side_effect=mock_get_side_effect)
         mock_client.return_value.__aenter__.return_value.get = mock_get
 
-        with patch.object(detector, "_get_webtech") as mock_get_wt:
-            mock_wt = Mock()
-            mock_wt.perform.return_value = webtech_report
-            mock_get_wt.return_value = mock_wt
-
+        with patch.object(detector, "_analyze", return_value=expected_techs):
             results = await detector.detect_urls_batch(urls, rate_limit_per_second=0)
 
     assert len(results) == 2
@@ -179,10 +158,6 @@ async def test_detect_urls_batch():
         "https://gov2.example/",
     ]
 
-    webtech_report = {
-        "tech": [{"name": "Nginx", "version": "1.24"}],
-        "headers": [],
-    }
     expected_techs = {"Nginx": {"versions": ["1.24"], "categories": []}}
 
     mock_response = Mock()
@@ -199,11 +174,7 @@ async def test_detect_urls_batch():
         mock_get = AsyncMock(side_effect=mock_get_side_effect)
         mock_client.return_value.__aenter__.return_value.get = mock_get
 
-        with patch.object(detector, "_get_webtech") as mock_get_wt:
-            mock_wt = Mock()
-            mock_wt.perform.return_value = webtech_report
-            mock_get_wt.return_value = mock_wt
-
+        with patch.object(detector, "_analyze", return_value=expected_techs):
             results = await detector.detect_urls_batch(urls, rate_limit_per_second=0)
 
     assert len(results) == 2
@@ -239,11 +210,7 @@ async def test_detect_urls_batch_on_result_called_for_each_url():
         mock_get = AsyncMock(side_effect=mock_get_side_effect)
         mock_client.return_value.__aenter__.return_value.get = mock_get
 
-        with patch.object(detector, "_get_webtech") as mock_get_wt:
-            mock_wt = Mock()
-            mock_wt.perform.return_value = {"tech": [], "headers": []}
-            mock_get_wt.return_value = mock_wt
-
+        with patch.object(detector, "_analyze", return_value={}):
             await detector.detect_urls_batch(
                 urls,
                 rate_limit_per_second=0,
@@ -284,11 +251,7 @@ async def test_detect_urls_batch_stops_early_when_budget_exhausted():
         mock_get = AsyncMock(side_effect=mock_get_side_effect)
         mock_client.return_value.__aenter__.return_value.get = mock_get
 
-        with patch.object(detector, "_get_webtech") as mock_get_wt:
-            mock_wt = Mock()
-            mock_wt.perform.return_value = {"tech": [], "headers": []}
-            mock_get_wt.return_value = mock_wt
-
+        with patch.object(detector, "_analyze", return_value={}):
             results = await detector.detect_urls_batch(
                 urls,
                 rate_limit_per_second=0,
@@ -321,11 +284,7 @@ async def test_detect_urls_batch_no_max_runtime_scans_all():
         mock_get = AsyncMock(side_effect=mock_get_side_effect)
         mock_client.return_value.__aenter__.return_value.get = mock_get
 
-        with patch.object(detector, "_get_webtech") as mock_get_wt:
-            mock_wt = Mock()
-            mock_wt.perform.return_value = {"tech": [], "headers": []}
-            mock_get_wt.return_value = mock_wt
-
+        with patch.object(detector, "_analyze", return_value={}):
             results = await detector.detect_urls_batch(
                 urls,
                 rate_limit_per_second=0,
@@ -350,13 +309,62 @@ async def test_detect_url_analysis_error():
         mock_get = AsyncMock(return_value=mock_response)
         mock_client.return_value.__aenter__.return_value.get = mock_get
 
-        with patch.object(detector, "_get_webtech") as mock_get_wt:
-            mock_wt = Mock()
-            mock_wt.perform.side_effect = RuntimeError("parser failed")
-            mock_get_wt.return_value = mock_wt
-
+        with patch.object(
+            detector, "_analyze", side_effect=RuntimeError("parser failed")
+        ):
             result = await detector.detect_url("https://broken.gov/")
 
     assert result.technologies == {}
     assert "Analysis error" in result.error_message
 
+
+def test_analysis_works_without_a_data_folder(tmp_path):
+    """GitHub's runners have no ~/.local/share, which made every analysis fail."""
+    script = (
+        "from unittest.mock import Mock\n"
+        "from src.services.tech_detector import TechDetector\n"
+        "detector = TechDetector()\n"
+        "detector._webtech = Mock(db={'apps': {}}, COMMON_HEADERS=[])\n"
+        "result = detector.detect_html('https://example.org/', '', {})\n"
+        "assert result.error_message is None, result.error_message\n"
+    )
+    env = {k: v for k, v in os.environ.items() if k != "XDG_DATA_HOME"}
+    env["HOME"] = str(tmp_path)
+    subprocess.run([sys.executable, "-c", script], env=env, check=True)
+    assert (tmp_path / ".local/share/webtech").is_dir()
+
+
+def _detector_with_fingerprints(apps: dict) -> TechDetector:
+    """Return a detector that uses the given fingerprints instead of a download."""
+    from webtech import WebTech
+
+    detector = TechDetector()
+    detector._webtech = Mock(db={"apps": apps}, COMMON_HEADERS=WebTech.COMMON_HEADERS)
+    return detector
+
+
+def test_scripts_are_matched_by_their_current_key():
+    """The fingerprint database lists script patterns under ``scriptSrc``."""
+    detector = _detector_with_fingerprints({"Drupal": {"scriptSrc": ["drupal\\.js"]}})
+    html = '<html><head><script src="/core/misc/drupal.js"></script></head></html>'
+
+    result = detector.detect_html("https://example.org/", html, {})
+
+    assert result.error_message is None
+    assert "Drupal" in result.technologies
+
+
+def test_check_ready_accepts_working_detection():
+    """A known technology in a sample page must be found."""
+    fingerprint = {"meta": {"generator": "^WordPress(?: ([\\d.]+))?"}}
+    _detector_with_fingerprints({"WordPress": fingerprint}).check_ready()
+
+
+def test_check_ready_stops_when_detection_is_broken():
+    """An error or an incomplete database must stop the scan before it starts."""
+    with pytest.raises(RuntimeError, match="incomplete"):
+        _detector_with_fingerprints({}).check_ready()
+    detector = TechDetector()
+    with patch.object(detector, "_analyze", side_effect=FileNotFoundError("no folder")):
+        with pytest.raises(RuntimeError, match="no folder"):
+            detector.check_ready()

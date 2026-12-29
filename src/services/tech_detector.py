@@ -3,13 +3,19 @@
 from __future__ import annotations
 
 import asyncio
+import os
 import time
 from collections.abc import Callable
 from dataclasses import dataclass
 from datetime import datetime, timezone
+from pathlib import Path
 from typing import Dict, List, Optional
 
 import httpx
+
+# Start of the error message when fingerprinting itself failed.  That is a
+# problem on our side, so the scanner tries these URLs again.
+ANALYSIS_ERROR_PREFIX = "Analysis error: "
 
 
 @dataclass(slots=True)
@@ -19,6 +25,16 @@ class TechDetectionResult:
     technologies: Dict[str, Dict]  # {tech_name: {versions: [...], categories: [...]}}
     error_message: str | None = None
     scanned_at: str | None = None
+
+
+def _create_data_home() -> None:
+    """Create the folder that webtech stores its fingerprint database in.
+
+    webtech creates only its own subfolder, when it is imported.  The parent
+    folder does not exist on GitHub's runners, so the import failed there.
+    """
+    default = Path.home() / ".local" / "share"
+    Path(os.environ.get("XDG_DATA_HOME", default)).mkdir(parents=True, exist_ok=True)
 
 
 class TechDetector:
@@ -46,38 +62,89 @@ class TechDetector:
     def _get_webtech(self):
         """Return a cached WebTech instance (lazy init to avoid import cost)."""
         if self._webtech is None:
-            import webtech
-            self._webtech = webtech.WebTech(options={"json": True})
+            from webtech import WebTech
+            from webtech.utils import Format
+
+            self._webtech = WebTech()
+            # Switch to JSON output so perform() returns a structured dict.
+            self._webtech.output_format = Format['json']
         return self._webtech
 
-    def _analyze(self, url: str, html: str, headers: dict) -> Dict[str, Dict]:
+    def _analyze(self, url: str, html: str, headers: dict) -> dict:
         """
-        Run webtech analysis on pre-fetched content.
+        Run webtech detection on pre-fetched page content.
 
-        Builds a webtech Target directly from the supplied URL, HTML body, and
-        response headers dict, then returns a normalised technologies mapping
-        of the form ``{name: {versions: [...], categories: []}}``.
+        Drives the matching loop directly rather than calling ``wt.perform()``
+        so we can handle both ``scriptSrc`` (current enthec key) and the legacy
+        ``script`` key that predates the Oct-2023 schema rename.  webtech's own
+        ``perform()`` only checks ``script``, silently missing the 3,800+
+        technologies whose fingerprints live under ``scriptSrc``.
+
+        Args:
+            url: The final URL of the page (after redirects).
+            html: Raw HTML body.
+            headers: HTTP response headers as a plain ``{name: value}`` dict.
+
+        Returns:
+            Technologies dict ``{tech_name: {versions: [...], categories: []}}``.
         """
+        _create_data_home()  # before the first webtech import
         from webtech.target import Target
+        from webtech.utils import Format
 
         wt = self._get_webtech()
         target = Target()
-        target.data["url"] = url
-        target.data["html"] = html
-        # webtech expects headers as {lower_name: (value, original_name)}
-        target.data["headers"] = {k.lower(): (v, k) for k, v in headers.items()}
+        target.data['url'] = url
+        target.data['html'] = html or ''
+        # webtech stores headers as {lowercase_name: (value, original_name)}
+        for key, value in headers.items():
+            target.data['headers'][key.lower()] = (str(value), key)
         target.parse_html_page()
-        report = wt.perform(target)
+        target.whitelist_data(wt.COMMON_HEADERS)
 
-        technologies: Dict[str, Dict] = {}
-        for tech in report.get("tech", []):
-            name = tech["name"]
-            version = tech.get("version")
+        # Run the per-technology checks ourselves so we support both key names.
+        for tech_name, tech_data in wt.db['apps'].items():
+            if tech_data.get('headers'):
+                target.check_headers(tech_name, tech_data['headers'])
+            if tech_data.get('html'):
+                target.check_html(tech_name, tech_data['html'])
+            if tech_data.get('meta'):
+                target.check_meta(tech_name, tech_data['meta'])
+            if tech_data.get('cookies'):
+                target.check_cookies(tech_name, tech_data['cookies'])
+            # enthec renamed 'script' → 'scriptSrc' in 2023; support both.
+            script_patterns = tech_data.get('scriptSrc') or tech_data.get('script')
+            if script_patterns:
+                target.check_script(tech_name, script_patterns)
+            if tech_data.get('url'):
+                target.check_url(tech_name, tech_data['url'])
+
+        report = target.generate_report(Format['json'])
+
+        technologies: dict = {}
+        for tech_entry in report.get('tech', []):
+            name = tech_entry['name']
+            version = tech_entry.get('version')
             technologies[name] = {
-                "versions": [version] if version else [],
-                "categories": [],
+                'versions': [version] if version else [],
+                'categories': [],
             }
         return technologies
+
+    def check_ready(self) -> None:
+        """Raise RuntimeError if a known technology cannot be detected.
+
+        Call this before a scan.  Otherwise a missing or incomplete fingerprint
+        database would only show up as errors, or as sites without technologies.
+        """
+        result = self.detect_html(
+            "https://example.org/",
+            '<html><head><meta name="generator" content="WordPress 6.4"></head></html>',
+            {},
+        )
+        if "WordPress" not in result.technologies:
+            reason = result.error_message or "the fingerprint database is incomplete"
+            raise RuntimeError(f"Technology detection is not working: {reason}")
 
     def detect_html(
         self,
@@ -112,7 +179,7 @@ class TechDetector:
             return TechDetectionResult(
                 url=url,
                 technologies={},
-                error_message=f"Analysis error: {exc}",
+                error_message=f"{ANALYSIS_ERROR_PREFIX}{exc}",
                 scanned_at=scanned_at,
             )
 
