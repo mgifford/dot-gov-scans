@@ -8,13 +8,13 @@ used by US state and federal government websites.
 
 <!-- TECH_STATS_START -->
 
-_Stats as of 2026-12-29 04:15 UTC — last scan: 2026-12-27_
+_Stats as of 2026-12-30 02:48 UTC — last scan: 2026-12-29_
 
-**67** scan batches run
+**85** scan batches run
 
 **65,693** of **65,681** available pages scanned (**100.0%** coverage)
-**0** pages with technology detections (**0.0%** of scanned)
-**0** unique technologies identified
+**4,865** pages with technology detections (**7.4%** of scanned)
+**412** unique technologies identified
 
 ---
 
@@ -22,25 +22,25 @@ _Stats as of 2026-12-29 04:15 UTC — last scan: 2026-12-27_
 
 | Country | URLs Scanned | Pages with Detections | Available | Last Scan |
 |---------|-------------|----------------------|-----------|----------|
-| Alabama | 48 | 0 | 48 | 2026-12-21 |
-| Alaska | 34 | 0 | 34 | 2026-12-21 |
-| American Samoa | 7 | 0 | 7 | 2026-12-21 |
-| Arizona | 337 | 0 | 337 | 2026-12-21 |
-| Arkansas | 29 | 0 | 29 | 2026-12-21 |
-| California | 2,495 | 0 | 2,495 | 2026-12-21 |
-| Colorado | 134 | 0 | 134 | 2026-12-21 |
-| Connecticut | 167 | 0 | 167 | 2026-12-21 |
-| DC | 486 | 0 | 486 | 2026-12-21 |
-| Delaware | 17 | 0 | 17 | 2026-12-21 |
+| Alabama | 48 | 32 | 48 | 2026-12-29 |
+| Alaska | 34 | 32 | 34 | 2026-12-29 |
+| American Samoa | 7 | 7 | 7 | 2026-12-29 |
+| Arizona | 337 | 327 | 337 | 2026-12-29 |
+| Arkansas | 29 | 24 | 29 | 2026-12-29 |
+| California | 2,495 | 2,364 | 2,495 | 2026-12-29 |
+| Colorado | 134 | 129 | 134 | 2026-12-29 |
+| Connecticut | 167 | 151 | 167 | 2026-12-29 |
+| DC | 486 | 480 | 486 | 2026-12-29 |
+| Delaware | 17 | 17 | 17 | 2026-12-29 |
 | Federal | 50,035 | 0 | 50,035 | 2026-12-27 |
-| Florida | 140 | 0 | 140 | 2026-12-22 |
-| Georgia | 217 | 0 | 217 | 2026-12-22 |
-| Hawaii | 8 | 0 | 8 | 2026-12-22 |
-| Idaho | 103 | 0 | 103 | 2026-12-22 |
-| Illinois | 91 | 0 | 91 | 2026-12-22 |
-| Indiana | 598 | 0 | 598 | 2026-12-22 |
-| Iowa | 21 | 0 | 21 | 2026-12-22 |
-| Kansas | 194 | 0 | 194 | 2026-12-22 |
+| Florida | 140 | 127 | 140 | 2026-12-29 |
+| Georgia | 217 | 199 | 217 | 2026-12-29 |
+| Hawaii | 8 | 8 | 8 | 2026-12-29 |
+| Idaho | 103 | 100 | 103 | 2026-12-29 |
+| Illinois | 91 | 88 | 91 | 2026-12-29 |
+| Indiana | 598 | 575 | 598 | 2026-12-29 |
+| Iowa | 21 | 20 | 21 | 2026-12-29 |
+| Kansas | 194 | 185 | 194 | 2026-12-29 |
 | Kentucky | 738 | 0 | 738 | 2026-12-22 |
 | Louisiana | 266 | 0 | 266 | 2026-12-22 |
 | Maine | 1 | 0 | 1 | 2026-12-22 |
@@ -81,6 +81,33 @@ _Stats as of 2026-12-29 04:15 UTC — last scan: 2026-12-27_
 > Hover or focus any non-zero country-table count to preview matching pages. Activate the number to keep the preview open and download a CSV for that country and metric from [Download machine-readable technology data (JSON)](technology-data.json).
 
 ---
+
+### Top Technologies
+
+| # | Technology | Pages | Categories |
+|--:|-----------|------:|-----------|
+| 1 | jQuery | **2,764** |  |
+| 2 | HSTS | **2,375** |  |
+| 3 | Google Tag Manager | **2,225** |  |
+| 4 | Cloudflare | **1,851** |  |
+| 5 | Google Analytics | **1,740** |  |
+| 6 | Bootstrap | **1,150** |  |
+| 7 | jQuery Migrate | **1,031** |  |
+| 8 | Drupal | **748** |  |
+| 9 | jQuery UI | **672** |  |
+| 10 | Nginx | **502** |  |
+| 11 | Varnish | **502** |  |
+| 12 | Microsoft ASP.NET | **490** |  |
+| 13 | Moment.js | **469** |  |
+| 14 | HTTP/3 | **441** |  |
+| 15 | IIS | **434** |  |
+| 16 | jQuery CDN | **425** |  |
+| 17 | Siteimprove | **409** |  |
+| 18 | jsDelivr | **373** |  |
+| 19 | Modernizr | **357** |  |
+| 20 | reCAPTCHA | **338** |  |
+
+> Hover or focus any non-zero page count to preview matching pages. Activate the number to keep the preview open and download a CSV.
 
 📥 Machine-readable results: [Download machine-readable technology data (JSON)](technology-data.json)
 
