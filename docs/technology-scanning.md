@@ -8,13 +8,13 @@ used by US state and federal government websites.
 
 <!-- TECH_STATS_START -->
 
-_Stats as of 2026-12-30 02:48 UTC — last scan: 2026-12-29_
+_Stats as of 2026-12-31 02:50 UTC — last scan: 2026-12-30_
 
-**85** scan batches run
+**100** scan batches run
 
 **65,693** of **65,681** available pages scanned (**100.0%** coverage)
-**4,865** pages with technology detections (**7.4%** of scanned)
-**412** unique technologies identified
+**9,171** pages with technology detections (**14.0%** of scanned)
+**493** unique technologies identified
 
 ---
 
@@ -41,21 +41,21 @@ _Stats as of 2026-12-30 02:48 UTC — last scan: 2026-12-29_
 | Indiana | 598 | 575 | 598 | 2026-12-29 |
 | Iowa | 21 | 20 | 21 | 2026-12-29 |
 | Kansas | 194 | 185 | 194 | 2026-12-29 |
-| Kentucky | 738 | 0 | 738 | 2026-12-22 |
-| Louisiana | 266 | 0 | 266 | 2026-12-22 |
-| Maine | 1 | 0 | 1 | 2026-12-22 |
-| Maryland | 89 | 0 | 89 | 2026-12-22 |
-| Massachusetts | 153 | 0 | 153 | 2026-12-22 |
-| Michigan | 122 | 0 | 122 | 2026-12-22 |
-| Minnesota | 785 | 0 | 785 | 2026-12-22 |
-| Mississippi | 486 | 0 | 486 | 2026-12-22 |
-| Missouri | 336 | 0 | 336 | 2026-12-22 |
-| Montana | 264 | 0 | 264 | 2026-12-22 |
-| Nebraska | 205 | 0 | 205 | 2026-12-22 |
-| Nevada | 358 | 0 | 358 | 2026-12-22 |
-| New Hampshire | 249 | 0 | 249 | 2026-12-22 |
-| New Jersey | 203 | 0 | 203 | 2026-12-22 |
-| New Mexico | 288 | 0 | 288 | 2026-12-22 |
+| Kentucky | 738 | 713 | 738 | 2026-12-30 |
+| Louisiana | 266 | 259 | 266 | 2026-12-30 |
+| Maine | 1 | 1 | 1 | 2026-12-30 |
+| Maryland | 89 | 82 | 89 | 2026-12-30 |
+| Massachusetts | 153 | 141 | 153 | 2026-12-30 |
+| Michigan | 122 | 107 | 122 | 2026-12-30 |
+| Minnesota | 785 | 731 | 785 | 2026-12-30 |
+| Mississippi | 486 | 475 | 486 | 2026-12-30 |
+| Missouri | 336 | 324 | 336 | 2026-12-30 |
+| Montana | 264 | 240 | 264 | 2026-12-30 |
+| Nebraska | 205 | 197 | 205 | 2026-12-30 |
+| Nevada | 358 | 344 | 358 | 2026-12-30 |
+| New Hampshire | 249 | 239 | 249 | 2026-12-30 |
+| New Jersey | 203 | 195 | 203 | 2026-12-30 |
+| New Mexico | 288 | 258 | 288 | 2026-12-30 |
 | New York | 732 | 0 | 732 | 2026-12-22 |
 | North Carolina | 292 | 0 | 292 | 2026-12-22 |
 | North Dakota | 215 | 0 | 215 | 2026-12-22 |
@@ -86,26 +86,26 @@ _Stats as of 2026-12-30 02:48 UTC — last scan: 2026-12-29_
 
 | # | Technology | Pages | Categories |
 |--:|-----------|------:|-----------|
-| 1 | jQuery | **2,764** |  |
-| 2 | HSTS | **2,375** |  |
-| 3 | Google Tag Manager | **2,225** |  |
-| 4 | Cloudflare | **1,851** |  |
-| 5 | Google Analytics | **1,740** |  |
-| 6 | Bootstrap | **1,150** |  |
-| 7 | jQuery Migrate | **1,031** |  |
-| 8 | Drupal | **748** |  |
-| 9 | jQuery UI | **672** |  |
-| 10 | Nginx | **502** |  |
-| 11 | Varnish | **502** |  |
-| 12 | Microsoft ASP.NET | **490** |  |
-| 13 | Moment.js | **469** |  |
-| 14 | HTTP/3 | **441** |  |
-| 15 | IIS | **434** |  |
-| 16 | jQuery CDN | **425** |  |
-| 17 | Siteimprove | **409** |  |
-| 18 | jsDelivr | **373** |  |
-| 19 | Modernizr | **357** |  |
-| 20 | reCAPTCHA | **338** |  |
+| 1 | jQuery | **5,354** |  |
+| 2 | HSTS | **4,168** |  |
+| 3 | Google Tag Manager | **4,048** |  |
+| 4 | Google Analytics | **3,262** |  |
+| 5 | Cloudflare | **2,861** |  |
+| 6 | Bootstrap | **2,581** |  |
+| 7 | jQuery Migrate | **1,904** |  |
+| 8 | Microsoft ASP.NET | **1,353** |  |
+| 9 | jQuery UI | **1,263** |  |
+| 10 | Drupal | **1,207** |  |
+| 11 | HTTP/3 | **1,045** |  |
+| 12 | IIS | **906** |  |
+| 13 | jsDelivr | **886** |  |
+| 14 | Moment.js | **879** |  |
+| 15 | Nginx | **878** |  |
+| 16 | Font Awesome | **836** |  |
+| 17 | Modernizr | **812** |  |
+| 18 | cdnjs | **766** |  |
+| 19 | jQuery CDN | **756** |  |
+| 20 | Alpine.js | **750** |  |
 
 > Hover or focus any non-zero page count to preview matching pages. Activate the number to keep the preview open and download a CSV.
 
