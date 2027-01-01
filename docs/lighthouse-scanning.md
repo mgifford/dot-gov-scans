@@ -9,12 +9,12 @@ daily schedule; each URL is refreshed at most once per month.
 
 <!-- LIGHTHOUSE_STATS_START -->
 
-_Stats as of 2026-12-31 02:50 UTC — last scan: 2026-12-30_
+_Stats as of 2027-01-01 02:53 UTC — last scan: 2026-12-31_
 
-**250** scan batches run
+**266** scan batches run
 
-**40,522** of **65,681** available pages audited (**61.7%** coverage)
-**40,207** successful audits (**99.2%** of audited)
+**41,405** of **65,681** available pages audited (**63.0%** coverage)
+**41,078** successful audits (**99.2%** of audited)
 
 **Overall average Lighthouse scores** (0–100 scale):
 
@@ -38,7 +38,7 @@ _Stats as of 2026-12-31 02:50 UTC — last scan: 2026-12-30_
 | Connecticut | 167 | 167 | 94 | 89 | 88 | 84 | 2026-12-28 |
 | DC | 486 | 486 | 91 | 89 | 74 | 83 | 2026-12-21 |
 | Delaware | 17 | 17 | 96 | 91 | 77 | 88 | 2026-12-28 |
-| Federal | 24,864 | 50,035 | 90 | 90 | 85 | 87 | 2026-12-30 |
+| Federal | 25,747 | 50,035 | 90 | 90 | 85 | 87 | 2026-12-31 |
 | Florida | 140 | 140 | 89 | 90 | 86 | 82 | 2026-12-30 |
 | Georgia | 217 | 217 | 90 | 88 | 90 | 81 | 2026-12-30 |
 | Hawaii | 8 | 8 | 87 | 88 | 65 | 94 | 2026-12-22 |
@@ -51,37 +51,37 @@ _Stats as of 2026-12-31 02:50 UTC — last scan: 2026-12-30_
 | Louisiana | 266 | 266 | 96 | 91 | 88 | 87 | 2026-12-23 |
 | Maine | 1 | 1 | 100 | 88 | 92 | 83 | 2026-12-23 |
 | Maryland | 89 | 89 | 97 | 87 | 84 | 82 | 2026-12-23 |
-| Massachusetts | 153 | 153 | 92 | 88 | 82 | 82 | 2026-12-29 |
+| Massachusetts | 153 | 153 | 92 | 88 | 82 | 82 | 2026-12-31 |
 | Michigan | 122 | 122 | 97 | 91 | 88 | 83 | 2026-12-23 |
-| Minnesota | 785 | 785 | 97 | 90 | 89 | 86 | 2026-12-29 |
+| Minnesota | 785 | 785 | 97 | 90 | 89 | 86 | 2026-12-31 |
 | Mississippi | 486 | 486 | 97 | 89 | 82 | 84 | 2026-12-28 |
 | Missouri | 336 | 336 | 95 | 93 | 89 | 89 | 2026-12-24 |
-| Montana | 264 | 264 | 96 | 93 | 85 | 87 | 2026-12-29 |
-| Nebraska | 205 | 205 | 94 | 91 | 84 | 88 | 2026-12-29 |
+| Montana | 264 | 264 | 96 | 93 | 85 | 87 | 2026-12-31 |
+| Nebraska | 205 | 205 | 94 | 91 | 84 | 88 | 2026-12-31 |
 | Nevada | 358 | 358 | 97 | 91 | 92 | 82 | 2026-12-24 |
 | New Hampshire | 249 | 249 | 92 | 96 | 95 | 93 | 2026-12-25 |
 | New Jersey | 203 | 203 | 87 | 83 | 86 | 86 | 2026-12-28 |
-| New Mexico | 288 | 288 | 87 | 87 | 88 | 85 | 2026-12-29 |
-| New York | 732 | 732 | 93 | 91 | 90 | 89 | 2026-12-29 |
-| North Carolina | 292 | 292 | 95 | 91 | 91 | 88 | 2026-12-29 |
+| New Mexico | 288 | 288 | 87 | 87 | 88 | 85 | 2026-12-31 |
+| New York | 732 | 732 | 93 | 91 | 90 | 89 | 2026-12-31 |
+| North Carolina | 292 | 292 | 95 | 91 | 91 | 88 | 2026-12-31 |
 | North Dakota | 215 | 215 | 96 | 94 | 89 | 88 | 2026-12-26 |
-| Ohio | 388 | 388 | 96 | 93 | 91 | 84 | 2026-12-29 |
-| Oklahoma | 160 | 160 | 95 | 90 | 86 | 83 | 2026-12-30 |
-| Oregon | 163 | 163 | 94 | 88 | 88 | 82 | 2026-12-30 |
-| Pennsylvania | 354 | 354 | 95 | 85 | 90 | 82 | 2026-12-30 |
-| Puerto Rico | 496 | 496 | 93 | 89 | 89 | 85 | 2026-12-30 |
+| Ohio | 388 | 388 | 96 | 93 | 91 | 84 | 2026-12-31 |
+| Oklahoma | 160 | 160 | 95 | 90 | 86 | 83 | 2026-12-31 |
+| Oregon | 163 | 163 | 94 | 88 | 88 | 82 | 2026-12-31 |
+| Pennsylvania | 354 | 354 | 95 | 85 | 90 | 82 | 2026-12-31 |
+| Puerto Rico | 496 | 496 | 93 | 89 | 89 | 85 | 2026-12-31 |
 | Rhode Island | 108 | 108 | 96 | 86 | 86 | 80 | 2026-12-26 |
 | South Carolina | 481 | 481 | 95 | 92 | 91 | 87 | 2026-12-26 |
 | South Dakota | 164 | 164 | 94 | 88 | 82 | 88 | 2026-12-28 |
-| Tennessee | 162 | 162 | 91 | 91 | 84 | 86 | 2026-12-30 |
-| Texas | 562 | 562 | 94 | 91 | 87 | 86 | 2026-12-30 |
+| Tennessee | 162 | 162 | 90 | 91 | 84 | 85 | 2026-12-31 |
+| Texas | 562 | 562 | 94 | 90 | 86 | 86 | 2026-12-31 |
 | US Virgin Islands | 64 | 64 | 89 | 87 | 92 | 84 | 2026-12-30 |
 | Utah | 21 | 9 | 96 | 85 | 75 | 74 | 2026-12-30 |
 | Vermont | 15 | 15 | 99 | 78 | 93 | 80 | 2026-12-30 |
 | Virginia | 79 | 79 | 92 | 88 | 83 | 88 | 2026-12-30 |
 | Washington | 713 | 713 | 93 | 91 | 89 | 87 | 2026-12-30 |
 | West Virginia | 217 | 217 | 95 | 92 | 88 | 90 | 2026-12-30 |
-| Wisconsin | 573 | 573 | 93 | 91 | 87 | 88 | 2026-12-30 |
+| Wisconsin | 573 | 573 | 93 | 91 | 87 | 88 | 2026-12-31 |
 | Wyoming | 30 | 30 | 97 | 88 | 82 | 81 | 2026-12-30 |
 
 > Hover or focus any non-zero Audited count to preview matching pages. Activate the number to keep the preview open and download a CSV for that country. Scores are averages across all successfully audited URLs, displayed as 0–100 (Lighthouse stores scores as 0.0–1.0 internally).

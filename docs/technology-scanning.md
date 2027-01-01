@@ -8,13 +8,13 @@ used by US state and federal government websites.
 
 <!-- TECH_STATS_START -->
 
-_Stats as of 2026-12-31 02:50 UTC — last scan: 2026-12-30_
+_Stats as of 2027-01-01 02:53 UTC — last scan: 2026-12-31_
 
-**100** scan batches run
+**108** scan batches run
 
 **65,693** of **65,681** available pages scanned (**100.0%** coverage)
-**9,171** pages with technology detections (**14.0%** of scanned)
-**493** unique technologies identified
+**11,494** pages with technology detections (**17.5%** of scanned)
+**545** unique technologies identified
 
 ---
 
@@ -56,14 +56,14 @@ _Stats as of 2026-12-31 02:50 UTC — last scan: 2026-12-30_
 | New Hampshire | 249 | 239 | 249 | 2026-12-30 |
 | New Jersey | 203 | 195 | 203 | 2026-12-30 |
 | New Mexico | 288 | 258 | 288 | 2026-12-30 |
-| New York | 732 | 0 | 732 | 2026-12-22 |
-| North Carolina | 292 | 0 | 292 | 2026-12-22 |
-| North Dakota | 215 | 0 | 215 | 2026-12-22 |
-| Ohio | 388 | 0 | 388 | 2026-12-22 |
-| Oklahoma | 160 | 0 | 160 | 2026-12-22 |
-| Oregon | 163 | 0 | 163 | 2026-12-22 |
-| Pennsylvania | 354 | 0 | 354 | 2026-12-22 |
-| Puerto Rico | 496 | 0 | 496 | 2026-12-22 |
+| New York | 732 | 641 | 732 | 2026-12-31 |
+| North Carolina | 292 | 280 | 292 | 2026-12-31 |
+| North Dakota | 215 | 207 | 215 | 2026-12-31 |
+| Ohio | 388 | 349 | 388 | 2026-12-31 |
+| Oklahoma | 160 | 148 | 160 | 2026-12-31 |
+| Oregon | 163 | 145 | 163 | 2026-12-31 |
+| Pennsylvania | 354 | 175 | 354 | 2026-12-31 |
+| Puerto Rico | 496 | 378 | 496 | 2026-12-31 |
 | Rhode Island | 108 | 0 | 108 | 2026-12-22 |
 | South Carolina | 481 | 0 | 481 | 2026-12-22 |
 | South Dakota | 164 | 0 | 164 | 2026-12-22 |
@@ -86,26 +86,26 @@ _Stats as of 2026-12-31 02:50 UTC — last scan: 2026-12-30_
 
 | # | Technology | Pages | Categories |
 |--:|-----------|------:|-----------|
-| 1 | jQuery | **5,354** |  |
-| 2 | HSTS | **4,168** |  |
-| 3 | Google Tag Manager | **4,048** |  |
-| 4 | Google Analytics | **3,262** |  |
-| 5 | Cloudflare | **2,861** |  |
-| 6 | Bootstrap | **2,581** |  |
-| 7 | jQuery Migrate | **1,904** |  |
-| 8 | Microsoft ASP.NET | **1,353** |  |
-| 9 | jQuery UI | **1,263** |  |
-| 10 | Drupal | **1,207** |  |
-| 11 | HTTP/3 | **1,045** |  |
-| 12 | IIS | **906** |  |
-| 13 | jsDelivr | **886** |  |
-| 14 | Moment.js | **879** |  |
-| 15 | Nginx | **878** |  |
-| 16 | Font Awesome | **836** |  |
-| 17 | Modernizr | **812** |  |
-| 18 | cdnjs | **766** |  |
-| 19 | jQuery CDN | **756** |  |
-| 20 | Alpine.js | **750** |  |
+| 1 | jQuery | **6,868** |  |
+| 2 | HSTS | **5,394** |  |
+| 3 | Google Tag Manager | **4,859** |  |
+| 4 | Google Analytics | **3,889** |  |
+| 5 | Cloudflare | **3,477** |  |
+| 6 | Bootstrap | **3,218** |  |
+| 7 | jQuery Migrate | **2,231** |  |
+| 8 | Drupal | **1,701** |  |
+| 9 | jQuery UI | **1,616** |  |
+| 10 | Microsoft ASP.NET | **1,588** |  |
+| 11 | HTTP/3 | **1,290** |  |
+| 12 | IIS | **1,228** |  |
+| 13 | jsDelivr | **1,176** |  |
+| 14 | Apache HTTP Server | **1,028** |  |
+| 15 | Moment.js | **1,018** |  |
+| 16 | Varnish | **1,013** |  |
+| 17 | Nginx | **1,002** |  |
+| 18 | Font Awesome | **975** |  |
+| 19 | Modernizr | **920** |  |
+| 20 | jQuery CDN | **895** |  |
 
 > Hover or focus any non-zero page count to preview matching pages. Activate the number to keep the preview open and download a CSV.
 
