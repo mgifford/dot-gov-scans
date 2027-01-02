@@ -3,7 +3,7 @@ title: Scan Progress Report
 layout: page
 ---
 
-_Generated: 2027-01-01 02:53 UTC_
+_Generated: 2027-01-02 02:45 UTC_
 
 This report tracks how far along each scan type is across all countries. It is regenerated automatically after every scan run.
 
@@ -13,10 +13,10 @@ Coverage is measured as pages scanned out of **65,681** pages available in the s
 
 | Scan Type | Pages Scanned | Available | Coverage |
 |-----------|--------------|-----------|----------|
-| **Combined Reachability** | **62,127 confirmed reachable** | 65,681 | **<span role="img" aria-label="94.6% complete" style="display:inline-flex;align-items:center;gap:4px;vertical-align:middle;"><span style="display:inline-block;width:120px;height:12px;background:#e2e8f0;border-radius:2px;overflow:hidden;"><span style="display:block;width:114px;height:100%;background:#15803d;"></span></span><span style="font-size:0.85em;color:#374151;">94.6%</span></span>** |
+| **Combined Reachability** | **62,326 confirmed reachable** | 65,681 | **<span role="img" aria-label="94.9% complete" style="display:inline-flex;align-items:center;gap:4px;vertical-align:middle;"><span style="display:inline-block;width:120px;height:12px;background:#e2e8f0;border-radius:2px;overflow:hidden;"><span style="display:block;width:114px;height:100%;background:#15803d;"></span></span><span style="font-size:0.85em;color:#374151;">94.9%</span></span>** |
 | Social Media | 65,693 scanned (62,004 reachable) | 65,681 | <span role="img" aria-label="100.0% complete" style="display:inline-flex;align-items:center;gap:4px;vertical-align:middle;"><span style="display:inline-block;width:120px;height:12px;background:#e2e8f0;border-radius:2px;overflow:hidden;"><span style="display:block;width:120px;height:100%;background:#15803d;"></span></span><span style="font-size:0.85em;color:#374151;">100.0%</span></span> |
 | Technology | 65,693 scanned | 65,681 | <span role="img" aria-label="100.0% complete" style="display:inline-flex;align-items:center;gap:4px;vertical-align:middle;"><span style="display:inline-block;width:120px;height:12px;background:#e2e8f0;border-radius:2px;overflow:hidden;"><span style="display:block;width:120px;height:100%;background:#15803d;"></span></span><span style="font-size:0.85em;color:#374151;">100.0%</span></span> |
-| Lighthouse | 41,078 scanned | 65,681 | <span role="img" aria-label="62.5% complete" style="display:inline-flex;align-items:center;gap:4px;vertical-align:middle;"><span style="display:inline-block;width:120px;height:12px;background:#e2e8f0;border-radius:2px;overflow:hidden;"><span style="display:block;width:75px;height:100%;background:#b45309;"></span></span><span style="font-size:0.85em;color:#374151;">62.5%</span></span> |
+| Lighthouse | 41,960 scanned | 65,681 | <span role="img" aria-label="63.9% complete" style="display:inline-flex;align-items:center;gap:4px;vertical-align:middle;"><span style="display:inline-block;width:120px;height:12px;background:#e2e8f0;border-radius:2px;overflow:hidden;"><span style="display:block;width:77px;height:100%;background:#b45309;"></span></span><span style="font-size:0.85em;color:#374151;">63.9%</span></span> |
 | Accessibility Statements | 65,693 scanned | 65,681 | <span role="img" aria-label="100.0% complete" style="display:inline-flex;align-items:center;gap:4px;vertical-align:middle;"><span style="display:inline-block;width:120px;height:12px;background:#e2e8f0;border-radius:2px;overflow:hidden;"><span style="display:block;width:120px;height:100%;background:#15803d;"></span></span><span style="font-size:0.85em;color:#374151;">100.0%</span></span> |
 
 > **Combined Reachability** counts each URL once if it was confirmed reachable by any scan type.
@@ -25,7 +25,6 @@ Coverage is measured as pages scanned out of **65,681** pages available in the s
 
 | Date | Social Media | Technology | Lighthouse | Accessibility | Third-party JS | Combined Reachability |
 |------|-------------|-----------|-----------|--------------|---------------|----------------------|
-| 2026-11-01 | 100.0% | 100.0% | 54.2% | 100.0% | 40.4% | 96.6% |
 | 2026-11-02 | 100.0% | 100.0% | 54.2% | 100.0% | 40.4% | 96.6% |
 | 2026-11-03 | 100.0% | 100.0% | 54.2% | 100.0% | 40.4% | 96.7% (+0.01pp) |
 | 2026-11-04 | 100.0% | 100.0% | 54.2% | 100.0% | 40.4% | 96.7% |
@@ -55,6 +54,7 @@ Coverage is measured as pages scanned out of **65,681** pages available in the s
 | 2026-12-30 | 100.0% | 100.0% | 60.3% (+0.04pp) | 100.0% | 40.4% | 94.6% (+0.03pp) |
 | 2026-12-31 | 100.0% | 100.0% | 61.2% (+0.89pp) | 100.0% | 40.4% | 94.6% |
 | 2027-01-01 | 100.0% | 100.0% | 62.5% (+1.32pp) | 100.0% | 40.4% | 94.6% (+0.01pp) |
+| 2027-01-02 | 100.0% | 100.0% | 63.9% (+1.34pp) | 100.0% | 40.4% | 94.9% (+0.30pp) |
 
 > **pp** = percentage-point change vs the previous day's snapshot. Coverage is measured against total pages available in the seed files.
 
@@ -67,8 +67,8 @@ Scan types ranked by current coverage. Scan types more than **10 percentage poin
 | 1 | Social Media | 100.0% | leader | ~-0 days |
 | 2 | Technology | 100.0% | leader | ~-0 days |
 | 3 | Accessibility | 100.0% | leader | ~-0 days |
-| 4 | Combined Reachability | 94.6% | −5.4pp | ~1 days |
-| 5 | Lighthouse ⚠ needs attention | 62.5% | −37.5pp | ~5 days |
+| 4 | Combined Reachability | 94.9% | −5.1pp | ~2 days |
+| 5 | Lighthouse ⚠ needs attention | 63.9% | −36.1pp | ~5 days |
 | 6 | Third-party JS ⚠ needs attention | 40.4% | −59.7pp | ~17 days |
 
 > Daily rate is estimated from the average gain over the past 7 snapshots. A "—" estimate means no measurable progress has been recorded yet.
@@ -95,6 +95,15 @@ Scan types ranked by current coverage. Scan types more than **10 percentage poin
 | Louisiana | 7 | 2 | 5 | Dec 2026 | <span role="img" aria-label="2.6% complete" style="display:inline-flex;align-items:center;gap:4px;vertical-align:middle;"><span style="display:inline-block;width:90px;height:12px;background:#e2e8f0;border-radius:2px;overflow:hidden;"><span style="display:block;width:2px;height:100%;background:#b91c1c;"></span></span><span style="font-size:0.85em;color:#374151;">2.6%</span></span> |
 | Maryland | 6 | 0 | 6 | Dec 2026 | <span role="img" aria-label="6.7% complete" style="display:inline-flex;align-items:center;gap:4px;vertical-align:middle;"><span style="display:inline-block;width:90px;height:12px;background:#e2e8f0;border-radius:2px;overflow:hidden;"><span style="display:block;width:6px;height:100%;background:#b91c1c;"></span></span><span style="font-size:0.85em;color:#374151;">6.7%</span></span> |
 | Massachusetts | 12 | 1 | 11 | Dec 2026 | <span role="img" aria-label="7.8% complete" style="display:inline-flex;align-items:center;gap:4px;vertical-align:middle;"><span style="display:inline-block;width:90px;height:12px;background:#e2e8f0;border-radius:2px;overflow:hidden;"><span style="display:block;width:7px;height:100%;background:#b91c1c;"></span></span><span style="font-size:0.85em;color:#374151;">7.8%</span></span> |
+| Michigan | 12 | 0 | 12 | Jan 2027 | <span role="img" aria-label="9.8% complete" style="display:inline-flex;align-items:center;gap:4px;vertical-align:middle;"><span style="display:inline-block;width:90px;height:12px;background:#e2e8f0;border-radius:2px;overflow:hidden;"><span style="display:block;width:9px;height:100%;background:#b91c1c;"></span></span><span style="font-size:0.85em;color:#374151;">9.8%</span></span> |
+| Minnesota | 51 | 1 | 50 | Jan 2027 | <span role="img" aria-label="6.5% complete" style="display:inline-flex;align-items:center;gap:4px;vertical-align:middle;"><span style="display:inline-block;width:90px;height:12px;background:#e2e8f0;border-radius:2px;overflow:hidden;"><span style="display:block;width:6px;height:100%;background:#b91c1c;"></span></span><span style="font-size:0.85em;color:#374151;">6.5%</span></span> |
+| Mississippi | 11 | 0 | 11 | Jan 2027 | <span role="img" aria-label="2.3% complete" style="display:inline-flex;align-items:center;gap:4px;vertical-align:middle;"><span style="display:inline-block;width:90px;height:12px;background:#e2e8f0;border-radius:2px;overflow:hidden;"><span style="display:block;width:2px;height:100%;background:#b91c1c;"></span></span><span style="font-size:0.85em;color:#374151;">2.3%</span></span> |
+| Missouri | 12 | 0 | 12 | Jan 2027 | <span role="img" aria-label="3.6% complete" style="display:inline-flex;align-items:center;gap:4px;vertical-align:middle;"><span style="display:inline-block;width:90px;height:12px;background:#e2e8f0;border-radius:2px;overflow:hidden;"><span style="display:block;width:3px;height:100%;background:#b91c1c;"></span></span><span style="font-size:0.85em;color:#374151;">3.6%</span></span> |
+| Montana | 228 | 183 | 45 | Jan 2027 | <span role="img" aria-label="86.4% complete" style="display:inline-flex;align-items:center;gap:4px;vertical-align:middle;"><span style="display:inline-block;width:90px;height:12px;background:#e2e8f0;border-radius:2px;overflow:hidden;"><span style="display:block;width:78px;height:100%;background:#15803d;"></span></span><span style="font-size:0.85em;color:#374151;">86.4%</span></span> |
+| Nebraska | 10 | 5 | 5 | Jan 2027 | <span role="img" aria-label="4.9% complete" style="display:inline-flex;align-items:center;gap:4px;vertical-align:middle;"><span style="display:inline-block;width:90px;height:12px;background:#e2e8f0;border-radius:2px;overflow:hidden;"><span style="display:block;width:4px;height:100%;background:#b91c1c;"></span></span><span style="font-size:0.85em;color:#374151;">4.9%</span></span> |
+| Nevada | 10 | 3 | 7 | Jan 2027 | <span role="img" aria-label="2.8% complete" style="display:inline-flex;align-items:center;gap:4px;vertical-align:middle;"><span style="display:inline-block;width:90px;height:12px;background:#e2e8f0;border-radius:2px;overflow:hidden;"><span style="display:block;width:3px;height:100%;background:#b91c1c;"></span></span><span style="font-size:0.85em;color:#374151;">2.8%</span></span> |
+| New Hampshire | 10 | 1 | 9 | Jan 2027 | <span role="img" aria-label="4.0% complete" style="display:inline-flex;align-items:center;gap:4px;vertical-align:middle;"><span style="display:inline-block;width:90px;height:12px;background:#e2e8f0;border-radius:2px;overflow:hidden;"><span style="display:block;width:4px;height:100%;background:#b91c1c;"></span></span><span style="font-size:0.85em;color:#374151;">4.0%</span></span> |
+| New Jersey | 15 | 6 | 9 | Jan 2027 | <span role="img" aria-label="7.4% complete" style="display:inline-flex;align-items:center;gap:4px;vertical-align:middle;"><span style="display:inline-block;width:90px;height:12px;background:#e2e8f0;border-radius:2px;overflow:hidden;"><span style="display:block;width:7px;height:100%;background:#b91c1c;"></span></span><span style="font-size:0.85em;color:#374151;">7.4%</span></span> |
 
 > Hover or focus any non-zero **Total**, **Valid**, or **Invalid** count to preview matching URLs. **Valid** and **Invalid** can overlap because a URL may have passed in one validation run and failed in another during the same scan period; download the CSV for the underlying evidence from [scan-progress-data.json](scan-progress-data.json).
 
@@ -176,7 +185,7 @@ Scan types ranked by current coverage. Scan types more than **10 percentage poin
 | Connecticut | 167 | 2026-12-29 |
 | DC | 486 | 2026-12-29 |
 | Delaware | 17 | 2026-12-29 |
-| Federal | 50,035 | 2026-12-27 |
+| Federal | 50,035 | 2027-01-01 |
 | Florida | 140 | 2026-12-29 |
 | Georgia | 217 | 2026-12-29 |
 | Hawaii | 8 | 2026-12-29 |
@@ -208,19 +217,19 @@ Scan types ranked by current coverage. Scan types more than **10 percentage poin
 | Oregon | 163 | 2026-12-31 |
 | Pennsylvania | 354 | 2026-12-31 |
 | Puerto Rico | 496 | 2026-12-31 |
-| Rhode Island | 108 | 2026-12-22 |
-| South Carolina | 481 | 2026-12-22 |
-| South Dakota | 164 | 2026-12-22 |
-| Tennessee | 162 | 2026-12-22 |
-| Texas | 562 | 2026-12-22 |
-| US Virgin Islands | 64 | 2026-12-22 |
-| Utah | 21 | 2026-12-22 |
-| Vermont | 15 | 2026-12-22 |
-| Virginia | 79 | 2026-12-22 |
-| Washington | 713 | 2026-12-22 |
-| West Virginia | 217 | 2026-12-22 |
-| Wisconsin | 573 | 2026-12-22 |
-| Wyoming | 30 | 2026-12-22 |
+| Rhode Island | 108 | 2027-01-01 |
+| South Carolina | 481 | 2027-01-01 |
+| South Dakota | 164 | 2027-01-01 |
+| Tennessee | 162 | 2027-01-01 |
+| Texas | 562 | 2027-01-01 |
+| US Virgin Islands | 64 | 2027-01-01 |
+| Utah | 21 | 2027-01-01 |
+| Vermont | 15 | 2027-01-01 |
+| Virginia | 79 | 2027-01-01 |
+| Washington | 713 | 2027-01-01 |
+| West Virginia | 217 | 2027-01-01 |
+| Wisconsin | 573 | 2027-01-01 |
+| Wyoming | 30 | 2027-01-01 |
 
 ## Lighthouse Scan by State
 
@@ -231,12 +240,12 @@ Scan types ranked by current coverage. Scan types more than **10 percentage poin
 | American Samoa | 7 | 99 | 96 | 99 | 91 | 2026-12-21 |
 | Arizona | 337 | 97 | 94 | 91 | 79 | 2026-12-28 |
 | Arkansas | 28 | 99 | 93 | 92 | 89 | 2026-12-21 |
-| California | 2,480 | 89 | 92 | 89 | 89 | 2026-12-28 |
+| California | 2,481 | 89 | 92 | 89 | 88 | 2027-01-01 |
 | Colorado | 132 | 97 | 90 | 86 | 85 | 2026-12-21 |
 | Connecticut | 167 | 94 | 89 | 88 | 84 | 2026-12-28 |
 | DC | 486 | 91 | 89 | 74 | 83 | 2026-12-21 |
 | Delaware | 17 | 96 | 91 | 77 | 88 | 2026-12-28 |
-| Federal | 25,528 | 90 | 90 | 85 | 87 | 2026-12-31 |
+| Federal | 26,409 | 90 | 90 | 86 | 87 | 2027-01-01 |
 | Florida | 138 | 89 | 90 | 86 | 82 | 2026-12-22 |
 | Georgia | 212 | 90 | 88 | 90 | 81 | 2026-12-28 |
 | Hawaii | 8 | 87 | 88 | 65 | 94 | 2026-12-22 |
@@ -277,10 +286,10 @@ Scan types ranked by current coverage. Scan types more than **10 percentage poin
 | Utah | 21 | 96 | 85 | 75 | 74 | 2026-12-30 |
 | Vermont | 15 | 99 | 78 | 93 | 80 | 2026-12-30 |
 | Virginia | 77 | 92 | 88 | 83 | 88 | 2026-12-30 |
-| Washington | 710 | 93 | 91 | 89 | 87 | 2026-12-17 |
+| Washington | 710 | 93 | 91 | 88 | 87 | 2027-01-01 |
 | West Virginia | 217 | 95 | 92 | 88 | 90 | 2026-12-30 |
 | Wisconsin | 573 | 93 | 91 | 87 | 88 | 2026-12-30 |
-| Wyoming | 28 | 97 | 88 | 82 | 81 | 2026-12-02 |
+| Wyoming | 28 | 96 | 89 | 83 | 84 | 2027-01-01 |
 
 > Scores are averages across all successfully audited URLs, displayed as 0–100 (multiply source values × 100).
 
@@ -352,7 +361,7 @@ Checks whether each government page links to an accessibility statement as requi
 
 These countries have social media scan data but no URL validation data (URL validation may have been skipped because the social scan already confirmed reachability):
 
-`ALASKA`, `AMERICAN_SAMOA`, `DELAWARE`, `FLORIDA`, `HAWAII`, `MAINE`, `MICHIGAN`, `MINNESOTA`, `MISSISSIPPI`, `MISSOURI`, `MONTANA`, `NEBRASKA`, `NEVADA`, `NEW_HAMPSHIRE`, `NEW_JERSEY`, `NEW_MEXICO`, `NEW_YORK`, `NORTH_CAROLINA`, `NORTH_DAKOTA`, `OHIO`, `OKLAHOMA`, `OREGON`, `PENNSYLVANIA`, `PUERTO_RICO`, `RHODE_ISLAND`, `SOUTH_CAROLINA`, `SOUTH_DAKOTA`, `TENNESSEE`, `TEXAS`, `US_VIRGIN_ISLANDS`, `UTAH`, `VERMONT`, `VIRGINIA`, `WASHINGTON`, `WEST_VIRGINIA`, `WISCONSIN`, `WYOMING`
+`ALASKA`, `AMERICAN_SAMOA`, `DELAWARE`, `FLORIDA`, `HAWAII`, `MAINE`, `NEW_MEXICO`, `NEW_YORK`, `NORTH_CAROLINA`, `NORTH_DAKOTA`, `OHIO`, `OKLAHOMA`, `OREGON`, `PENNSYLVANIA`, `PUERTO_RICO`, `RHODE_ISLAND`, `SOUTH_CAROLINA`, `SOUTH_DAKOTA`, `TENNESSEE`, `TEXAS`, `US_VIRGIN_ISLANDS`, `UTAH`, `VERMONT`, `VIRGINIA`, `WASHINGTON`, `WEST_VIRGINIA`, `WISCONSIN`, `WYOMING`
 
 ## Scan Priority Guide
 

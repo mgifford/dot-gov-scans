@@ -8,13 +8,13 @@ used by US state and federal government websites.
 
 <!-- TECH_STATS_START -->
 
-_Stats as of 2027-01-01 02:53 UTC — last scan: 2026-12-31_
+_Stats as of 2027-01-02 02:45 UTC — last scan: 2027-01-01_
 
-**108** scan batches run
+**122** scan batches run
 
 **65,693** of **65,681** available pages scanned (**100.0%** coverage)
-**11,494** pages with technology detections (**17.5%** of scanned)
-**545** unique technologies identified
+**16,440** pages with technology detections (**25.0%** of scanned)
+**623** unique technologies identified
 
 ---
 
@@ -32,7 +32,7 @@ _Stats as of 2027-01-01 02:53 UTC — last scan: 2026-12-31_
 | Connecticut | 167 | 151 | 167 | 2026-12-29 |
 | DC | 486 | 480 | 486 | 2026-12-29 |
 | Delaware | 17 | 17 | 17 | 2026-12-29 |
-| Federal | 50,035 | 0 | 50,035 | 2026-12-27 |
+| Federal | 50,035 | 2,090 | 50,035 | 2027-01-01 |
 | Florida | 140 | 127 | 140 | 2026-12-29 |
 | Georgia | 217 | 199 | 217 | 2026-12-29 |
 | Hawaii | 8 | 8 | 8 | 2026-12-29 |
@@ -64,19 +64,19 @@ _Stats as of 2027-01-01 02:53 UTC — last scan: 2026-12-31_
 | Oregon | 163 | 145 | 163 | 2026-12-31 |
 | Pennsylvania | 354 | 175 | 354 | 2026-12-31 |
 | Puerto Rico | 496 | 378 | 496 | 2026-12-31 |
-| Rhode Island | 108 | 0 | 108 | 2026-12-22 |
-| South Carolina | 481 | 0 | 481 | 2026-12-22 |
-| South Dakota | 164 | 0 | 164 | 2026-12-22 |
-| Tennessee | 162 | 0 | 162 | 2026-12-22 |
-| Texas | 562 | 0 | 562 | 2026-12-22 |
-| US Virgin Islands | 64 | 0 | 64 | 2026-12-22 |
-| Utah | 21 | 0 | 9 | 2026-12-22 |
-| Vermont | 15 | 0 | 15 | 2026-12-22 |
-| Virginia | 79 | 0 | 79 | 2026-12-22 |
-| Washington | 713 | 0 | 713 | 2026-12-22 |
-| West Virginia | 217 | 0 | 217 | 2026-12-22 |
-| Wisconsin | 573 | 0 | 573 | 2026-12-22 |
-| Wyoming | 30 | 0 | 30 | 2026-12-22 |
+| Rhode Island | 108 | 97 | 108 | 2027-01-01 |
+| South Carolina | 481 | 472 | 481 | 2027-01-01 |
+| South Dakota | 164 | 164 | 164 | 2027-01-01 |
+| Tennessee | 162 | 151 | 162 | 2027-01-01 |
+| Texas | 562 | 509 | 562 | 2027-01-01 |
+| US Virgin Islands | 64 | 53 | 64 | 2027-01-01 |
+| Utah | 21 | 21 | 9 | 2027-01-01 |
+| Vermont | 15 | 15 | 15 | 2027-01-01 |
+| Virginia | 79 | 59 | 79 | 2027-01-01 |
+| Washington | 713 | 684 | 713 | 2027-01-01 |
+| West Virginia | 217 | 208 | 217 | 2027-01-01 |
+| Wisconsin | 573 | 396 | 573 | 2027-01-01 |
+| Wyoming | 30 | 27 | 30 | 2027-01-01 |
 
 > Hover or focus any non-zero country-table count to preview matching pages. Activate the number to keep the preview open and download a CSV for that country and metric from [Download machine-readable technology data (JSON)](technology-data.json).
 
@@ -86,26 +86,26 @@ _Stats as of 2027-01-01 02:53 UTC — last scan: 2026-12-31_
 
 | # | Technology | Pages | Categories |
 |--:|-----------|------:|-----------|
-| 1 | jQuery | **6,868** |  |
-| 2 | HSTS | **5,394** |  |
-| 3 | Google Tag Manager | **4,859** |  |
-| 4 | Google Analytics | **3,889** |  |
-| 5 | Cloudflare | **3,477** |  |
-| 6 | Bootstrap | **3,218** |  |
-| 7 | jQuery Migrate | **2,231** |  |
-| 8 | Drupal | **1,701** |  |
-| 9 | jQuery UI | **1,616** |  |
-| 10 | Microsoft ASP.NET | **1,588** |  |
-| 11 | HTTP/3 | **1,290** |  |
-| 12 | IIS | **1,228** |  |
-| 13 | jsDelivr | **1,176** |  |
-| 14 | Apache HTTP Server | **1,028** |  |
-| 15 | Moment.js | **1,018** |  |
-| 16 | Varnish | **1,013** |  |
-| 17 | Nginx | **1,002** |  |
-| 18 | Font Awesome | **975** |  |
-| 19 | Modernizr | **920** |  |
-| 20 | jQuery CDN | **895** |  |
+| 1 | jQuery | **9,840** |  |
+| 2 | HSTS | **8,232** |  |
+| 3 | Google Tag Manager | **6,801** |  |
+| 4 | Google Analytics | **5,409** |  |
+| 5 | Bootstrap | **4,549** |  |
+| 6 | Cloudflare | **4,254** |  |
+| 7 | jQuery Migrate | **3,201** |  |
+| 8 | Drupal | **2,479** |  |
+| 9 | Microsoft ASP.NET | **2,458** |  |
+| 10 | jQuery UI | **2,298** |  |
+| 11 | Nginx | **2,102** |  |
+| 12 | jsDelivr | **1,929** |  |
+| 13 | IIS | **1,793** |  |
+| 14 | Varnish | **1,735** |  |
+| 15 | HTTP/3 | **1,661** |  |
+| 16 | Moment.js | **1,452** |  |
+| 17 | Modernizr | **1,435** |  |
+| 18 | Apache HTTP Server | **1,327** |  |
+| 19 | jQuery CDN | **1,291** |  |
+| 20 | Font Awesome | **1,220** |  |
 
 > Hover or focus any non-zero page count to preview matching pages. Activate the number to keep the preview open and download a CSV.
 
